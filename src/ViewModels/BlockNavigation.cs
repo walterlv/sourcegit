@@ -145,6 +145,8 @@ namespace SourceGit.ViewModels
 
                 break;
             }
+
+            OnPropertyChanged(nameof(Indicator));
         }
 
         public void UpdateByCaretPosition(int caretLine)
