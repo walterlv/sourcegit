@@ -1402,22 +1402,7 @@ This document shows the translation status of each locale file in the repository
 
 </details>
 
-### ![ru__RU](https://img.shields.io/badge/ru__RU-99.18%25-yellow)
-
-<details>
-<summary>Missing keys in ru_RU.axaml</summary>
-
-- Text.BranchCM.Pin
-- Text.BranchCM.Unpin
-- Text.BranchCM.UnsetUpstream
-- Text.GotoLine
-- Text.GotoLine.Range
-- Text.Repository.PinnedBranches
-- Text.Repository.Search.Back
-- Text.WorkingCopy.IssueLinks
-- Text.WorkingCopy.NoIssueLinksFound
-
-</details>
+### ![ru__RU](https://img.shields.io/badge/ru__RU-%E2%88%9A-brightgreen)
 
 ### ![ta__IN](https://img.shields.io/badge/ta__IN-59.36%25-red)
 
