@@ -13,26 +13,26 @@ namespace SourceGit.Commands
 
         public async Task<bool> AddAsync(string name, string url)
         {
-            Args = $"remote add {name} {url}";
+            Args = $"remote add {name.Quoted()} {url.Quoted()}";
             return await ExecAsync();
         }
 
         public async Task<bool> DeleteAsync(string name)
         {
-            Args = $"remote remove {name}";
+            Args = $"remote remove {name.Quoted()}";
             return await ExecAsync();
         }
 
         public async Task<bool> RenameAsync(string name, string to)
         {
-            Args = $"remote rename {name} {to}";
+            Args = $"remote rename {name.Quoted()} {to.Quoted()}";
             return await ExecAsync();
         }
 
         public async Task<bool> PruneAsync(string name, string sshKey)
         {
             SSHKey = sshKey;
-            Args = $"remote prune {name}";
+            Args = $"remote prune {name.Quoted()}";
             return await ExecAsync();
         }
 
@@ -44,7 +44,7 @@ namespace SourceGit.Commands
                 builder.Append("--delete ");
             if (isPush)
                 builder.Append("--push ");
-            builder.Append(name).Append(' ').Append(url);
+            builder.Append(name.Quoted()).Append(' ').Append(url.Quoted());
 
             Args = builder.ToString();
             return await ExecAsync();
