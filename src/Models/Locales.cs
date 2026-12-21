@@ -8,6 +8,7 @@ namespace SourceGit.Models
         public string Key { get; set; }
 
         public static readonly List<Locale> Supported = new List<Locale>() {
+            new Locale("العربية", "ar_SA"),
             new Locale("Català", "ca_ES"),
             new Locale("Deutsch", "de_DE"),
             new Locale("Ελληνικά", "el_GR"),

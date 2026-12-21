@@ -1713,12 +1713,21 @@ namespace SourceGit.Views
             var tmpFile = Path.GetTempFileName();
             patch.Generate(tmpFile, false);
 
-            using var lockWatcher = repo.LockWatcher();
-            await new Commands.Apply(repo.FullPath, tmpFile, true, "nowarn", "--cache --index").ExecAsync();
+            try
+            {
+                using var lockWatcher = repo.LockWatcher();
+                var succ = await new Commands.Apply(repo.FullPath, tmpFile, true, "nowarn", "--cache --index").ExecAsync();
+                if (!succ)
+                    return;
 
-            vm.BlockNavigation.UpdateByChunk(chunk);
-            repo.MarkWorkingCopyDirtyManually();
-            File.Delete(tmpFile);
+                vm.SelectedChunk = null;
+                vm.BlockNavigation.UpdateByChunk(chunk);
+                repo.MarkWorkingCopyDirtyManually();
+            }
+            finally
+            {
+                File.Delete(tmpFile);
+            }
         }
 
         private async void OnUnstageChunk(object _1, RoutedEventArgs _2)
@@ -1739,12 +1748,21 @@ namespace SourceGit.Views
             var tmpFile = Path.GetTempFileName();
             patch.Generate(tmpFile, true);
 
-            using var lockWatcher = repo.LockWatcher();
-            await new Commands.Apply(repo.FullPath, tmpFile, true, "nowarn", "--cache --index --reverse").ExecAsync();
+            try
+            {
+                using var lockWatcher = repo.LockWatcher();
+                var succ = await new Commands.Apply(repo.FullPath, tmpFile, true, "nowarn", "--cache --index --reverse").ExecAsync();
+                if (!succ)
+                    return;
 
-            vm.BlockNavigation.UpdateByChunk(chunk);
-            repo.MarkWorkingCopyDirtyManually();
-            File.Delete(tmpFile);
+                vm.SelectedChunk = null;
+                vm.BlockNavigation.UpdateByChunk(chunk);
+                repo.MarkWorkingCopyDirtyManually();
+            }
+            finally
+            {
+                File.Delete(tmpFile);
+            }
         }
 
         private async void OnDiscardChunk(object _1, RoutedEventArgs _2)
@@ -1765,12 +1783,21 @@ namespace SourceGit.Views
             var tmpFile = Path.GetTempFileName();
             patch.Generate(tmpFile, true);
 
-            using var lockWatcher = repo.LockWatcher();
-            await new Commands.Apply(repo.FullPath, tmpFile, true, "nowarn", "--reverse").ExecAsync();
+            try
+            {
+                using var lockWatcher = repo.LockWatcher();
+                var succ = await new Commands.Apply(repo.FullPath, tmpFile, true, "nowarn", "--reverse").ExecAsync();
+                if (!succ)
+                    return;
 
-            vm.BlockNavigation.UpdateByChunk(chunk);
-            repo.MarkWorkingCopyDirtyManually();
-            File.Delete(tmpFile);
+                vm.SelectedChunk = null;
+                vm.BlockNavigation.UpdateByChunk(chunk);
+                repo.MarkWorkingCopyDirtyManually();
+            }
+            finally
+            {
+                File.Delete(tmpFile);
+            }
         }
 
         private ViewModels.TextDiffSelectedChunk _selectedChunk = null;

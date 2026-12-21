@@ -474,13 +474,14 @@
                   <TextBox Margin="0,4,0,0" CornerRadius="3" Height="28" Text="{Binding Name, Mode=TwoWay}"/>
 
                   <TextBlock Margin="0,12,0,0" Text="{DynamicResource Text.Configure.CustomAction.Scope}"/>
-                  <ComboBox Margin="0,4,0,0" Height="28" HorizontalAlignment="Stretch" SelectedIndex="{Binding Scope, Mode=TwoWay}">
-                    <ComboBoxItem Content="{DynamicResource Text.Configure.CustomAction.Scope.Repository}"/>
-                    <ComboBoxItem Content="{DynamicResource Text.Configure.CustomAction.Scope.Commit}"/>
-                    <ComboBoxItem Content="{DynamicResource Text.Configure.CustomAction.Scope.Branch}"/>
-                    <ComboBoxItem Content="{DynamicResource Text.Configure.CustomAction.Scope.Tag}"/>
-                    <ComboBoxItem Content="{DynamicResource Text.Configure.CustomAction.Scope.Remote}"/>
-                    <ComboBoxItem Content="{DynamicResource Text.Configure.CustomAction.Scope.File}"/>
+                  <ComboBox Margin="0,4,0,0" Height="28" HorizontalAlignment="Stretch"
+                            ItemsSource="{ReflectionBinding CustomActionScopeLabels, Source={x:Static vm:Preferences.Instance}}"
+                            SelectedIndex="{Binding Scope, Mode=TwoWay}">
+                    <ComboBox.ItemTemplate>
+                      <DataTemplate x:DataType="vm:LocalizedText">
+                        <TextBlock Text="{Binding Text}"/>
+                      </DataTemplate>
+                    </ComboBox.ItemTemplate>
                   </ComboBox>
 
                   <TextBlock Margin="0,12,0,0" Text="{DynamicResource Text.Configure.CustomAction.InputControls}"/>

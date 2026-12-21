@@ -46,11 +46,13 @@
                Focusable="True"
                PasswordChar="*"
                RevealPassword="{Binding #ToggleShowPassword.IsChecked, Mode=OneWay}"
-               HorizontalAlignment="Stretch">
+               HorizontalAlignment="Stretch"
+               LostFocus="OnPassphraseLostFocus">
         <TextBox.InnerRightContent>
           <ToggleButton Grid.Column="6"
                         x:Name="ToggleShowPassword"
                         Classes="toggle_untracked"
+                        Focusable="False"
                         Width="26" Height="14"/>
         </TextBox.InnerRightContent>
       </TextBox>

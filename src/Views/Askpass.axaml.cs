@@ -26,6 +26,11 @@ namespace SourceGit.Views
             App.Quit(-1);
         }
 
+        private void OnPassphraseLostFocus(object sender, RoutedEventArgs e)
+        {
+            ToggleShowPassword.IsChecked = false;
+        }
+
         private void EnterPassword(object _1, RoutedEventArgs _2)
         {
             var passphrase = TxtPassphrase.Text ?? string.Empty;

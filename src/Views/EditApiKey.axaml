@@ -71,11 +71,13 @@
                RevealPassword="{Binding #ToggleShowPassword.IsChecked, Mode=OneWay}"
                Text="{Binding KeyToAccess, Mode=TwoWay}"
                IsEnabled="{Binding IsValidStorage}"
-               IsVisible="{Binding Storage, Converter={x:Static ObjectConverters.NotEqual}, ConverterParameter={x:Static ai:ApiKeyStorage.EnvironmentVariable}}">
+               IsVisible="{Binding Storage, Converter={x:Static ObjectConverters.NotEqual}, ConverterParameter={x:Static ai:ApiKeyStorage.EnvironmentVariable}}"
+               LostFocus="OnApiKeyLostFocus">
         <TextBox.InnerRightContent>
           <ToggleButton Grid.Column="6"
                         x:Name="ToggleShowPassword"
                         Classes="toggle_untracked"
+                        Focusable="False"
                         Width="26" Height="14"/>
         </TextBox.InnerRightContent>
       </TextBox>

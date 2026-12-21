@@ -25,6 +25,8 @@
   <x:String x:Key="Text.App.HideOthers" xml:space="preserve">Amaga els altres</x:String>
   <x:String x:Key="Text.App.ShowAll" xml:space="preserve">Mostra-ho tot</x:String>
   <x:String x:Key="Text.Apply.3Way" xml:space="preserve">Fusió a 3 bandes</x:String>
+  <x:String x:Key="Text.Apply.CommitChanges" xml:space="preserve">Fes la comissió dels canvis</x:String>
+  <x:String x:Key="Text.Apply.CommitChanges.Tip" xml:space="preserve">Utilitza `git am` en lloc de `git apply`</x:String>
   <x:String x:Key="Text.Apply.File.Placeholder" xml:space="preserve">Seleccioneu el fitxer de pedaç que cal aplicar</x:String>
   <x:String x:Key="Text.Apply.IgnoreWS" xml:space="preserve">Ignora els canvis d'espais en blanc</x:String>
   <x:String x:Key="Text.Apply.Source" xml:space="preserve">Origen:</x:String>
@@ -80,6 +82,7 @@
   <x:String x:Key="Text.BranchCM.InteractiveRebase.Manually" xml:space="preserve">Fes rebase interactiu de ${0}$ sobre ${1}$</x:String>
   <x:String x:Key="Text.BranchCM.Merge" xml:space="preserve">Fusiona ${0}$ a ${1}$...</x:String>
   <x:String x:Key="Text.BranchCM.MergeMultiBranches" xml:space="preserve">Fusiona les {0} branques seleccionades amb l'actual...</x:String>
+  <x:String x:Key="Text.BranchCM.Pin" xml:space="preserve">Fixa ${0}$</x:String>
   <x:String x:Key="Text.BranchCM.Pull" xml:space="preserve">Baixa ${0}$...</x:String>
   <x:String x:Key="Text.BranchCM.PullInto" xml:space="preserve">Baixa ${0}$ a ${1}$...</x:String>
   <x:String x:Key="Text.BranchCM.Push" xml:space="preserve">Puja ${0}$...</x:String>
@@ -88,6 +91,8 @@
   <x:String x:Key="Text.BranchCM.ResetToSelectedCommit" xml:space="preserve">Restableix ${0}$ a ${1}$...</x:String>
   <x:String x:Key="Text.BranchCM.SwitchToWorktree" xml:space="preserve">Canvia a ${0}$ (arbre de treball)</x:String>
   <x:String x:Key="Text.BranchCM.Tracking" xml:space="preserve">Estableix la branca de seguiment...</x:String>
+  <x:String x:Key="Text.BranchCM.Unpin" xml:space="preserve">Deixa de fixar ${0}$</x:String>
+  <x:String x:Key="Text.BranchCM.UnsetUpstream" xml:space="preserve">Suprimeix la font ${0}$</x:String>
   <x:String x:Key="Text.BranchTree.Ahead" xml:space="preserve">{0} comissions per davant</x:String>
   <x:String x:Key="Text.BranchTree.AheadBehind" xml:space="preserve">{0} comissions per davant, {1} comissions per darrere</x:String>
   <x:String x:Key="Text.BranchTree.Behind" xml:space="preserve">{0} comissions per darrere</x:String>
@@ -352,6 +357,7 @@
   <x:String x:Key="Text.DeinitSubmodule.Path" xml:space="preserve">Submòdul:</x:String>
   <x:String x:Key="Text.DeleteBranch" xml:space="preserve">Suprimeix la branca</x:String>
   <x:String x:Key="Text.DeleteBranch.Branch" xml:space="preserve">Branca:</x:String>
+  <x:String x:Key="Text.DeleteBranch.DeleteAttachedWorktree" xml:space="preserve">Suprimeix l'arbre de treball d'aquesta branca</x:String>
   <x:String x:Key="Text.DeleteBranch.Force" xml:space="preserve">Força la supressió encara que contingui comissions sense fusionar</x:String>
   <x:String x:Key="Text.DeleteBranch.IsRemoteTip" xml:space="preserve">Esteu a punt de suprimir una branca remota!!!</x:String>
   <x:String x:Key="Text.DeleteBranch.WithTrackingRemote" xml:space="preserve">Suprimeix també la branca remota ${0}$</x:String>
@@ -416,6 +422,12 @@
   <x:String x:Key="Text.Discard.IncludeUntracked" xml:space="preserve">Inclou els fitxers no seguits</x:String>
   <x:String x:Key="Text.Discard.Total" xml:space="preserve">Es descartaran {0} canvis</x:String>
   <x:String x:Key="Text.Discard.Warning" xml:space="preserve">No es pot desfer aquesta acció!!!</x:String>
+  <x:String x:Key="Text.EditApiKey" xml:space="preserve">Edita la clau de l'API</x:String>
+  <x:String x:Key="Text.EditApiKey.ApiKey" xml:space="preserve">Clau de l'API</x:String>
+  <x:String x:Key="Text.EditApiKey.EnvironmentVariable" xml:space="preserve">Variable d'entorn</x:String>
+  <x:String x:Key="Text.EditApiKey.InvalidStorage" xml:space="preserve">Per desar la clau al gestor de credencials del sistema a Linux, heu d'instal·lar `secret-tool`</x:String>
+  <x:String x:Key="Text.EditApiKey.Server" xml:space="preserve">Servidor</x:String>
+  <x:String x:Key="Text.EditApiKey.Storage" xml:space="preserve">Emmagatzematge</x:String>
   <x:String x:Key="Text.EditBranchDescription" xml:space="preserve">Edita la descripció de la branca</x:String>
   <x:String x:Key="Text.EditBranchDescription.Target" xml:space="preserve">Objectiu:</x:String>
   <x:String x:Key="Text.EditRepositoryNode.Bookmark" xml:space="preserve">Marcador:</x:String>
@@ -517,6 +529,8 @@
   <x:String x:Key="Text.GitLFS.Remote" xml:space="preserve">Remot:</x:String>
   <x:String x:Key="Text.GitLFS.Track" xml:space="preserve">Segueix els fitxers anomenats «{0}»</x:String>
   <x:String x:Key="Text.GitLFS.TrackByExtension" xml:space="preserve">Segueix tots els fitxers *{0}</x:String>
+  <x:String x:Key="Text.GotoLine" xml:space="preserve">Vés a la línia</x:String>
+  <x:String x:Key="Text.GotoLine.Range" xml:space="preserve">Lín. {0} - {1}</x:String>
   <x:String x:Key="Text.GotoRevisionSelector" xml:space="preserve">Selecciona una comissió</x:String>
   <x:String x:Key="Text.Histories.AdvancedOptions" xml:space="preserve">Opcions avançades</x:String>
   <x:String x:Key="Text.Histories.Header.Author" xml:space="preserve">AUTOR</x:String>
@@ -574,6 +588,7 @@
   <x:String x:Key="Text.Init.CommandTip" xml:space="preserve">Voleu executar l'ordre `git init` en aquesta ruta?</x:String>
   <x:String x:Key="Text.Init.ErrorMessageTip" xml:space="preserve">No s'ha pogut obrir el repositori. Motiu:  </x:String>
   <x:String x:Key="Text.Init.Path" xml:space="preserve">Ruta:</x:String>
+  <x:String x:Key="Text.InProgress.Am" xml:space="preserve">Aplicació de pedaços en curs</x:String>
   <x:String x:Key="Text.InProgress.CherryPick" xml:space="preserve">Cherry-pick en curs.</x:String>
   <x:String x:Key="Text.InProgress.CherryPick.Head" xml:space="preserve">S'està processant la comissió</x:String>
   <x:String x:Key="Text.InProgress.Merge" xml:space="preserve">Fusió en curs.</x:String>
@@ -698,6 +713,7 @@
   <x:String x:Key="Text.Preferences.DiffMerge.Type" xml:space="preserve">Eina</x:String>
   <x:String x:Key="Text.Preferences.General" xml:space="preserve">GENERAL</x:String>
   <x:String x:Key="Text.Preferences.General.Check4UpdatesOnStartup" xml:space="preserve">Comprova si hi ha actualitzacions a l'inici</x:String>
+  <x:String x:Key="Text.Preferences.General.CheckRepositoryStatusOnWelcome" xml:space="preserve">Comprova l'estat dels repositoris en obrir la pàgina de benvinguda</x:String>
   <x:String x:Key="Text.Preferences.General.DateFormat" xml:space="preserve">Format de data</x:String>
   <x:String x:Key="Text.Preferences.General.EnableCompactFolders" xml:space="preserve">Activa les carpetes compactes a l'arbre de canvis</x:String>
   <x:String x:Key="Text.Preferences.General.Locale" xml:space="preserve">Idioma</x:String>
@@ -824,6 +840,11 @@
   <x:String x:Key="Text.Repository.FilterCommits.Expand" xml:space="preserve">Desplega els filtres</x:String>
   <x:String x:Key="Text.Repository.FilterCommits.Include" xml:space="preserve">Filtra al graf de comissions</x:String>
   <x:String x:Key="Text.Repository.FilterCommits.Summary" xml:space="preserve">filtre(s) actiu(s)</x:String>
+  <x:String x:Key="Text.Repository.FocusOnCurrentBranch" xml:space="preserve">Centra't en la branca actual
+  
+Quan s'activa, s'esborren tots els filtres de l'historial i a la pàgina «Tauler» només es mostren les comissions que pertanyen a la branca actual o a la seva font (si en té).
+
+Si afegiu manualment un filtre de l'historial de branca/etiqueta, aquesta opció es desactiva automàticament.</x:String>
   <x:String x:Key="Text.Repository.HistoriesLayout" xml:space="preserve">DISPOSICIÓ</x:String>
   <x:String x:Key="Text.Repository.HistoriesLayout.Horizontal" xml:space="preserve">Horitzontal</x:String>
   <x:String x:Key="Text.Repository.HistoriesLayout.Vertical" xml:space="preserve">Vertical</x:String>
@@ -837,10 +858,12 @@
   <x:String x:Key="Text.Repository.OpenAsFolder" xml:space="preserve">Obre com a carpeta</x:String>
   <x:String x:Key="Text.Repository.OpenIn" xml:space="preserve">Obre a {0}</x:String>
   <x:String x:Key="Text.Repository.OpenWithExternalTools" xml:space="preserve">Obre amb eines externes</x:String>
+  <x:String x:Key="Text.Repository.PinnedBranches" xml:space="preserve">BRANQUES FIXADES</x:String>
   <x:String x:Key="Text.Repository.Remotes" xml:space="preserve">REMOTS</x:String>
   <x:String x:Key="Text.Repository.Remotes.Add" xml:space="preserve">Afegeix un remot</x:String>
   <x:String x:Key="Text.Repository.Resolve" xml:space="preserve">RESOL</x:String>
   <x:String x:Key="Text.Repository.Search" xml:space="preserve">CERCA COMISSIONS</x:String>
+  <x:String x:Key="Text.Repository.Search.Back" xml:space="preserve">Torna a les branques</x:String>
   <x:String x:Key="Text.Repository.Search.ByAuthor" xml:space="preserve">Autor</x:String>
   <x:String x:Key="Text.Repository.Search.ByContent" xml:space="preserve">Contingut</x:String>
   <x:String x:Key="Text.Repository.Search.ByMessage" xml:space="preserve">Missatge</x:String>
@@ -1033,8 +1056,10 @@
   <x:String x:Key="Text.Welcome.OpenAllInNode" xml:space="preserve">Obre tots els repositoris</x:String>
   <x:String x:Key="Text.Welcome.OpenOrInit" xml:space="preserve">Obre el repositori</x:String>
   <x:String x:Key="Text.Welcome.OpenTerminal" xml:space="preserve">Obre el terminal</x:String>
+  <x:String x:Key="Text.Welcome.RefreshStatus" xml:space="preserve">Actualitza l'estat</x:String>
   <x:String x:Key="Text.Welcome.ScanDefaultCloneDir" xml:space="preserve">Torna a escanejar els repositoris al directori de clonació per defecte</x:String>
   <x:String x:Key="Text.Welcome.Search" xml:space="preserve">Cerca repositoris...</x:String>
+  <x:String x:Key="Text.Welcome.ToggleStatusCheck" xml:space="preserve">Comprova l'estat dels repositoris en obrir la pàgina de benvinguda</x:String>
   <x:String x:Key="Text.WorkingCopy" xml:space="preserve">Canvis locals</x:String>
   <x:String x:Key="Text.WorkingCopy.AddToGitIgnore" xml:space="preserve">Git Ignore</x:String>
   <x:String x:Key="Text.WorkingCopy.AddToGitIgnore.Extension" xml:space="preserve">Ignora tots els fitxers *{0}</x:String>
@@ -1066,8 +1091,10 @@
   <x:String x:Key="Text.WorkingCopy.ExpandSidebar" xml:space="preserve">Mostra la barra lateral</x:String>
   <x:String x:Key="Text.WorkingCopy.FilterChanges" xml:space="preserve">Filtra els canvis...</x:String>
   <x:String x:Key="Text.WorkingCopy.IncludeUntracked" xml:space="preserve">INCLOU ELS FITXERS NO SEGUITS</x:String>
+  <x:String x:Key="Text.WorkingCopy.IssueLinks" xml:space="preserve">Enllaços a incidències</x:String>
   <x:String x:Key="Text.WorkingCopy.NoCommitHistories" xml:space="preserve">NO HI HA MISSATGES D'ENTRADA RECENTS</x:String>
   <x:String x:Key="Text.WorkingCopy.NoCommitTemplates" xml:space="preserve">NO HI HA PLANTILLES DE COMISSIÓ</x:String>
+  <x:String x:Key="Text.WorkingCopy.NoIssueLinksFound" xml:space="preserve">NO S'HAN TROBAT ENLLAÇOS A INCIDÈNCIES AL MISSATGE DE COMISSIÓ</x:String>
   <x:String x:Key="Text.WorkingCopy.NoVerify" xml:space="preserve">Sense verificació</x:String>
   <x:String x:Key="Text.WorkingCopy.ResetAuthor" xml:space="preserve">Restableix l'autor</x:String>
   <x:String x:Key="Text.WorkingCopy.SignOff" xml:space="preserve">SignOff</x:String>

@@ -1101,6 +1101,30 @@ namespace SourceGit.Views
                     };
                     menu.Items.Add(tracking);
                 }
+
+                if (!string.IsNullOrEmpty(branch.Upstream))
+                {
+                    var upstreamName = upstream?.FriendlyName
+                        ?? (branch.Upstream.StartsWith("refs/remotes/", StringComparison.Ordinal)
+                            ? branch.Upstream.Substring("refs/remotes/".Length)
+                            : branch.Upstream);
+
+                    var unsetUpstream = new MenuItem();
+                    unsetUpstream.Header = App.Text("BranchCM.UnsetUpstream", upstreamName);
+                    unsetUpstream.Icon = this.CreateMenuIcon("Icons.Undo");
+                    unsetUpstream.Click += async (_, e) =>
+                    {
+                        var log = repo.CreateLog("Unset Upstream");
+                        var succ = await new Commands.Branch(repo.FullPath, branch.Name)
+                            .Use(log)
+                            .SetUpstreamAsync(null);
+                        log.Complete();
+                        if (succ)
+                            repo.MarkBranchesDirtyManually();
+                        e.Handled = true;
+                    };
+                    menu.Items.Add(unsetUpstream);
+                }
             }
 
             var archive = new MenuItem();

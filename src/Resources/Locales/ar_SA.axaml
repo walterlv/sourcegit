@@ -1,0 +1,1121 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ResourceDictionary.MergedDictionaries>
+    <ResourceInclude Source="avares://SourceGit/Resources/Locales/en_US.axaml"/>
+  </ResourceDictionary.MergedDictionaries>
+
+  <x:String x:Key="Text.About" xml:space="preserve">حول</x:String>
+  <x:String x:Key="Text.About.Menu" xml:space="preserve">حول SourceGit</x:String>
+  <x:String x:Key="Text.About.ReleaseDate" xml:space="preserve">تاريخ الإصدار: {0}</x:String>
+  <x:String x:Key="Text.About.ReleaseNotes" xml:space="preserve">ملاحظات الإصدار</x:String>
+  <x:String x:Key="Text.About.SubTitle" xml:space="preserve">عميل Git رسومي مفتوح المصدر ومجاني</x:String>
+  <x:String x:Key="Text.AddToIgnore" xml:space="preserve">إضافة الملف (الملفات) إلى قائمة التجاهل</x:String>
+  <x:String x:Key="Text.AddToIgnore.Pattern" xml:space="preserve">النمط:</x:String>
+  <x:String x:Key="Text.AddToIgnore.Storage" xml:space="preserve">ملف التخزين:</x:String>
+  <x:String x:Key="Text.AddWorktree" xml:space="preserve">إضافة Worktree</x:String>
+  <x:String x:Key="Text.AddWorktree.Location" xml:space="preserve">الموقع:</x:String>
+  <x:String x:Key="Text.AddWorktree.Location.Placeholder" xml:space="preserve">المسار إلى هذا Worktree. المسار النسبي مدعوم.</x:String>
+  <x:String x:Key="Text.AddWorktree.Name" xml:space="preserve">اسم الفرع:</x:String>
+  <x:String x:Key="Text.AddWorktree.Name.Placeholder" xml:space="preserve">اختياري. الافتراضي هو اسم مجلد الوجهة.</x:String>
+  <x:String x:Key="Text.AIAssistant" xml:space="preserve">المساعد الذكي</x:String>
+  <x:String x:Key="Text.AIAssistant.Model" xml:space="preserve">النموذج</x:String>
+  <x:String x:Key="Text.AIAssistant.Regen" xml:space="preserve">إعادة التوليد</x:String>
+  <x:String x:Key="Text.AIAssistant.Tip" xml:space="preserve">استخدم الذكاء الاصطناعي لتوليد رسالة الإيداع</x:String>
+  <x:String x:Key="Text.AIAssistant.Use" xml:space="preserve">استخدام</x:String>
+  <x:String x:Key="Text.App.Hide" xml:space="preserve">إخفاء SourceGit</x:String>
+  <x:String x:Key="Text.App.HideOthers" xml:space="preserve">إخفاء البقية</x:String>
+  <x:String x:Key="Text.App.ShowAll" xml:space="preserve">إظهار الكل</x:String>
+  <x:String x:Key="Text.Apply.3Way" xml:space="preserve">دمج ثلاثي الاتجاهات</x:String>
+  <x:String x:Key="Text.Apply.CommitChanges" xml:space="preserve">إيداع التغييرات</x:String>
+  <x:String x:Key="Text.Apply.CommitChanges.Tip" xml:space="preserve">استخدم `git am` بدلًا من `git apply`</x:String>
+  <x:String x:Key="Text.Apply.File.Placeholder" xml:space="preserve">اختر ملف التصحيح (Patch) المراد تطبيقه</x:String>
+  <x:String x:Key="Text.Apply.IgnoreWS" xml:space="preserve">تجاهل تغييرات المسافات</x:String>
+  <x:String x:Key="Text.Apply.Source" xml:space="preserve">المصدر:</x:String>
+  <x:String x:Key="Text.Apply.Source.File" xml:space="preserve">ملف</x:String>
+  <x:String x:Key="Text.Apply.Source.Clipboard" xml:space="preserve">الحافظة</x:String>
+  <x:String x:Key="Text.Apply.Title" xml:space="preserve">تطبيق التصحيح (Patch)</x:String>
+  <x:String x:Key="Text.Apply.WS" xml:space="preserve">المسافات:</x:String>
+  <x:String x:Key="Text.ApplyStash" xml:space="preserve">تطبيق الحفظ المؤقت</x:String>
+  <x:String x:Key="Text.ApplyStash.DropAfterApply" xml:space="preserve">حذف بعد التطبيق</x:String>
+  <x:String x:Key="Text.ApplyStash.RestoreIndex" xml:space="preserve">استعادة تغييرات الفهرس</x:String>
+  <x:String x:Key="Text.ApplyStash.Stash" xml:space="preserve">الحفظ المؤقت:</x:String>
+  <x:String x:Key="Text.Archive" xml:space="preserve">أرشفة...</x:String>
+  <x:String x:Key="Text.Archive.File" xml:space="preserve">حفظ الأرشيف في:</x:String>
+  <x:String x:Key="Text.Archive.File.Placeholder" xml:space="preserve">اختر مسار ملف الأرشيف</x:String>
+  <x:String x:Key="Text.Archive.Revision" xml:space="preserve">المراجعة:</x:String>
+  <x:String x:Key="Text.Archive.Title" xml:space="preserve">أرشفة</x:String>
+  <x:String x:Key="Text.Askpass" xml:space="preserve">SourceGit Askpass</x:String>
+  <x:String x:Key="Text.Askpass.Passphrase" xml:space="preserve">أدخل عبارة المرور:</x:String>
+  <x:String x:Key="Text.AssumeUnchanged" xml:space="preserve">ملفات مفترضة كغير متغيرة</x:String>
+  <x:String x:Key="Text.AssumeUnchanged.Empty" xml:space="preserve">لا توجد ملفات مفترضة كغير متغيرة</x:String>
+  <x:String x:Key="Text.Avatar.Load" xml:space="preserve">تحميل صورة...</x:String>
+  <x:String x:Key="Text.Avatar.Refetch" xml:space="preserve">تحديث</x:String>
+  <x:String x:Key="Text.Bisect" xml:space="preserve">Bisect</x:String>
+  <x:String x:Key="Text.Bisect.Abort" xml:space="preserve">إلغاء</x:String>
+  <x:String x:Key="Text.Bisect.Bad" xml:space="preserve">سيئ</x:String>
+  <x:String x:Key="Text.Bisect.Good" xml:space="preserve">جيد</x:String>
+  <x:String x:Key="Text.Bisect.Skip" xml:space="preserve">تخطٍّ</x:String>
+  <x:String x:Key="Text.Bisect.WaitingForCheckoutAnother" xml:space="preserve">Bisect قيد التنفيذ. بدّل إلى إيداع آخر ثم حدّده على أنه جيد أو سيئ.</x:String>
+  <x:String x:Key="Text.Bisect.WaitingForFirstBad" xml:space="preserve">Bisect قيد التنفيذ. حدّد الإيداع الحالي على أنه سيئ، أو بدّل إلى إيداع آخر ثم حدّده على أنه سيئ.</x:String>
+  <x:String x:Key="Text.Bisect.WaitingForFirstGood" xml:space="preserve">Bisect قيد التنفيذ. حدّد الإيداع الحالي على أنه جيد أو سيئ، ثم بدّل إلى إيداع آخر.</x:String>
+  <x:String x:Key="Text.Bisect.WaitingForMark" xml:space="preserve">Bisect قيد التنفيذ. هل HEAD الحالي جيد أم سيئ؟</x:String>
+  <x:String x:Key="Text.Blame" xml:space="preserve">Blame</x:String>
+  <x:String x:Key="Text.Blame.BlameOnPreviousRevision" xml:space="preserve">Blame على المراجعة السابقة</x:String>
+  <x:String x:Key="Text.Blame.IgnoreWhitespace" xml:space="preserve">تجاهل تغييرات المسافات</x:String>
+  <x:String x:Key="Text.Blame.Tips" xml:space="preserve">عند النقر على SHA الإيداع مع الضغط على Ctrl (في Windows أو Linux) أو ⌘ (في macOS)، تُعاد بناء بيانات Blame استنادًا إلى تلك المراجعة.</x:String>
+  <x:String x:Key="Text.Blame.TypeNotSupported" xml:space="preserve">أمر Blame غير مدعوم لهذا الملف!!!</x:String>
+  <x:String x:Key="Text.BranchCM.Checkout" xml:space="preserve">التبديل إلى ${0}$...</x:String>
+  <x:String x:Key="Text.BranchCM.CheckoutAsWorktree" xml:space="preserve">التبديل إلى ${0}$ كـ Worktree...</x:String>
+  <x:String x:Key="Text.BranchCM.CompareTwo" xml:space="preserve">مقارنة الفرعين المحددين</x:String>
+  <x:String x:Key="Text.BranchCM.CompareWith" xml:space="preserve">المقارنة مع...</x:String>
+  <x:String x:Key="Text.BranchCM.CompareWithHead" xml:space="preserve">المقارنة مع HEAD</x:String>
+  <x:String x:Key="Text.BranchCM.CompareWithSpecial" xml:space="preserve">المقارنة مع ${0}$</x:String>
+  <x:String x:Key="Text.BranchCM.CopyName" xml:space="preserve">نسخ اسم الفرع</x:String>
+  <x:String x:Key="Text.BranchCM.CreatePR" xml:space="preserve">إنشاء طلب سحب...</x:String>
+  <x:String x:Key="Text.BranchCM.CreatePRForUpstream" xml:space="preserve">إنشاء طلب سحب للمنبع ${0}$...</x:String>
+  <x:String x:Key="Text.BranchCM.CustomAction" xml:space="preserve">إجراء مخصص</x:String>
+  <x:String x:Key="Text.BranchCM.Delete" xml:space="preserve">حذف ${0}$...</x:String>
+  <x:String x:Key="Text.BranchCM.DeleteMultiBranches" xml:space="preserve">حذف الفروع المحددة ({0})...</x:String>
+  <x:String x:Key="Text.BranchCM.EditDescription" xml:space="preserve">تعديل وصف ${0}$...</x:String>
+  <x:String x:Key="Text.BranchCM.FastForward" xml:space="preserve">التقديم السريع إلى ${0}$</x:String>
+  <x:String x:Key="Text.BranchCM.FetchInto" xml:space="preserve">جلب ${0}$ إلى ${1}$</x:String>
+  <x:String x:Key="Text.BranchCM.Finish" xml:space="preserve">Git Flow - إنهاء ${0}$...</x:String>
+  <x:String x:Key="Text.BranchCM.InteractiveRebase.Manually" xml:space="preserve">إعادة التأسيس التفاعلية لـ ${0}$ فوق ${1}$</x:String>
+  <x:String x:Key="Text.BranchCM.Merge" xml:space="preserve">دمج ${0}$ في ${1}$...</x:String>
+  <x:String x:Key="Text.BranchCM.MergeMultiBranches" xml:space="preserve">دمج الفروع المحددة ({0}) في الفرع الحالي...</x:String>
+  <x:String x:Key="Text.BranchCM.Pin" xml:space="preserve">تثبيت ${0}$</x:String>
+  <x:String x:Key="Text.BranchCM.Pull" xml:space="preserve">سحب ${0}$...</x:String>
+  <x:String x:Key="Text.BranchCM.PullInto" xml:space="preserve">سحب ${0}$ إلى ${1}$...</x:String>
+  <x:String x:Key="Text.BranchCM.Push" xml:space="preserve">دفع ${0}$...</x:String>
+  <x:String x:Key="Text.BranchCM.Rebase" xml:space="preserve">إعادة تأسيس ${0}$ فوق ${1}$...</x:String>
+  <x:String x:Key="Text.BranchCM.Rename" xml:space="preserve">إعادة تسمية ${0}$...</x:String>
+  <x:String x:Key="Text.BranchCM.ResetToSelectedCommit" xml:space="preserve">إعادة تعيين ${0}$ إلى ${1}$...</x:String>
+  <x:String x:Key="Text.BranchCM.SwitchToWorktree" xml:space="preserve">التبديل إلى ${0}$ (Worktree)</x:String>
+  <x:String x:Key="Text.BranchCM.Tracking" xml:space="preserve">تعيين فرع التتبع...</x:String>
+  <x:String x:Key="Text.BranchCM.Unpin" xml:space="preserve">إلغاء تثبيت ${0}$</x:String>
+  <x:String x:Key="Text.BranchCM.UnsetUpstream" xml:space="preserve">إلغاء تعيين المنبع لـ ${0}$</x:String>
+  <x:String x:Key="Text.BranchTree.Ahead" xml:space="preserve">إيداعات متقدمة: {0}</x:String>
+  <x:String x:Key="Text.BranchTree.AheadBehind" xml:space="preserve">إيداعات متقدمة: {0}، إيداعات متأخرة: {1}</x:String>
+  <x:String x:Key="Text.BranchTree.Behind" xml:space="preserve">إيداعات متأخرة: {0}</x:String>
+  <x:String x:Key="Text.BranchTree.InvalidUpstream" xml:space="preserve">غير صالح</x:String>
+  <x:String x:Key="Text.BranchTree.PushURL" xml:space="preserve">عنوان الدفع</x:String>
+  <x:String x:Key="Text.BranchTree.Remote" xml:space="preserve">البعيد</x:String>
+  <x:String x:Key="Text.BranchTree.Status" xml:space="preserve">الحالة</x:String>
+  <x:String x:Key="Text.BranchTree.Tracking" xml:space="preserve">التتبع</x:String>
+  <x:String x:Key="Text.BranchTree.URL" xml:space="preserve">العنوان</x:String>
+  <x:String x:Key="Text.BranchTree.Worktree" xml:space="preserve">Worktree</x:String>
+  <x:String x:Key="Text.Cancel" xml:space="preserve">إلغاء</x:String>
+  <x:String x:Key="Text.ChangeCM.CheckoutFirstParentRevision" xml:space="preserve">إعادة تعيين إلى مراجعة الأصل</x:String>
+  <x:String x:Key="Text.ChangeCM.CheckoutThisRevision" xml:space="preserve">إعادة التعيين إلى هذه المراجعة</x:String>
+  <x:String x:Key="Text.ChangeCM.GenerateCommitMessage" xml:space="preserve">توليد رسالة الإيداع</x:String>
+  <x:String x:Key="Text.ChangeCM.Merge" xml:space="preserve">دمج (مدمج)</x:String>
+  <x:String x:Key="Text.ChangeCM.MergeExternal" xml:space="preserve">دمج (أداة خارجية)</x:String>
+  <x:String x:Key="Text.ChangeCM.ResetFileTo" xml:space="preserve">إعادة تعيين الملف (الملفات) إلى ${0}$</x:String>
+  <x:String x:Key="Text.ChangeDisplayMode" xml:space="preserve">وضع عرض التغييرات</x:String>
+  <x:String x:Key="Text.ChangeDisplayMode.Grid" xml:space="preserve">عرض كقائمة ملفات ومجلدات</x:String>
+  <x:String x:Key="Text.ChangeDisplayMode.List" xml:space="preserve">عرض كقائمة مسارات</x:String>
+  <x:String x:Key="Text.ChangeDisplayMode.Tree" xml:space="preserve">عرض كشجرة نظام الملفات</x:String>
+  <x:String x:Key="Text.ChangeSubmoduleUrl" xml:space="preserve">تغيير عنوان الوحدة الفرعية (Submodule)</x:String>
+  <x:String x:Key="Text.ChangeSubmoduleUrl.Submodule" xml:space="preserve">الوحدة الفرعية:</x:String>
+  <x:String x:Key="Text.ChangeSubmoduleUrl.URL" xml:space="preserve">العنوان:</x:String>
+  <x:String x:Key="Text.Checkout" xml:space="preserve">التبديل إلى فرع</x:String>
+  <x:String x:Key="Text.Checkout.LocalChanges" xml:space="preserve">التغييرات المحلية:</x:String>
+  <x:String x:Key="Text.Checkout.Target" xml:space="preserve">الفرع:</x:String>
+  <x:String x:Key="Text.Checkout.WarnLostCommits" xml:space="preserve">HEAD الحالي يحتوي على إيداعات غير مرتبطة بأي فرع أو وسم! هل تريد المتابعة؟</x:String>
+  <x:String x:Key="Text.Checkout.WarnUpdatingSubmodules" xml:space="preserve">الوحدات الفرعية التالية تحتاج إلى تحديث:{0}هل تريد تحديثها؟</x:String>
+  <x:String x:Key="Text.Checkout.WithFastForward" xml:space="preserve">التبديل والتقديم السريع</x:String>
+  <x:String x:Key="Text.Checkout.WithFastForward.Upstream" xml:space="preserve">التقديم السريع إلى:</x:String>
+  <x:String x:Key="Text.CheckoutAsWorktree" xml:space="preserve">التبديل إلى فرع كـ Worktree</x:String>
+  <x:String x:Key="Text.CheckoutAsWorktree.LocalBranch" xml:space="preserve">الفرع المحلي:</x:String>
+  <x:String x:Key="Text.CheckoutAsWorktree.NewBranchName" xml:space="preserve">اسم الفرع الجديد:</x:String>
+  <x:String x:Key="Text.CheckoutAsWorktree.NewBranchName.Placeholder" xml:space="preserve">اختياري. الافتراضي هو اسم مجلد الوجهة.</x:String>
+  <x:String x:Key="Text.CheckoutAsWorktree.RemoteBranch" xml:space="preserve">الفرع البعيد:</x:String>
+  <x:String x:Key="Text.CheckoutAsWorktree.Tracking" xml:space="preserve">يتتبّع هذا الفرع البعيد.</x:String>
+  <x:String x:Key="Text.CheckoutAsWorktree.WorktreePath" xml:space="preserve">مسار Worktree:</x:String>
+  <x:String x:Key="Text.CheckoutAsWorktree.WorktreePath.Placeholder" xml:space="preserve">المسار إلى هذا Worktree. المسار النسبي مدعوم.</x:String>
+  <x:String x:Key="Text.CheckoutBranchFromStash" xml:space="preserve">التبديل إلى فرع من الحفظ المؤقت</x:String>
+  <x:String x:Key="Text.CheckoutBranchFromStash.Branch" xml:space="preserve">فرع جديد:</x:String>
+  <x:String x:Key="Text.CheckoutBranchFromStash.Stash" xml:space="preserve">الحفظ المؤقت:</x:String>
+  <x:String x:Key="Text.CheckoutDetached" xml:space="preserve">التبديل إلى إيداع أو وسم</x:String>
+  <x:String x:Key="Text.CheckoutDetached.Target" xml:space="preserve">الهدف:</x:String>
+  <x:String x:Key="Text.CheckoutDetached.Warning" xml:space="preserve">تحذير: بعد تنفيذ هذا الإجراء سيصبح HEAD منفصلًا</x:String>
+  <x:String x:Key="Text.CherryPick" xml:space="preserve">Cherry Pick</x:String>
+  <x:String x:Key="Text.CherryPick.AppendSourceToMessage" xml:space="preserve">إلحاق المصدر برسالة الإيداع</x:String>
+  <x:String x:Key="Text.CherryPick.Commit" xml:space="preserve">الإيداع (الإيداعات):</x:String>
+  <x:String x:Key="Text.CherryPick.CommitChanges" xml:space="preserve">إيداع كل التغييرات</x:String>
+  <x:String x:Key="Text.CherryPick.Mainline" xml:space="preserve">الخط الرئيسي:</x:String>
+  <x:String x:Key="Text.CherryPick.Mainline.Tips" xml:space="preserve">لا يمكن عادةً تنفيذ Cherry Pick على عملية دمج، لأنك لا تعرف أي جانب من الدمج يُعد الخط الرئيسي. يسمح هذا الخيار لـ Cherry Pick بإعادة تطبيق التغيير بالنسبة إلى الأصل المحدد.</x:String>
+  <x:String x:Key="Text.ClearStashes" xml:space="preserve">مسح الحفظ المؤقت</x:String>
+  <x:String x:Key="Text.ClearStashes.Message" xml:space="preserve">أنت على وشك مسح كل الحفظ المؤقت. هل أنت متأكد من المتابعة؟</x:String>
+  <x:String x:Key="Text.Clone" xml:space="preserve">استنساخ مستودع بعيد</x:String>
+  <x:String x:Key="Text.Clone.AdditionalParam" xml:space="preserve">معاملات إضافية:</x:String>
+  <x:String x:Key="Text.Clone.AdditionalParam.Placeholder" xml:space="preserve">وسائط إضافية لاستنساخ المستودع. اختياري.</x:String>
+  <x:String x:Key="Text.Clone.Bookmark" xml:space="preserve">إشارة مرجعية:</x:String>
+  <x:String x:Key="Text.Clone.Group" xml:space="preserve">المجموعة:</x:String>
+  <x:String x:Key="Text.Clone.LocalName" xml:space="preserve">الاسم المحلي:</x:String>
+  <x:String x:Key="Text.Clone.LocalName.Placeholder" xml:space="preserve">اسم المستودع. اختياري.</x:String>
+  <x:String x:Key="Text.Clone.ParentFolder" xml:space="preserve">المجلد الأصل:</x:String>
+  <x:String x:Key="Text.Clone.RecurseSubmodules" xml:space="preserve">تهيئة وتحديث الوحدات الفرعية (Submodules)</x:String>
+  <x:String x:Key="Text.Clone.RemoteURL" xml:space="preserve">عنوان المستودع:</x:String>
+  <x:String x:Key="Text.Close" xml:space="preserve">إغلاق</x:String>
+  <x:String x:Key="Text.CodeEditor" xml:space="preserve">المحرر</x:String>
+  <x:String x:Key="Text.CommandPalette.Branches" xml:space="preserve">الفروع</x:String>
+  <x:String x:Key="Text.CommandPalette.BranchesAndTags" xml:space="preserve">الفروع والوسوم</x:String>
+  <x:String x:Key="Text.CommandPalette.RepositoryActions" xml:space="preserve">إجراءات المستودع المخصصة</x:String>
+  <x:String x:Key="Text.CommandPalette.RevisionFiles" xml:space="preserve">ملفات المراجعة</x:String>
+  <x:String x:Key="Text.CommitCM.Checkout" xml:space="preserve">التبديل إلى الإيداع...</x:String>
+  <x:String x:Key="Text.CommitCM.CherryPick" xml:space="preserve">Cherry-Pick للإيداع...</x:String>
+  <x:String x:Key="Text.CommitCM.CherryPickMultiple" xml:space="preserve">Cherry-Pick...</x:String>
+  <x:String x:Key="Text.CommitCM.CompareWithHead" xml:space="preserve">المقارنة مع HEAD</x:String>
+  <x:String x:Key="Text.CommitCM.CompareWithWorktree" xml:space="preserve">المقارنة مع Worktree</x:String>
+  <x:String x:Key="Text.CommitCM.CopyAuthor" xml:space="preserve">المؤلف</x:String>
+  <x:String x:Key="Text.CommitCM.CopyAuthorTime" xml:space="preserve">وقت التأليف</x:String>
+  <x:String x:Key="Text.CommitCM.CopyCommitMessage" xml:space="preserve">الرسالة</x:String>
+  <x:String x:Key="Text.CommitCM.CopyCommitter" xml:space="preserve">المُودِع</x:String>
+  <x:String x:Key="Text.CommitCM.CopyCommitterTime" xml:space="preserve">وقت الإيداع</x:String>
+  <x:String x:Key="Text.CommitCM.CopySHA" xml:space="preserve">SHA</x:String>
+  <x:String x:Key="Text.CommitCM.CopySubject" xml:space="preserve">العنوان</x:String>
+  <x:String x:Key="Text.CommitCM.CustomAction" xml:space="preserve">إجراء مخصص</x:String>
+  <x:String x:Key="Text.CommitCM.InteractiveRebase" xml:space="preserve">إعادة التأسيس التفاعلية</x:String>
+  <x:String x:Key="Text.CommitCM.InteractiveRebase.Drop" xml:space="preserve">حذف...</x:String>
+  <x:String x:Key="Text.CommitCM.InteractiveRebase.Edit" xml:space="preserve">تعديل...</x:String>
+  <x:String x:Key="Text.CommitCM.InteractiveRebase.Fixup" xml:space="preserve">دمج في الأصل بدون رسالة...</x:String>
+  <x:String x:Key="Text.CommitCM.InteractiveRebase.Manually" xml:space="preserve">إعادة التأسيس التفاعلية لـ ${0}$ فوق ${1}$</x:String>
+  <x:String x:Key="Text.CommitCM.InteractiveRebase.Reword" xml:space="preserve">تعديل الرسالة...</x:String>
+  <x:String x:Key="Text.CommitCM.InteractiveRebase.Squash" xml:space="preserve">دمج في الأصل...</x:String>
+  <x:String x:Key="Text.CommitCM.MergeMultiple" xml:space="preserve">دمج...</x:String>
+  <x:String x:Key="Text.CommitCM.PushRevision" xml:space="preserve">دفع ${0}$ إلى ${1}$...</x:String>
+  <x:String x:Key="Text.CommitCM.Rebase" xml:space="preserve">إعادة تأسيس ${0}$ فوق ${1}$...</x:String>
+  <x:String x:Key="Text.CommitCM.Reset" xml:space="preserve">إعادة تعيين ${0}$ إلى ${1}$...</x:String>
+  <x:String x:Key="Text.CommitCM.Revert" xml:space="preserve">التراجع عن الإيداع...</x:String>
+  <x:String x:Key="Text.CommitCM.SaveAsPatch" xml:space="preserve">حفظ كملف تصحيح (Patch)...</x:String>
+  <x:String x:Key="Text.CommitDetail.Changes" xml:space="preserve">التغييرات</x:String>
+  <x:String x:Key="Text.CommitDetail.Changes.Count" xml:space="preserve">ملف (ملفات) تغيّر</x:String>
+  <x:String x:Key="Text.CommitDetail.Changes.Search" xml:space="preserve">البحث في التغييرات...</x:String>
+  <x:String x:Key="Text.CommitDetail.CollapseToBottom" xml:space="preserve">طيّ التفاصيل</x:String>
+  <x:String x:Key="Text.CommitDetail.Files" xml:space="preserve">الملفات</x:String>
+  <x:String x:Key="Text.CommitDetail.Files.LFS" xml:space="preserve">ملف LFS</x:String>
+  <x:String x:Key="Text.CommitDetail.Files.Search" xml:space="preserve">البحث في الملفات...</x:String>
+  <x:String x:Key="Text.CommitDetail.Files.Submodule" xml:space="preserve">وحدة فرعية (Submodule)</x:String>
+  <x:String x:Key="Text.CommitDetail.Files.Tips" xml:space="preserve">اختر ملفًا لعرض محتواه</x:String>
+  <x:String x:Key="Text.CommitDetail.Info" xml:space="preserve">المعلومات</x:String>
+  <x:String x:Key="Text.CommitDetail.Info.Author" xml:space="preserve">المؤلف</x:String>
+  <x:String x:Key="Text.CommitDetail.Info.Committer" xml:space="preserve">المُودِع</x:String>
+  <x:String x:Key="Text.CommitDetail.Info.ContainsIn" xml:space="preserve">عرض المراجع التي تحتوي على هذا الإيداع</x:String>
+  <x:String x:Key="Text.CommitDetail.Info.ContainsIn.Title" xml:space="preserve">الإيداع موجود ضمن</x:String>
+  <x:String x:Key="Text.CommitDetail.Info.CopyEmail" xml:space="preserve">نسخ البريد الإلكتروني</x:String>
+  <x:String x:Key="Text.CommitDetail.Info.CopyName" xml:space="preserve">نسخ الاسم</x:String>
+  <x:String x:Key="Text.CommitDetail.Info.CopyNameAndEmail" xml:space="preserve">نسخ الاسم والبريد الإلكتروني</x:String>
+  <x:String x:Key="Text.CommitDetail.Info.GotoChangesPage" xml:space="preserve">يعرض أول 100 تغيير فقط. لعرض كل التغييرات افتح تبويب التغييرات.</x:String>
+  <x:String x:Key="Text.CommitDetail.Info.Key" xml:space="preserve">المفتاح:</x:String>
+  <x:String x:Key="Text.CommitDetail.Info.Message" xml:space="preserve">الرسالة</x:String>
+  <x:String x:Key="Text.CommitDetail.Info.Parents" xml:space="preserve">الأصول</x:String>
+  <x:String x:Key="Text.CommitDetail.Info.Refs" xml:space="preserve">المراجع</x:String>
+  <x:String x:Key="Text.CommitDetail.Info.SHA" xml:space="preserve">SHA</x:String>
+  <x:String x:Key="Text.CommitDetail.Info.Signer" xml:space="preserve">الموقّع:</x:String>
+  <x:String x:Key="Text.CommitDetail.Info.WebLinks" xml:space="preserve">فتح في المتصفح</x:String>
+  <x:String x:Key="Text.CommitMessageTextBox.Placeholder" xml:space="preserve">أدخل رسالة الإيداع. استخدم سطرًا فارغًا للفصل بين العنوان والوصف!</x:String>
+  <x:String x:Key="Text.CommitMessageTextBox.SubjectCount" xml:space="preserve">العنوان</x:String>
+  <x:String x:Key="Text.Compare" xml:space="preserve">مقارنة</x:String>
+  <x:String x:Key="Text.Compare.Changes" xml:space="preserve">التغييرات</x:String>
+  <x:String x:Key="Text.Compare.Commits" xml:space="preserve">الإيداعات</x:String>
+  <x:String x:Key="Text.Compare.Commits.LeftOnly" xml:space="preserve">إيداعات الجهة اليسرى فقط</x:String>
+  <x:String x:Key="Text.Compare.Commits.RightOnly" xml:space="preserve">إيداعات الجهة اليمنى فقط</x:String>
+  <x:String x:Key="Text.Compare.Commits.Tips" xml:space="preserve">نصيحة: يمكنك تنفيذ Cherry Pick على الإيداعات المحددة إذا كان الطرف الآخر هو HEAD (من القائمة السياقية).</x:String>
+  <x:String x:Key="Text.Configure" xml:space="preserve">إعدادات المستودع</x:String>
+  <x:String x:Key="Text.Configure.CommitMessageTemplate" xml:space="preserve">قالب الإيداع</x:String>
+  <x:String x:Key="Text.Configure.CommitMessageTemplate.BuiltinVars" xml:space="preserve">المعاملات المدمجة:
+
+  ${branch_name} اسم الفرع المحلي الحالي.
+  ${files_num} عدد الملفات المتغيرة
+  ${files} مسارات الملفات المتغيرة
+  ${files:N} الحد الأقصى لعدد N من مسارات الملفات المتغيرة
+  ${pure_files} مثل ${files}، ولكن بأسماء الملفات فقط
+  ${pure_files:N} مثل ${files:N}، ولكن بدون المجلدات</x:String>
+  <x:String x:Key="Text.Configure.CommitMessageTemplate.Content" xml:space="preserve">محتوى القالب:</x:String>
+  <x:String x:Key="Text.Configure.CommitMessageTemplate.Name" xml:space="preserve">اسم القالب:</x:String>
+  <x:String x:Key="Text.Configure.CustomAction" xml:space="preserve">إجراء مخصص</x:String>
+  <x:String x:Key="Text.Configure.CustomAction.Arguments" xml:space="preserve">الوسائط:</x:String>
+  <x:String x:Key="Text.Configure.CustomAction.Arguments.Tip" xml:space="preserve">المعاملات المدمجة:
+
+  ${REPO} مسار المستودع
+  ${REMOTE} البعيد المحدد، أو بعيد الفرع المحدد
+  ${BRANCH} الفرع المحدد، بدون جزء ${REMOTE} بالنسبة للفروع البعيدة
+  ${BRANCH_FRIENDLY_NAME} الاسم الودي للفرع المحدد، ويتضمن جزء ${REMOTE} بالنسبة للفروع البعيدة
+  ${SHA} تجزئة (Hash) الإيداع المحدد
+  ${TAG} الوسم المحدد
+  ${FILE} الملف المحدد، نسبةً إلى جذر المستودع
+  $1، $2 ... قيم عناصر الإدخال</x:String>
+  <x:String x:Key="Text.Configure.CustomAction.Executable" xml:space="preserve">الملف التنفيذي:</x:String>
+  <x:String x:Key="Text.Configure.CustomAction.InputControls" xml:space="preserve">عناصر الإدخال:</x:String>
+  <x:String x:Key="Text.Configure.CustomAction.InputControls.Edit" xml:space="preserve">تعديل</x:String>
+  <x:String x:Key="Text.Configure.CustomAction.Name" xml:space="preserve">الاسم:</x:String>
+  <x:String x:Key="Text.Configure.CustomAction.Scope" xml:space="preserve">النطاق:</x:String>
+  <x:String x:Key="Text.Configure.CustomAction.Scope.Branch" xml:space="preserve">فرع</x:String>
+  <x:String x:Key="Text.Configure.CustomAction.Scope.Commit" xml:space="preserve">إيداع</x:String>
+  <x:String x:Key="Text.Configure.CustomAction.Scope.File" xml:space="preserve">ملف</x:String>
+  <x:String x:Key="Text.Configure.CustomAction.Scope.Remote" xml:space="preserve">بعيد</x:String>
+  <x:String x:Key="Text.Configure.CustomAction.Scope.Repository" xml:space="preserve">مستودع</x:String>
+  <x:String x:Key="Text.Configure.CustomAction.Scope.Tag" xml:space="preserve">وسم</x:String>
+  <x:String x:Key="Text.Configure.CustomAction.WaitForExit" xml:space="preserve">انتظار انتهاء الإجراء</x:String>
+  <x:String x:Key="Text.Configure.Email" xml:space="preserve">البريد الإلكتروني</x:String>
+  <x:String x:Key="Text.Configure.Email.Placeholder" xml:space="preserve">البريد الإلكتروني</x:String>
+  <x:String x:Key="Text.Configure.Git" xml:space="preserve">Git</x:String>
+  <x:String x:Key="Text.Configure.Git.AskBeforeAutoUpdatingSubmodules" xml:space="preserve">السؤال قبل التحديث التلقائي للوحدات الفرعية</x:String>
+  <x:String x:Key="Text.Configure.Git.AutoFetch" xml:space="preserve">جلب البعيدات تلقائيًا</x:String>
+  <x:String x:Key="Text.Configure.Git.AutoFetchIntervalSuffix" xml:space="preserve">دقيقة (دقائق)</x:String>
+  <x:String x:Key="Text.Configure.Git.ConventionalTypesOverride" xml:space="preserve">أنواع Conventional Commit</x:String>
+  <x:String x:Key="Text.Configure.Git.DefaultRemote" xml:space="preserve">البعيد الافتراضي</x:String>
+  <x:String x:Key="Text.Configure.Git.EnableRecursiveWhenAutoUpdatingSubmodules" xml:space="preserve">تفعيل `--recursive` عند التحديث التلقائي للوحدات الفرعية</x:String>
+  <x:String x:Key="Text.Configure.Git.PreferredMergeMode" xml:space="preserve">وضع الدمج المفضل</x:String>
+  <x:String x:Key="Text.Configure.IssueTracker" xml:space="preserve">متتبع المشكلات</x:String>
+  <x:String x:Key="Text.Configure.IssueTracker.AddSampleAzure" xml:space="preserve">إضافة قاعدة Azure DevOps</x:String>
+  <x:String x:Key="Text.Configure.IssueTracker.AddSampleGerritChangeIdCommit" xml:space="preserve">إضافة قاعدة Gerrit Change-Id للإيداع</x:String>
+  <x:String x:Key="Text.Configure.IssueTracker.AddSampleGiteeIssue" xml:space="preserve">إضافة قاعدة مشكلة Gitee</x:String>
+  <x:String x:Key="Text.Configure.IssueTracker.AddSampleGiteePullRequest" xml:space="preserve">إضافة قاعدة طلب سحب Gitee</x:String>
+  <x:String x:Key="Text.Configure.IssueTracker.AddSampleGitHub" xml:space="preserve">إضافة قاعدة GitHub</x:String>
+  <x:String x:Key="Text.Configure.IssueTracker.AddSampleGitLabIssue" xml:space="preserve">إضافة قاعدة مشكلة GitLab</x:String>
+  <x:String x:Key="Text.Configure.IssueTracker.AddSampleGitLabMergeRequest" xml:space="preserve">إضافة قاعدة طلب دمج GitLab</x:String>
+  <x:String x:Key="Text.Configure.IssueTracker.AddSampleJira" xml:space="preserve">إضافة قاعدة Jira</x:String>
+  <x:String x:Key="Text.Configure.IssueTracker.NewRule" xml:space="preserve">قاعدة جديدة</x:String>
+  <x:String x:Key="Text.Configure.IssueTracker.Regex" xml:space="preserve">تعبير Regex للمشكلات:</x:String>
+  <x:String x:Key="Text.Configure.IssueTracker.RuleName" xml:space="preserve">اسم القاعدة:</x:String>
+  <x:String x:Key="Text.Configure.IssueTracker.Share" xml:space="preserve">مشاركة هذه القاعدة في ملف .issuetracker</x:String>
+  <x:String x:Key="Text.Configure.IssueTracker.URLTemplate" xml:space="preserve">رابط النتيجة:</x:String>
+  <x:String x:Key="Text.Configure.IssueTracker.URLTemplate.Tip" xml:space="preserve">استخدم $1، $2 للوصول إلى قيم مجموعات Regex.</x:String>
+  <x:String x:Key="Text.Configure.OpenAI" xml:space="preserve">الذكاء الاصطناعي</x:String>
+  <x:String x:Key="Text.Configure.OpenAI.Preferred" xml:space="preserve">الخدمة المفضلة:</x:String>
+  <x:String x:Key="Text.Configure.OpenAI.Preferred.Tip" xml:space="preserve">إذا تم تحديد "الخدمة المفضلة" فسيستخدمها SourceGit في هذا المستودع فقط. وإلا، وعند توفر أكثر من خدمة، ستظهر قائمة سياقية لاختيار إحداها.</x:String>
+  <x:String x:Key="Text.Configure.Proxy" xml:space="preserve">وكيل HTTP</x:String>
+  <x:String x:Key="Text.Configure.Proxy.Placeholder" xml:space="preserve">وكيل HTTP المستخدم في هذا المستودع</x:String>
+  <x:String x:Key="Text.Configure.User" xml:space="preserve">اسم المستخدم</x:String>
+  <x:String x:Key="Text.Configure.User.Placeholder" xml:space="preserve">اسم المستخدم لهذا المستودع</x:String>
+  <x:String x:Key="Text.ConfigureCustomActionControls" xml:space="preserve">تعديل عناصر الإجراء المخصص</x:String>
+  <x:String x:Key="Text.ConfigureCustomActionControls.CheckedValue" xml:space="preserve">القيمة عند التحديد:</x:String>
+  <x:String x:Key="Text.ConfigureCustomActionControls.CheckedValue.Tip" xml:space="preserve">عند التحديد ستُستخدم هذه القيمة في وسائط سطر الأوامر</x:String>
+  <x:String x:Key="Text.ConfigureCustomActionControls.Description" xml:space="preserve">الوصف:</x:String>
+  <x:String x:Key="Text.ConfigureCustomActionControls.DefaultValue" xml:space="preserve">القيمة الافتراضية:</x:String>
+  <x:String x:Key="Text.ConfigureCustomActionControls.IsFolder" xml:space="preserve">مجلد:</x:String>
+  <x:String x:Key="Text.ConfigureCustomActionControls.Label" xml:space="preserve">التسمية:</x:String>
+  <x:String x:Key="Text.ConfigureCustomActionControls.Options" xml:space="preserve">الخيارات:</x:String>
+  <x:String x:Key="Text.ConfigureCustomActionControls.Options.Tip" xml:space="preserve">استخدم الرمز '|' للفصل بين الخيارات</x:String>
+  <x:String x:Key="Text.ConfigureCustomActionControls.StringFormatter" xml:space="preserve">منسّق النص:</x:String>
+  <x:String x:Key="Text.ConfigureCustomActionControls.StringFormatter.Tip" xml:space="preserve">اختياري. يُستخدم لتنسيق النص الناتج، ويُتجاهل عند كون الإدخال فارغًا. استخدم `${VALUE}` لتمثيل النص المُدخل.</x:String>
+  <x:String x:Key="Text.ConfigureCustomActionControls.StringValue.Tip" xml:space="preserve">المتغيرات المدمجة ${REPO} و${REMOTE} و${BRANCH} و${BRANCH_FRIENDLY_NAME} و${SHA} و${FILE} و${TAG} ما زالت متاحة هنا</x:String>
+  <x:String x:Key="Text.ConfigureCustomActionControls.Type" xml:space="preserve">النوع:</x:String>
+  <x:String x:Key="Text.ConfigureCustomActionControls.UseFriendlyName" xml:space="preserve">استخدام الاسم الودي:</x:String>
+  <x:String x:Key="Text.ConfigureWorkspace" xml:space="preserve">مساحات العمل</x:String>
+  <x:String x:Key="Text.ConfigureWorkspace.Color" xml:space="preserve">اللون</x:String>
+  <x:String x:Key="Text.ConfigureWorkspace.Name" xml:space="preserve">الاسم</x:String>
+  <x:String x:Key="Text.ConfigureWorkspace.Restore" xml:space="preserve">استعادة علامات التبويب عند بدء التشغيل</x:String>
+  <x:String x:Key="Text.ConfirmEmptyCommit.Continue" xml:space="preserve">متابعة</x:String>
+  <x:String x:Key="Text.ConfirmEmptyCommit.NoLocalChanges" xml:space="preserve">تم رصد إيداع فارغ! هل تريد المتابعة (--allow-empty)؟</x:String>
+  <x:String x:Key="Text.ConfirmEmptyCommit.StageAllThenCommit" xml:space="preserve">تجهيز الكل ثم الإيداع</x:String>
+  <x:String x:Key="Text.ConfirmEmptyCommit.StageSelectedThenCommit" xml:space="preserve">تجهيز المحدد ثم الإيداع</x:String>
+  <x:String x:Key="Text.ConfirmEmptyCommit.WithLocalChanges" xml:space="preserve">تم رصد إيداع فارغ! هل تريد المتابعة (--allow-empty) أم التجهيز التلقائي ثم الإيداع؟</x:String>
+  <x:String x:Key="Text.ConfirmRestart.Title" xml:space="preserve">مطلوب إعادة التشغيل</x:String>
+  <x:String x:Key="Text.ConfirmRestart.Message" xml:space="preserve">يجب إعادة تشغيل التطبيق لتطبيق التغييرات.</x:String>
+  <x:String x:Key="Text.ConventionalCommit" xml:space="preserve">مساعد Conventional Commit</x:String>
+  <x:String x:Key="Text.ConventionalCommit.BreakingChanges" xml:space="preserve">تغيير يكسر التوافق:</x:String>
+  <x:String x:Key="Text.ConventionalCommit.ClosedIssue" xml:space="preserve">المشكلة المغلقة:</x:String>
+  <x:String x:Key="Text.ConventionalCommit.Detail" xml:space="preserve">تفاصيل التغييرات:</x:String>
+  <x:String x:Key="Text.ConventionalCommit.Scope" xml:space="preserve">النطاق:</x:String>
+  <x:String x:Key="Text.ConventionalCommit.ShortDescription" xml:space="preserve">وصف مختصر:</x:String>
+  <x:String x:Key="Text.ConventionalCommit.Type" xml:space="preserve">نوع التغيير:</x:String>
+  <x:String x:Key="Text.Copy" xml:space="preserve">نسخ</x:String>
+  <x:String x:Key="Text.CopyAllText" xml:space="preserve">نسخ كل النص</x:String>
+  <x:String x:Key="Text.CopyAsPatch" xml:space="preserve">نسخ كملف تصحيح (Patch)</x:String>
+  <x:String x:Key="Text.CopyFullPath" xml:space="preserve">نسخ المسار الكامل</x:String>
+  <x:String x:Key="Text.CopyPath" xml:space="preserve">نسخ المسار</x:String>
+  <x:String x:Key="Text.CreateBranch" xml:space="preserve">إنشاء فرع...</x:String>
+  <x:String x:Key="Text.CreateBranch.BasedOn" xml:space="preserve">استنادًا إلى:</x:String>
+  <x:String x:Key="Text.CreateBranch.Checkout" xml:space="preserve">التبديل إلى الفرع الذي تم إنشاؤه</x:String>
+  <x:String x:Key="Text.CreateBranch.LocalChanges" xml:space="preserve">التغييرات المحلية:</x:String>
+  <x:String x:Key="Text.CreateBranch.Name" xml:space="preserve">اسم الفرع الجديد:</x:String>
+  <x:String x:Key="Text.CreateBranch.Name.Placeholder" xml:space="preserve">أدخل اسم الفرع.</x:String>
+  <x:String x:Key="Text.CreateBranch.Title" xml:space="preserve">إنشاء فرع محلي</x:String>
+  <x:String x:Key="Text.CreateBranch.OverwriteExisting" xml:space="preserve">استبدال الفرع الموجود</x:String>
+  <x:String x:Key="Text.CreateTag" xml:space="preserve">إنشاء وسم...</x:String>
+  <x:String x:Key="Text.CreateTag.BasedOn" xml:space="preserve">الوسم الجديد عند:</x:String>
+  <x:String x:Key="Text.CreateTag.GPGSign" xml:space="preserve">توقيع GPG</x:String>
+  <x:String x:Key="Text.CreateTag.Message" xml:space="preserve">رسالة الوسم:</x:String>
+  <x:String x:Key="Text.CreateTag.Message.Placeholder" xml:space="preserve">اختياري.</x:String>
+  <x:String x:Key="Text.CreateTag.Name" xml:space="preserve">اسم الوسم:</x:String>
+  <x:String x:Key="Text.CreateTag.Name.Placeholder" xml:space="preserve">الصيغة المقترحة: v1.0.0-alpha</x:String>
+  <x:String x:Key="Text.CreateTag.PushToAllRemotes" xml:space="preserve">الدفع إلى كل البعيدات بعد الإنشاء</x:String>
+  <x:String x:Key="Text.CreateTag.Title" xml:space="preserve">إنشاء وسم</x:String>
+  <x:String x:Key="Text.CreateTag.Type" xml:space="preserve">النوع:</x:String>
+  <x:String x:Key="Text.CreateTag.Type.Annotated" xml:space="preserve">موصوف (Annotated)</x:String>
+  <x:String x:Key="Text.CreateTag.Type.Lightweight" xml:space="preserve">خفيف (Lightweight)</x:String>
+  <x:String x:Key="Text.CtrlClickTip" xml:space="preserve">اضغط Ctrl للبدء مباشرة</x:String>
+  <x:String x:Key="Text.Cut" xml:space="preserve">قص</x:String>
+  <x:String x:Key="Text.Dashboard" xml:space="preserve">لوحة التحكم</x:String>
+  <x:String x:Key="Text.DealWithLocalChanges.Discard" xml:space="preserve">تجاهل التغييرات</x:String>
+  <x:String x:Key="Text.DealWithLocalChanges.DoNothing" xml:space="preserve">لا تفعل شيئًا</x:String>
+  <x:String x:Key="Text.DealWithLocalChanges.StashAndReapply" xml:space="preserve">حفظ مؤقت ثم إعادة التطبيق</x:String>
+  <x:String x:Key="Text.DeinitSubmodule" xml:space="preserve">إلغاء تهيئة الوحدة الفرعية (Submodule)</x:String>
+  <x:String x:Key="Text.DeinitSubmodule.Force" xml:space="preserve">فرض إلغاء التهيئة حتى لو كانت تحتوي على تغييرات محلية.</x:String>
+  <x:String x:Key="Text.DeinitSubmodule.Path" xml:space="preserve">الوحدة الفرعية:</x:String>
+  <x:String x:Key="Text.DeleteBranch" xml:space="preserve">حذف الفرع</x:String>
+  <x:String x:Key="Text.DeleteBranch.Branch" xml:space="preserve">الفرع:</x:String>
+  <x:String x:Key="Text.DeleteBranch.DeleteAttachedWorktree" xml:space="preserve">حذف Worktree الخاص بهذا الفرع</x:String>
+  <x:String x:Key="Text.DeleteBranch.Force" xml:space="preserve">فرض الحذف حتى لو كان يحتوي على إيداعات غير مدمجة</x:String>
+  <x:String x:Key="Text.DeleteBranch.IsRemoteTip" xml:space="preserve">أنت على وشك حذف فرع بعيد!!!</x:String>
+  <x:String x:Key="Text.DeleteBranch.WithTrackingRemote" xml:space="preserve">حذف الفرع البعيد ${0}$ أيضًا</x:String>
+  <x:String x:Key="Text.DeleteMultiBranch" xml:space="preserve">حذف عدة فروع</x:String>
+  <x:String x:Key="Text.DeleteMultiBranch.Tip" xml:space="preserve">أنت تحاول حذف عدة فروع دفعة واحدة. تأكد جيدًا قبل المتابعة!</x:String>
+  <x:String x:Key="Text.DeleteMultiTags" xml:space="preserve">حذف عدة وسوم</x:String>
+  <x:String x:Key="Text.DeleteMultiTags.DeleteFromRemotes" xml:space="preserve">حذفها من البعيدات أيضًا</x:String>
+  <x:String x:Key="Text.DeleteMultiTags.Tip" xml:space="preserve">أنت تحاول حذف عدة وسوم دفعة واحدة. تأكد جيدًا قبل المتابعة!</x:String>
+  <x:String x:Key="Text.DeleteRemote" xml:space="preserve">حذف البعيد</x:String>
+  <x:String x:Key="Text.DeleteRemote.Remote" xml:space="preserve">البعيد:</x:String>
+  <x:String x:Key="Text.DeleteRepositoryNode.Path" xml:space="preserve">المسار:</x:String>
+  <x:String x:Key="Text.DeleteRepositoryNode.Target" xml:space="preserve">الهدف:</x:String>
+  <x:String x:Key="Text.DeleteRepositoryNode.TipForGroup" xml:space="preserve">ستُزال كل العناصر الفرعية من القائمة.</x:String>
+  <x:String x:Key="Text.DeleteRepositoryNode.TipForRepository" xml:space="preserve">سيُزال المستودع من القائمة فقط، ولن يُحذف من القرص!</x:String>
+  <x:String x:Key="Text.DeleteRepositoryNode.TitleForGroup" xml:space="preserve">تأكيد حذف المجموعة</x:String>
+  <x:String x:Key="Text.DeleteRepositoryNode.TitleForRepository" xml:space="preserve">تأكيد إزالة المستودع</x:String>
+  <x:String x:Key="Text.DeleteSubmodule" xml:space="preserve">حذف الوحدة الفرعية (Submodule)</x:String>
+  <x:String x:Key="Text.DeleteSubmodule.Path" xml:space="preserve">مسار الوحدة الفرعية:</x:String>
+  <x:String x:Key="Text.DeleteTag" xml:space="preserve">حذف الوسم</x:String>
+  <x:String x:Key="Text.DeleteTag.Tag" xml:space="preserve">الوسم:</x:String>
+  <x:String x:Key="Text.DeleteTag.WithRemote" xml:space="preserve">الحذف من المستودعات البعيدة</x:String>
+  <x:String x:Key="Text.Diff.Binary" xml:space="preserve">فرق الملفات الثنائية</x:String>
+  <x:String x:Key="Text.Diff.Binary.ViewContentOfNew" xml:space="preserve">عرض المحتوى الجديد</x:String>
+  <x:String x:Key="Text.Diff.EmptyFile" xml:space="preserve">ملف فارغ</x:String>
+  <x:String x:Key="Text.Diff.First" xml:space="preserve">أول اختلاف</x:String>
+  <x:String x:Key="Text.Diff.IgnoreWhitespace" xml:space="preserve">تجاهل تغييرات المسافات</x:String>
+  <x:String x:Key="Text.Diff.Image.Blend" xml:space="preserve">مزج</x:String>
+  <x:String x:Key="Text.Diff.Image.Difference" xml:space="preserve">الفرق</x:String>
+  <x:String x:Key="Text.Diff.Image.SideBySide" xml:space="preserve">جنبًا إلى جنب</x:String>
+  <x:String x:Key="Text.Diff.Image.Swipe" xml:space="preserve">مسح</x:String>
+  <x:String x:Key="Text.Diff.Last" xml:space="preserve">آخر اختلاف</x:String>
+  <x:String x:Key="Text.Diff.LFS" xml:space="preserve">تغيير كائن LFS</x:String>
+  <x:String x:Key="Text.Diff.New" xml:space="preserve">الجديد</x:String>
+  <x:String x:Key="Text.Diff.Next" xml:space="preserve">الاختلاف التالي</x:String>
+  <x:String x:Key="Text.Diff.NoChange" xml:space="preserve">لا توجد تغييرات أو تغييرات في نهايات الأسطر فقط</x:String>
+  <x:String x:Key="Text.Diff.Old" xml:space="preserve">القديم</x:String>
+  <x:String x:Key="Text.Diff.Prev" xml:space="preserve">الاختلاف السابق</x:String>
+  <x:String x:Key="Text.Diff.SaveAsPatch" xml:space="preserve">حفظ كملف تصحيح (Patch)</x:String>
+  <x:String x:Key="Text.Diff.ShowHiddenSymbols" xml:space="preserve">إظهار الرموز المخفية</x:String>
+  <x:String x:Key="Text.Diff.SideBySide" xml:space="preserve">الفرق جنبًا إلى جنب</x:String>
+  <x:String x:Key="Text.Diff.Submodule" xml:space="preserve">وحدة فرعية (Submodule)</x:String>
+  <x:String x:Key="Text.Diff.Submodule.Deleted" xml:space="preserve">محذوف</x:String>
+  <x:String x:Key="Text.Diff.Submodule.New" xml:space="preserve">جديد</x:String>
+  <x:String x:Key="Text.Diff.Submodule.UncommittedChanges" xml:space="preserve">+ {0} تغييرات غير مُودَعة</x:String>
+  <x:String x:Key="Text.Diff.SwapCommits" xml:space="preserve">تبديل</x:String>
+  <x:String x:Key="Text.Diff.SyntaxHighlight" xml:space="preserve">تمييز بناء الجملة</x:String>
+  <x:String x:Key="Text.Diff.ToggleWordWrap" xml:space="preserve">التفاف الكلمات في السطر</x:String>
+  <x:String x:Key="Text.Diff.UseMerger" xml:space="preserve">فتح في أداة الدمج</x:String>
+  <x:String x:Key="Text.Diff.VisualLines.All" xml:space="preserve">إظهار كل الأسطر</x:String>
+  <x:String x:Key="Text.Diff.VisualLines.Decr" xml:space="preserve">تقليل عدد الأسطر المرئية</x:String>
+  <x:String x:Key="Text.Diff.VisualLines.Incr" xml:space="preserve">زيادة عدد الأسطر المرئية</x:String>
+  <x:String x:Key="Text.Diff.Welcome" xml:space="preserve">اختر ملفًا لعرض التغييرات</x:String>
+  <x:String x:Key="Text.DirHistories" xml:space="preserve">سجل المجلد</x:String>
+  <x:String x:Key="Text.DirtyState.HasLocalChanges" xml:space="preserve">توجد تغييرات محلية</x:String>
+  <x:String x:Key="Text.DirtyState.HasPendingPullOrPush" xml:space="preserve">غير متطابق مع المنبع</x:String>
+  <x:String x:Key="Text.DirtyState.UpToDate" xml:space="preserve">محدّث بالفعل</x:String>
+  <x:String x:Key="Text.Discard" xml:space="preserve">تجاهل التغييرات</x:String>
+  <x:String x:Key="Text.Discard.All" xml:space="preserve">كل التغييرات المحلية في نسخة العمل.</x:String>
+  <x:String x:Key="Text.Discard.Changes" xml:space="preserve">التغييرات:</x:String>
+  <x:String x:Key="Text.Discard.IncludeIgnored" xml:space="preserve">تضمين الملفات المتجاهلة</x:String>
+  <x:String x:Key="Text.Discard.IncludeModified" xml:space="preserve">تضمين الملفات المعدّلة أو المحذوفة</x:String>
+  <x:String x:Key="Text.Discard.IncludeUntracked" xml:space="preserve">تضمين الملفات غير المتتبَّعة</x:String>
+  <x:String x:Key="Text.Discard.Total" xml:space="preserve">عدد التغييرات التي سيتم تجاهلها: {0}</x:String>
+  <x:String x:Key="Text.Discard.Warning" xml:space="preserve">لا يمكن التراجع عن هذا الإجراء!!!</x:String>
+  <x:String x:Key="Text.EditApiKey" xml:space="preserve">تعديل مفتاح API</x:String>
+  <x:String x:Key="Text.EditApiKey.ApiKey" xml:space="preserve">مفتاح API</x:String>
+  <x:String x:Key="Text.EditApiKey.EnvironmentVariable" xml:space="preserve">متغير البيئة</x:String>
+  <x:String x:Key="Text.EditApiKey.InvalidStorage" xml:space="preserve">لتخزين المفتاح في مدير بيانات الاعتماد في Linux يجب تثبيت `secret-tool`</x:String>
+  <x:String x:Key="Text.EditApiKey.Server" xml:space="preserve">الخادم</x:String>
+  <x:String x:Key="Text.EditApiKey.Storage" xml:space="preserve">التخزين</x:String>
+  <x:String x:Key="Text.EditBranchDescription" xml:space="preserve">تعديل وصف الفرع</x:String>
+  <x:String x:Key="Text.EditBranchDescription.Target" xml:space="preserve">الفرع:</x:String>
+  <x:String x:Key="Text.EditRepositoryNode.Bookmark" xml:space="preserve">الإشارة المرجعية:</x:String>
+  <x:String x:Key="Text.EditRepositoryNode.Name" xml:space="preserve">الاسم الجديد:</x:String>
+  <x:String x:Key="Text.EditRepositoryNode.Target" xml:space="preserve">الهدف:</x:String>
+  <x:String x:Key="Text.EditRepositoryNode.TitleForGroup" xml:space="preserve">تعديل المجموعة المحددة</x:String>
+  <x:String x:Key="Text.EditRepositoryNode.TitleForRepository" xml:space="preserve">تعديل المستودع المحدد</x:String>
+  <x:String x:Key="Text.ExecuteCustomAction.Target" xml:space="preserve">الهدف:</x:String>
+  <x:String x:Key="Text.ExecuteCustomAction.Repository" xml:space="preserve">هذا المستودع</x:String>
+  <x:String x:Key="Text.Fetch" xml:space="preserve">جلب</x:String>
+  <x:String x:Key="Text.Fetch.AllRemotes" xml:space="preserve">جلب كل البعيدات</x:String>
+  <x:String x:Key="Text.Fetch.Force" xml:space="preserve">فرض استبدال المراجع المحلية</x:String>
+  <x:String x:Key="Text.Fetch.NoTags" xml:space="preserve">الجلب بدون الوسوم</x:String>
+  <x:String x:Key="Text.Fetch.Remote" xml:space="preserve">البعيد:</x:String>
+  <x:String x:Key="Text.Fetch.Title" xml:space="preserve">جلب تغييرات البعيد</x:String>
+  <x:String x:Key="Text.File.Binary" xml:space="preserve">ملف ثنائي</x:String>
+  <x:String x:Key="Text.File.HexViewer" xml:space="preserve">عارض الترميز السداسي (Hex)</x:String>
+  <x:String x:Key="Text.File.HexViewer.GotoAddress" xml:space="preserve">الانتقال إلى العنوان...</x:String>
+  <x:String x:Key="Text.FileCM.AssumeUnchanged" xml:space="preserve">افتراض أنه غير متغير</x:String>
+  <x:String x:Key="Text.FileCM.CustomAction" xml:space="preserve">إجراء مخصص</x:String>
+  <x:String x:Key="Text.FileCM.Discard" xml:space="preserve">تجاهل التغييرات...</x:String>
+  <x:String x:Key="Text.FileCM.DiscardMulti" xml:space="preserve">تجاهل تغييرات الملفات ({0})...</x:String>
+  <x:String x:Key="Text.FileCM.ResolveUsing" xml:space="preserve">حل التعارض باستخدام ${0}$</x:String>
+  <x:String x:Key="Text.FileCM.SaveAsPatch" xml:space="preserve">حفظ كملف تصحيح (Patch)...</x:String>
+  <x:String x:Key="Text.FileCM.Stage" xml:space="preserve">تجهيز</x:String>
+  <x:String x:Key="Text.FileCM.StageMulti" xml:space="preserve">تجهيز الملفات ({0})</x:String>
+  <x:String x:Key="Text.FileCM.Stash" xml:space="preserve">حفظ مؤقت...</x:String>
+  <x:String x:Key="Text.FileCM.StashMulti" xml:space="preserve">حفظ الملفات مؤقتًا ({0})...</x:String>
+  <x:String x:Key="Text.FileCM.Unstage" xml:space="preserve">إلغاء التجهيز</x:String>
+  <x:String x:Key="Text.FileCM.UnstageMulti" xml:space="preserve">إلغاء تجهيز الملفات ({0})</x:String>
+  <x:String x:Key="Text.FileCM.UseMine" xml:space="preserve">استخدام نسختي (checkout --ours)</x:String>
+  <x:String x:Key="Text.FileCM.UseTheirs" xml:space="preserve">استخدام نسختهم (checkout --theirs)</x:String>
+  <x:String x:Key="Text.FileHistory" xml:space="preserve">سجل الملف</x:String>
+  <x:String x:Key="Text.FileHistory.FileChange" xml:space="preserve">التغيير</x:String>
+  <x:String x:Key="Text.FileHistory.FileContent" xml:space="preserve">المحتوى</x:String>
+  <x:String x:Key="Text.FileModeChange" xml:space="preserve">تغيير وضع الملف: </x:String>
+  <x:String x:Key="Text.FileModeChange.Deleted" xml:space="preserve">وضع الملف المحذوف: </x:String>
+  <x:String x:Key="Text.FileModeChange.Directory" xml:space="preserve">مجلد</x:String>
+  <x:String x:Key="Text.FileModeChange.Executable" xml:space="preserve">قابل للتنفيذ</x:String>
+  <x:String x:Key="Text.FileModeChange.New" xml:space="preserve">وضع الملف الجديد: </x:String>
+  <x:String x:Key="Text.FileModeChange.Normal" xml:space="preserve">عادي</x:String>
+  <x:String x:Key="Text.FileModeChange.Submodule" xml:space="preserve">وحدة فرعية (Submodule)</x:String>
+  <x:String x:Key="Text.FileModeChange.Symlink" xml:space="preserve">رابط رمزي (Symlink)</x:String>
+  <x:String x:Key="Text.FileModeChange.Unknown" xml:space="preserve">غير معروف</x:String>
+  <x:String x:Key="Text.GitFlow" xml:space="preserve">Git-Flow</x:String>
+  <x:String x:Key="Text.GitFlow.DevelopBranch" xml:space="preserve">فرع التطوير:</x:String>
+  <x:String x:Key="Text.GitFlow.Feature" xml:space="preserve">الميزة:</x:String>
+  <x:String x:Key="Text.GitFlow.FeaturePrefix" xml:space="preserve">بادئة الميزة:</x:String>
+  <x:String x:Key="Text.GitFlow.Finish" xml:space="preserve">إنهاء ${0}$</x:String>
+  <x:String x:Key="Text.GitFlow.FinishFeature" xml:space="preserve">إنهاء الميزة</x:String>
+  <x:String x:Key="Text.GitFlow.FinishHotfix" xml:space="preserve">إنهاء الإصلاح العاجل</x:String>
+  <x:String x:Key="Text.GitFlow.FinishRelease" xml:space="preserve">إنهاء الإصدار</x:String>
+  <x:String x:Key="Text.GitFlow.FinishTarget" xml:space="preserve">الهدف:</x:String>
+  <x:String x:Key="Text.GitFlow.FinishWithRebase" xml:space="preserve">إعادة التأسيس قبل الدمج</x:String>
+  <x:String x:Key="Text.GitFlow.FinishWithSquash" xml:space="preserve">دمج الإيداعات في إيداع واحد أثناء الدمج</x:String>
+  <x:String x:Key="Text.GitFlow.Hotfix" xml:space="preserve">الإصلاح العاجل:</x:String>
+  <x:String x:Key="Text.GitFlow.HotfixPrefix" xml:space="preserve">بادئة الإصلاح العاجل:</x:String>
+  <x:String x:Key="Text.GitFlow.Init" xml:space="preserve">تهيئة Git-Flow</x:String>
+  <x:String x:Key="Text.GitFlow.KeepBranchAfterFinish" xml:space="preserve">الاحتفاظ بالفرع</x:String>
+  <x:String x:Key="Text.GitFlow.ProductionBranch" xml:space="preserve">فرع الإنتاج:</x:String>
+  <x:String x:Key="Text.GitFlow.Release" xml:space="preserve">الإصدار:</x:String>
+  <x:String x:Key="Text.GitFlow.ReleasePrefix" xml:space="preserve">بادئة الإصدار:</x:String>
+  <x:String x:Key="Text.GitFlow.StartAt" xml:space="preserve">البدء من:</x:String>
+  <x:String x:Key="Text.GitFlow.StartFeature" xml:space="preserve">بدء ميزة...</x:String>
+  <x:String x:Key="Text.GitFlow.StartFeatureTitle" xml:space="preserve">بدء ميزة</x:String>
+  <x:String x:Key="Text.GitFlow.StartHotfix" xml:space="preserve">بدء إصلاح عاجل...</x:String>
+  <x:String x:Key="Text.GitFlow.StartHotfixTitle" xml:space="preserve">بدء إصلاح عاجل</x:String>
+  <x:String x:Key="Text.GitFlow.StartName" xml:space="preserve">الاسم:</x:String>
+  <x:String x:Key="Text.GitFlow.StartPlaceholder" xml:space="preserve">أدخل الاسم</x:String>
+  <x:String x:Key="Text.GitFlow.StartRelease" xml:space="preserve">بدء إصدار...</x:String>
+  <x:String x:Key="Text.GitFlow.StartReleaseTitle" xml:space="preserve">بدء إصدار</x:String>
+  <x:String x:Key="Text.GitFlow.TagPrefix" xml:space="preserve">بادئة وسم الإصدار:</x:String>
+  <x:String x:Key="Text.GitLFS" xml:space="preserve">Git LFS</x:String>
+  <x:String x:Key="Text.GitLFS.AddTrackPattern" xml:space="preserve">إضافة نمط تتبّع...</x:String>
+  <x:String x:Key="Text.GitLFS.AddTrackPattern.IsFilename" xml:space="preserve">النمط هو اسم ملف</x:String>
+  <x:String x:Key="Text.GitLFS.AddTrackPattern.Pattern" xml:space="preserve">نمط مخصص:</x:String>
+  <x:String x:Key="Text.GitLFS.AddTrackPattern.Title" xml:space="preserve">إضافة نمط تتبّع إلى Git LFS</x:String>
+  <x:String x:Key="Text.GitLFS.Fetch" xml:space="preserve">جلب</x:String>
+  <x:String x:Key="Text.GitLFS.Fetch.Tips" xml:space="preserve">شغّل `git lfs fetch` لتنزيل كائنات Git LFS. لا يؤثر هذا على نسخة العمل.</x:String>
+  <x:String x:Key="Text.GitLFS.Fetch.Title" xml:space="preserve">جلب كائنات LFS</x:String>
+  <x:String x:Key="Text.GitLFS.Install" xml:space="preserve">تثبيت خطافات Git LFS (Hooks)</x:String>
+  <x:String x:Key="Text.GitLFS.Locks" xml:space="preserve">عرض الأقفال</x:String>
+  <x:String x:Key="Text.GitLFS.Locks.Empty" xml:space="preserve">لا توجد ملفات مقفلة</x:String>
+  <x:String x:Key="Text.GitLFS.Locks.Lock" xml:space="preserve">قفل</x:String>
+  <x:String x:Key="Text.GitLFS.Locks.OnlyMine" xml:space="preserve">عرض أقفالي فقط</x:String>
+  <x:String x:Key="Text.GitLFS.Locks.Title" xml:space="preserve">أقفال LFS</x:String>
+  <x:String x:Key="Text.GitLFS.Locks.Unlock" xml:space="preserve">فتح القفل</x:String>
+  <x:String x:Key="Text.GitLFS.Locks.UnlockAllMyLocks" xml:space="preserve">فتح قفل كل ملفاتي</x:String>
+  <x:String x:Key="Text.GitLFS.Locks.UnlockAllMyLocks.Confirm" xml:space="preserve">هل أنت متأكد من فتح قفل كل الملفات المقفلة باسمك؟</x:String>
+  <x:String x:Key="Text.GitLFS.Locks.UnlockForce" xml:space="preserve">فرض فتح القفل</x:String>
+  <x:String x:Key="Text.GitLFS.Prune" xml:space="preserve">تنظيف</x:String>
+  <x:String x:Key="Text.GitLFS.Prune.Tips" xml:space="preserve">شغّل `git lfs prune` لحذف ملفات LFS القديمة من التخزين المحلي</x:String>
+  <x:String x:Key="Text.GitLFS.Pull" xml:space="preserve">سحب</x:String>
+  <x:String x:Key="Text.GitLFS.Pull.Tips" xml:space="preserve">شغّل `git lfs pull` لتنزيل كل ملفات Git LFS للمرجع الحالي والتبديل إليه</x:String>
+  <x:String x:Key="Text.GitLFS.Pull.Title" xml:space="preserve">سحب كائنات LFS</x:String>
+  <x:String x:Key="Text.GitLFS.Push" xml:space="preserve">دفع</x:String>
+  <x:String x:Key="Text.GitLFS.Push.Tips" xml:space="preserve">دفع الملفات الكبيرة المنتظرة إلى نقطة نهاية Git LFS</x:String>
+  <x:String x:Key="Text.GitLFS.Push.Title" xml:space="preserve">دفع كائنات LFS</x:String>
+  <x:String x:Key="Text.GitLFS.Remote" xml:space="preserve">البعيد:</x:String>
+  <x:String x:Key="Text.GitLFS.Track" xml:space="preserve">تتبّع الملفات المسماة '{0}'</x:String>
+  <x:String x:Key="Text.GitLFS.TrackByExtension" xml:space="preserve">تتبّع كل الملفات *{0}</x:String>
+  <x:String x:Key="Text.GotoLine" xml:space="preserve">الانتقال إلى السطر</x:String>
+  <x:String x:Key="Text.GotoLine.Range" xml:space="preserve">السطر {0} - {1}</x:String>
+  <x:String x:Key="Text.GotoRevisionSelector" xml:space="preserve">اختر إيداعًا</x:String>
+  <x:String x:Key="Text.Histories.AdvancedOptions" xml:space="preserve">خيارات متقدمة</x:String>
+  <x:String x:Key="Text.Histories.Header.Author" xml:space="preserve">المؤلف</x:String>
+  <x:String x:Key="Text.Histories.Header.AuthorTime" xml:space="preserve">وقت التأليف</x:String>
+  <x:String x:Key="Text.Histories.Header.CommitTime" xml:space="preserve">وقت الإيداع</x:String>
+  <x:String x:Key="Text.Histories.Header.GraphAndSubject" xml:space="preserve">الرسم البياني والعنوان</x:String>
+  <x:String x:Key="Text.Histories.Header.SHA" xml:space="preserve">SHA</x:String>
+  <x:String x:Key="Text.Histories.HighlightsInGraph" xml:space="preserve">تمييز في الرسم البياني</x:String>
+  <x:String x:Key="Text.Histories.HighlightsInGraph.All" xml:space="preserve">الكل</x:String>
+  <x:String x:Key="Text.Histories.HighlightsInGraph.CurrentBranchOnly" xml:space="preserve">الفرع الحالي فقط</x:String>
+  <x:String x:Key="Text.Histories.HighlightsInGraph.CurrentBranchAndSelectedCommits" xml:space="preserve">الفرع الحالي والإيداعات المحددة</x:String>
+  <x:String x:Key="Text.Histories.HighlightsInGraph.SelectedCommitsOnly" xml:space="preserve">الإيداعات المحددة فقط</x:String>
+  <x:String x:Key="Text.Histories.HighlightsInGraph.SelectedCommitsOnlyFirstParent" xml:space="preserve">الإيداعات المحددة (الأصل الأول فقط)</x:String>
+  <x:String x:Key="Text.Histories.Selected" xml:space="preserve">الإيداعات المحددة: {0}</x:String>
+  <x:String x:Key="Text.Histories.ShowColumns" xml:space="preserve">إظهار الأعمدة</x:String>
+  <x:String x:Key="Text.Histories.Tips" xml:space="preserve">اضغط مع الاستمرار على 'Ctrl' أو 'Shift' لتحديد عدة إيداعات.</x:String>
+  <x:String x:Key="Text.Histories.Tips.MacOS" xml:space="preserve">اضغط مع الاستمرار على ⌘ أو ⇧ لتحديد عدة إيداعات.</x:String>
+  <x:String x:Key="Text.Histories.Tips.Prefix" xml:space="preserve">نصائح:</x:String>
+  <x:String x:Key="Text.HistoriesDetailsStandalone" xml:space="preserve">فتح في نافذة منفصلة</x:String>
+  <x:String x:Key="Text.HistoriesDetailsStandalone.CommitDetail" xml:space="preserve">تفاصيل الإيداع</x:String>
+  <x:String x:Key="Text.HistoriesDetailsStandalone.RevisionCompare" xml:space="preserve">مقارنة المراجعات</x:String>
+  <x:String x:Key="Text.Hotkeys" xml:space="preserve">مرجع اختصارات لوحة المفاتيح</x:String>
+  <x:String x:Key="Text.Hotkeys.Global" xml:space="preserve">عام</x:String>
+  <x:String x:Key="Text.Hotkeys.Global.Clone" xml:space="preserve">استنساخ مستودع بعيد</x:String>
+  <x:String x:Key="Text.Hotkeys.Global.CloseTab" xml:space="preserve">إغلاق علامة التبويب الحالية</x:String>
+  <x:String x:Key="Text.Hotkeys.Global.GotoNextTab" xml:space="preserve">الانتقال إلى علامة التبويب التالية</x:String>
+  <x:String x:Key="Text.Hotkeys.Global.GotoPrevTab" xml:space="preserve">الانتقال إلى علامة التبويب السابقة</x:String>
+  <x:String x:Key="Text.Hotkeys.Global.NewTab" xml:space="preserve">إنشاء علامة تبويب جديدة</x:String>
+  <x:String x:Key="Text.Hotkeys.Global.OpenLocalRepository" xml:space="preserve">فتح مستودع محلي</x:String>
+  <x:String x:Key="Text.Hotkeys.Global.OpenPreferences" xml:space="preserve">فتح نافذة التفضيلات</x:String>
+  <x:String x:Key="Text.Hotkeys.Global.ShowWorkspaceDropdownMenu" xml:space="preserve">إظهار قائمة مساحات العمل المنسدلة</x:String>
+  <x:String x:Key="Text.Hotkeys.Global.SwitchTab" xml:space="preserve">التبديل إلى علامة التبويب النشطة</x:String>
+  <x:String x:Key="Text.Hotkeys.Global.Zoom" xml:space="preserve">تكبير/تصغير</x:String>
+  <x:String x:Key="Text.Hotkeys.Repo" xml:space="preserve">المستودع</x:String>
+  <x:String x:Key="Text.Hotkeys.Repo.Commit" xml:space="preserve">إيداع التغييرات المجهّزة</x:String>
+  <x:String x:Key="Text.Hotkeys.Repo.CommitAndPush" xml:space="preserve">إيداع التغييرات المجهّزة ثم دفعها</x:String>
+  <x:String x:Key="Text.Hotkeys.Repo.CommitWithAutoStage" xml:space="preserve">تجهيز كل التغييرات ثم الإيداع</x:String>
+  <x:String x:Key="Text.Hotkeys.Repo.CreateBranch" xml:space="preserve">إنشاء فرع جديد</x:String>
+  <x:String x:Key="Text.Hotkeys.Repo.Fetch" xml:space="preserve">جلب، ويبدأ مباشرة</x:String>
+  <x:String x:Key="Text.Hotkeys.Repo.GoToChild" xml:space="preserve">الانتقال إلى الإيداع التابع للإيداع المحدد</x:String>
+  <x:String x:Key="Text.Hotkeys.Repo.GoToParent" xml:space="preserve">الانتقال إلى أصل الإيداع المحدد</x:String>
+  <x:String x:Key="Text.Hotkeys.Repo.OpenCommandPalette" xml:space="preserve">فتح لوحة الأوامر</x:String>
+  <x:String x:Key="Text.Hotkeys.Repo.Pull" xml:space="preserve">سحب، ويبدأ مباشرة</x:String>
+  <x:String x:Key="Text.Hotkeys.Repo.Push" xml:space="preserve">دفع، ويبدأ مباشرة</x:String>
+  <x:String x:Key="Text.Hotkeys.Repo.Refresh" xml:space="preserve">فرض إعادة تحميل هذا المستودع</x:String>
+  <x:String x:Key="Text.Hotkeys.Repo.ToggleCommitDetailPanel" xml:space="preserve">توسيع/طيّ لوحة تفاصيل الإيداع</x:String>
+  <x:String x:Key="Text.Hotkeys.Repo.ToggleSearchCommits" xml:space="preserve">إظهار/إخفاء لوحة البحث في الإيداعات</x:String>
+  <x:String x:Key="Text.Hotkeys.Repo.ViewChanges" xml:space="preserve">التبديل إلى 'التغييرات المحلية'</x:String>
+  <x:String x:Key="Text.Hotkeys.Repo.ViewDashboard" xml:space="preserve">التبديل إلى 'لوحة التحكم'</x:String>
+  <x:String x:Key="Text.Hotkeys.Repo.ViewStashes" xml:space="preserve">التبديل إلى 'الحفظ المؤقت'</x:String>
+  <x:String x:Key="Text.Hunk.Discard" xml:space="preserve">تجاهل</x:String>
+  <x:String x:Key="Text.Hunk.Stage" xml:space="preserve">تجهيز</x:String>
+  <x:String x:Key="Text.Hunk.Unstage" xml:space="preserve">إلغاء التجهيز</x:String>
+  <x:String x:Key="Text.Init" xml:space="preserve">تهيئة مستودع</x:String>
+  <x:String x:Key="Text.Init.CommandTip" xml:space="preserve">هل تريد تشغيل أمر `git init` في هذا المسار؟</x:String>
+  <x:String x:Key="Text.Init.ErrorMessageTip" xml:space="preserve">تعذّر فتح المستودع. السبب:  </x:String>
+  <x:String x:Key="Text.Init.Path" xml:space="preserve">المسار:</x:String>
+  <x:String x:Key="Text.InProgress.Am" xml:space="preserve">جارٍ تطبيق ملفات التصحيح (Patches)</x:String>
+  <x:String x:Key="Text.InProgress.CherryPick" xml:space="preserve">Cherry-Pick قيد التنفيذ.</x:String>
+  <x:String x:Key="Text.InProgress.CherryPick.Head" xml:space="preserve">جارٍ معالجة الإيداع</x:String>
+  <x:String x:Key="Text.InProgress.Merge" xml:space="preserve">الدمج قيد التنفيذ.</x:String>
+  <x:String x:Key="Text.InProgress.Merge.Operating" xml:space="preserve">جارٍ الدمج</x:String>
+  <x:String x:Key="Text.InProgress.Rebase" xml:space="preserve">إعادة التأسيس قيد التنفيذ.</x:String>
+  <x:String x:Key="Text.InProgress.Rebase.StoppedAt" xml:space="preserve">توقفت عند</x:String>
+  <x:String x:Key="Text.InProgress.Revert" xml:space="preserve">التراجع قيد التنفيذ.</x:String>
+  <x:String x:Key="Text.InProgress.Revert.Head" xml:space="preserve">جارٍ التراجع عن الإيداع</x:String>
+  <x:String x:Key="Text.InteractiveRebase" xml:space="preserve">إعادة التأسيس التفاعلية</x:String>
+  <x:String x:Key="Text.InteractiveRebase.AutoStash" xml:space="preserve">حفظ مؤقت للتغييرات المحلية ثم إعادة تطبيقها</x:String>
+  <x:String x:Key="Text.InteractiveRebase.NoVerify" xml:space="preserve">تجاوز خطّاف ما قبل إعادة التأسيس (Pre-rebase Hook)</x:String>
+  <x:String x:Key="Text.InteractiveRebase.On" xml:space="preserve">فوق:</x:String>
+  <x:String x:Key="Text.InteractiveRebase.ReorderTip" xml:space="preserve">اسحب وأفلت لإعادة ترتيب الإيداعات</x:String>
+  <x:String x:Key="Text.InteractiveRebase.Target" xml:space="preserve">الفرع الهدف:</x:String>
+  <x:String x:Key="Text.IssueLinkCM.CopyLink" xml:space="preserve">نسخ الرابط</x:String>
+  <x:String x:Key="Text.IssueLinkCM.OpenInBrowser" xml:space="preserve">فتح في المتصفح</x:String>
+  <x:String x:Key="Text.Launcher.Commands" xml:space="preserve">الأوامر</x:String>
+  <x:String x:Key="Text.Launcher.Error" xml:space="preserve">خطأ</x:String>
+  <x:String x:Key="Text.Launcher.Info" xml:space="preserve">تنبيه</x:String>
+  <x:String x:Key="Text.Launcher.NewVersion" xml:space="preserve">يتوفر إصدار جديد</x:String>
+  <x:String x:Key="Text.Launcher.OpenRepository" xml:space="preserve">فتح المستودعات</x:String>
+  <x:String x:Key="Text.Launcher.Pages" xml:space="preserve">علامات التبويب</x:String>
+  <x:String x:Key="Text.Launcher.Workspaces" xml:space="preserve">مساحات العمل</x:String>
+  <x:String x:Key="Text.Merge" xml:space="preserve">دمج فرع</x:String>
+  <x:String x:Key="Text.Merge.Edit" xml:space="preserve">تخصيص رسالة الدمج</x:String>
+  <x:String x:Key="Text.Merge.Into" xml:space="preserve">في:</x:String>
+  <x:String x:Key="Text.Merge.Mode" xml:space="preserve">خيار الدمج:</x:String>
+  <x:String x:Key="Text.Merge.Source" xml:space="preserve">المصدر:</x:String>
+  <x:String x:Key="Text.Merge.Test" xml:space="preserve">جارٍ اختبار الدمج...</x:String>
+  <x:String x:Key="Text.Merge.Test.NoConflicts" xml:space="preserve">يمكن إتمام الدمج بدون تعارضات</x:String>
+  <x:String x:Key="Text.Merge.Test.UnknownError" xml:space="preserve">حدث خطأ غير معروف أثناء اختبار الدمج</x:String>
+  <x:String x:Key="Text.Merge.Test.WillCauseConflicts" xml:space="preserve">سيؤدي الدمج إلى تعارضات</x:String>
+  <x:String x:Key="Text.MergeConflictEditor.AcceptBoth.MineFirst" xml:space="preserve">نسختي أولًا، ثم نسختهم</x:String>
+  <x:String x:Key="Text.MergeConflictEditor.AcceptBoth.TheirsFirst" xml:space="preserve">نسختهم أولًا، ثم نسختي</x:String>
+  <x:String x:Key="Text.MergeConflictEditor.UseBoth" xml:space="preserve">استخدام الاثنين</x:String>
+  <x:String x:Key="Text.MergeConflictEditor.AllResolved" xml:space="preserve">تم حل كل التعارضات</x:String>
+  <x:String x:Key="Text.MergeConflictEditor.ConflictsRemaining" xml:space="preserve">تبقّى {0} تعارض (تعارضات)</x:String>
+  <x:String x:Key="Text.MergeConflictEditor.Mine" xml:space="preserve">نسختي</x:String>
+  <x:String x:Key="Text.MergeConflictEditor.NextConflict" xml:space="preserve">التعارض التالي</x:String>
+  <x:String x:Key="Text.MergeConflictEditor.PrevConflict" xml:space="preserve">التعارض السابق</x:String>
+  <x:String x:Key="Text.MergeConflictEditor.Result" xml:space="preserve">النتيجة</x:String>
+  <x:String x:Key="Text.MergeConflictEditor.SaveAndStage" xml:space="preserve">حفظ وتجهيز</x:String>
+  <x:String x:Key="Text.MergeConflictEditor.Theirs" xml:space="preserve">نسختهم</x:String>
+  <x:String x:Key="Text.MergeConflictEditor.Title" xml:space="preserve">تعارضات الدمج</x:String>
+  <x:String x:Key="Text.MergeConflictEditor.UnsavedChanges" xml:space="preserve">هل تريد تجاهل التغييرات غير المحفوظة؟</x:String>
+  <x:String x:Key="Text.MergeConflictEditor.UseMine" xml:space="preserve">استخدام نسختي</x:String>
+  <x:String x:Key="Text.MergeConflictEditor.UseTheirs" xml:space="preserve">استخدام نسختهم</x:String>
+  <x:String x:Key="Text.MergeConflictEditor.Undo" xml:space="preserve">تراجع</x:String>
+  <x:String x:Key="Text.MergeMultiple" xml:space="preserve">دمج (متعدد)</x:String>
+  <x:String x:Key="Text.MergeMultiple.CommitChanges" xml:space="preserve">إيداع كل التغييرات</x:String>
+  <x:String x:Key="Text.MergeMultiple.Strategy" xml:space="preserve">الاستراتيجية:</x:String>
+  <x:String x:Key="Text.MergeMultiple.Targets" xml:space="preserve">الأهداف:</x:String>
+  <x:String x:Key="Text.MoveSubmodule" xml:space="preserve">نقل الوحدة الفرعية (Submodule)</x:String>
+  <x:String x:Key="Text.MoveSubmodule.MoveTo" xml:space="preserve">النقل إلى:</x:String>
+  <x:String x:Key="Text.MoveSubmodule.Submodule" xml:space="preserve">الوحدة الفرعية:</x:String>
+  <x:String x:Key="Text.MoveRepositoryNode" xml:space="preserve">نقل عنصر المستودع</x:String>
+  <x:String x:Key="Text.MoveRepositoryNode.Target" xml:space="preserve">اختر العنصر الأصل لـ:</x:String>
+  <x:String x:Key="Text.Name" xml:space="preserve">الاسم:</x:String>
+  <x:String x:Key="Text.No" xml:space="preserve">لا</x:String>
+  <x:String x:Key="Text.NotConfigured" xml:space="preserve">لم يتم إعداد Git بعد. يرجى الذهاب إلى [التفضيلات] وإعداده أولًا.</x:String>
+  <x:String x:Key="Text.Open" xml:space="preserve">فتح</x:String>
+  <x:String x:Key="Text.Open.SystemDefaultEditor" xml:space="preserve">المحرر الافتراضي (النظام)</x:String>
+  <x:String x:Key="Text.OpenAppDataDir" xml:space="preserve">فتح مجلد بيانات التطبيق</x:String>
+  <x:String x:Key="Text.OpenAppDataDir.Cache" xml:space="preserve">الذاكرة المؤقتة</x:String>
+  <x:String x:Key="Text.OpenAppDataDir.Config" xml:space="preserve">الإعدادات</x:String>
+  <x:String x:Key="Text.OpenFile" xml:space="preserve">فتح الملف</x:String>
+  <x:String x:Key="Text.OpenInExternalMergeTool" xml:space="preserve">فتح في أداة الدمج الخارجية</x:String>
+  <x:String x:Key="Text.OpenLocalRepository" xml:space="preserve">فتح مستودع محلي</x:String>
+  <x:String x:Key="Text.OpenLocalRepository.Bookmark" xml:space="preserve">الإشارة المرجعية:</x:String>
+  <x:String x:Key="Text.OpenLocalRepository.Group" xml:space="preserve">المجموعة:</x:String>
+  <x:String x:Key="Text.OpenLocalRepository.Path" xml:space="preserve">المجلد:</x:String>
+  <x:String x:Key="Text.Optional" xml:space="preserve">اختياري.</x:String>
+  <x:String x:Key="Text.PageTabBar.New" xml:space="preserve">إنشاء علامة تبويب جديدة</x:String>
+  <x:String x:Key="Text.PageTabBar.Tab.Close" xml:space="preserve">إغلاق علامة التبويب</x:String>
+  <x:String x:Key="Text.PageTabBar.Tab.CloseOther" xml:space="preserve">إغلاق علامات التبويب الأخرى</x:String>
+  <x:String x:Key="Text.PageTabBar.Tab.CloseRight" xml:space="preserve">إغلاق علامات التبويب التالية</x:String>
+  <x:String x:Key="Text.PageTabBar.Tab.CopyPath" xml:space="preserve">نسخ مسار المستودع</x:String>
+  <x:String x:Key="Text.PageTabBar.Tab.Edit" xml:space="preserve">تعديل</x:String>
+  <x:String x:Key="Text.PageTabBar.Tab.MoveToWorkspace" xml:space="preserve">نقل إلى مساحة العمل</x:String>
+  <x:String x:Key="Text.PageTabBar.Tab.Refresh" xml:space="preserve">تحديث</x:String>
+  <x:String x:Key="Text.PageTabBar.Welcome.Title" xml:space="preserve">المستودعات</x:String>
+  <x:String x:Key="Text.Paste" xml:space="preserve">لصق</x:String>
+  <x:String x:Key="Text.Period.DaysAgo" xml:space="preserve">منذ {0} ي</x:String>
+  <x:String x:Key="Text.Period.HourAgo" xml:space="preserve">منذ ساعة</x:String>
+  <x:String x:Key="Text.Period.HoursAgo" xml:space="preserve">منذ {0} س</x:String>
+  <x:String x:Key="Text.Period.JustNow" xml:space="preserve">الآن</x:String>
+  <x:String x:Key="Text.Period.LastMonth" xml:space="preserve">الشهر الماضي</x:String>
+  <x:String x:Key="Text.Period.LastYear" xml:space="preserve">العام الماضي</x:String>
+  <x:String x:Key="Text.Period.MinutesAgo" xml:space="preserve">منذ {0} د</x:String>
+  <x:String x:Key="Text.Period.MonthsAgo" xml:space="preserve">منذ {0} ش</x:String>
+  <x:String x:Key="Text.Period.YearsAgo" xml:space="preserve">منذ {0} سنة</x:String>
+  <x:String x:Key="Text.Period.Yesterday" xml:space="preserve">أمس</x:String>
+  <x:String x:Key="Text.Preferences" xml:space="preserve">التفضيلات</x:String>
+  <x:String x:Key="Text.Preferences.AI" xml:space="preserve">الذكاء الاصطناعي</x:String>
+  <x:String x:Key="Text.Preferences.AI.AdditionalPrompt" xml:space="preserve">تعليمات إضافية (استخدم `-` لسرد متطلباتك)</x:String>
+  <x:String x:Key="Text.Preferences.AI.ApiKey" xml:space="preserve">مفتاح API</x:String>
+  <x:String x:Key="Text.Preferences.AI.ExtraHeaders" xml:space="preserve">ترويسات إضافية (ترويسة واحدة في كل سطر بصيغة `Name: Value`)</x:String>
+  <x:String x:Key="Text.Preferences.AI.Model" xml:space="preserve">النموذج</x:String>
+  <x:String x:Key="Text.Preferences.AI.Model.AutoFetchAvailableModels" xml:space="preserve">جلب معرّفات النماذج المتاحة تلقائيًا</x:String>
+  <x:String x:Key="Text.Preferences.AI.Name" xml:space="preserve">الاسم</x:String>
+  <x:String x:Key="Text.Preferences.AI.ReasoningEffortLevel" xml:space="preserve">مستوى جهد الاستدلال</x:String>
+  <x:String x:Key="Text.Preferences.AI.Server" xml:space="preserve">الخادم</x:String>
+  <x:String x:Key="Text.Preferences.Appearance" xml:space="preserve">المظهر</x:String>
+  <x:String x:Key="Text.Preferences.Appearance.DefaultFont" xml:space="preserve">الخط الافتراضي</x:String>
+  <x:String x:Key="Text.Preferences.Appearance.EditorTabWidth" xml:space="preserve">عرض مسافة الجدولة في المحرر (Tab)</x:String>
+  <x:String x:Key="Text.Preferences.Appearance.FontSize" xml:space="preserve">حجم الخط</x:String>
+  <x:String x:Key="Text.Preferences.Appearance.FontSize.Default" xml:space="preserve">الافتراضي</x:String>
+  <x:String x:Key="Text.Preferences.Appearance.FontSize.Editor" xml:space="preserve">المحرر</x:String>
+  <x:String x:Key="Text.Preferences.Appearance.MonospaceFont" xml:space="preserve">الخط ذو المسافات الثابتة</x:String>
+  <x:String x:Key="Text.Preferences.Appearance.Theme" xml:space="preserve">السمة</x:String>
+  <x:String x:Key="Text.Preferences.Appearance.ThemeOverrides" xml:space="preserve">تخصيصات السمة</x:String>
+  <x:String x:Key="Text.Preferences.Appearance.UseAutoHideScrollBars" xml:space="preserve">استخدام أشرطة التمرير المخفية تلقائيًا</x:String>
+  <x:String x:Key="Text.Preferences.Appearance.UseFixedTabWidth" xml:space="preserve">استخدام عرض ثابت لعلامات التبويب في شريط العنوان</x:String>
+  <x:String x:Key="Text.Preferences.Appearance.UseNativeWindowFrame" xml:space="preserve">استخدام إطار النافذة الأصلي</x:String>
+  <x:String x:Key="Text.Preferences.DiffMerge" xml:space="preserve">أداة الفرق/الدمج</x:String>
+  <x:String x:Key="Text.Preferences.DiffMerge.DiffArgs" xml:space="preserve">وسائط الفرق</x:String>
+  <x:String x:Key="Text.Preferences.DiffMerge.DiffArgs.Tip" xml:space="preserve">المتغيرات المتاحة: $LOCAL، $REMOTE</x:String>
+  <x:String x:Key="Text.Preferences.DiffMerge.MergeArgs" xml:space="preserve">وسائط الدمج</x:String>
+  <x:String x:Key="Text.Preferences.DiffMerge.MergeArgs.Tip" xml:space="preserve">المتغيرات المتاحة: $BASE، $LOCAL، $REMOTE، $MERGED</x:String>
+  <x:String x:Key="Text.Preferences.DiffMerge.Path" xml:space="preserve">مسار التثبيت</x:String>
+  <x:String x:Key="Text.Preferences.DiffMerge.Path.Placeholder" xml:space="preserve">أدخل مسار أداة الفرق/الدمج</x:String>
+  <x:String x:Key="Text.Preferences.DiffMerge.Type" xml:space="preserve">الأداة</x:String>
+  <x:String x:Key="Text.Preferences.General" xml:space="preserve">عام</x:String>
+  <x:String x:Key="Text.Preferences.General.Check4UpdatesOnStartup" xml:space="preserve">التحقق من التحديثات عند بدء التشغيل</x:String>
+  <x:String x:Key="Text.Preferences.General.CheckRepositoryStatusOnWelcome" xml:space="preserve">التحقق من حالة المستودعات عند فتح صفحة الترحيب</x:String>
+  <x:String x:Key="Text.Preferences.General.DateFormat" xml:space="preserve">تنسيق التاريخ</x:String>
+  <x:String x:Key="Text.Preferences.General.EnableCompactFolders" xml:space="preserve">تفعيل المجلدات المضغوطة في شجرة التغييرات</x:String>
+  <x:String x:Key="Text.Preferences.General.Locale" xml:space="preserve">اللغة</x:String>
+  <x:String x:Key="Text.Preferences.General.MaxHistoryCommits" xml:space="preserve">عدد إيداعات السجل</x:String>
+  <x:String x:Key="Text.Preferences.General.ShowChangesPageByDefault" xml:space="preserve">عرض صفحة `التغييرات المحلية` افتراضيًا</x:String>
+  <x:String x:Key="Text.Preferences.General.ShowChangesTabInCommitDetailByDefault" xml:space="preserve">عرض تبويب `التغييرات` في تفاصيل الإيداع افتراضيًا</x:String>
+  <x:String x:Key="Text.Preferences.General.ShowRelativeTimeInGraph" xml:space="preserve">عرض الوقت النسبي في الرسم البياني للإيداعات</x:String>
+  <x:String x:Key="Text.Preferences.General.ShowTagsInGraph" xml:space="preserve">عرض الوسوم في الرسم البياني للإيداعات</x:String>
+  <x:String x:Key="Text.Preferences.General.SubjectGuideLength" xml:space="preserve">طول مؤشر العنوان</x:String>
+  <x:String x:Key="Text.Preferences.General.Use24Hours" xml:space="preserve">نظام 24 ساعة</x:String>
+  <x:String x:Key="Text.Preferences.General.UseCompactBranchNames" xml:space="preserve">استخدام أسماء فروع مختصرة في الرسم البياني للإيداعات</x:String>
+  <x:String x:Key="Text.Preferences.General.UseGitHubStyleAvatar" xml:space="preserve">توليد صورة رمزية افتراضية بأسلوب GitHub</x:String>
+  <x:String x:Key="Text.Preferences.Git" xml:space="preserve">Git</x:String>
+  <x:String x:Key="Text.Preferences.Git.CRLF" xml:space="preserve">تفعيل CRLF التلقائي</x:String>
+  <x:String x:Key="Text.Preferences.Git.DefaultCloneDir" xml:space="preserve">مجلد الاستنساخ الافتراضي</x:String>
+  <x:String x:Key="Text.Preferences.Git.Email" xml:space="preserve">البريد الإلكتروني للمستخدم</x:String>
+  <x:String x:Key="Text.Preferences.Git.Email.Placeholder" xml:space="preserve">البريد الإلكتروني العام لـ git</x:String>
+  <x:String x:Key="Text.Preferences.Git.EnablePruneOnFetch" xml:space="preserve">تنظيف الفروع البعيدة المهجورة بعد الجلب</x:String>
+  <x:String x:Key="Text.Preferences.Git.IgnoreCRAtEOLInDiff" xml:space="preserve">تجاهل CR في نهاية السطر في فرق النصوص</x:String>
+  <x:String x:Key="Text.Preferences.Git.Invalid" xml:space="preserve">يتطلب هذا التطبيق الإصدار 2.25.1 من Git أو أحدث</x:String>
+  <x:String x:Key="Text.Preferences.Git.Path" xml:space="preserve">مسار التثبيت</x:String>
+  <x:String x:Key="Text.Preferences.Git.SSLVerify" xml:space="preserve">تفعيل التحقق من شهادة HTTP SSL</x:String>
+  <x:String x:Key="Text.Preferences.Git.UseLibsecret" xml:space="preserve">استخدام git-credential-libsecret بدلًا من git-credential-manager</x:String>
+  <x:String x:Key="Text.Preferences.Git.User" xml:space="preserve">اسم المستخدم</x:String>
+  <x:String x:Key="Text.Preferences.Git.User.Placeholder" xml:space="preserve">اسم المستخدم العام لـ git</x:String>
+  <x:String x:Key="Text.Preferences.Git.UseStashAndReapplyByDefault" xml:space="preserve">حفظ مؤقت ثم إعادة التطبيق للتغييرات افتراضيًا عند التبديل إلى فرع أو دمجه</x:String>
+  <x:String x:Key="Text.Preferences.Git.Version" xml:space="preserve">إصدار Git</x:String>
+  <x:String x:Key="Text.Preferences.GPG" xml:space="preserve">توقيع GPG</x:String>
+  <x:String x:Key="Text.Preferences.GPG.CommitEnabled" xml:space="preserve">توقيع الإيداعات بـ GPG</x:String>
+  <x:String x:Key="Text.Preferences.GPG.Format" xml:space="preserve">تنسيق GPG</x:String>
+  <x:String x:Key="Text.Preferences.GPG.Path" xml:space="preserve">مسار تثبيت البرنامج</x:String>
+  <x:String x:Key="Text.Preferences.GPG.Path.Placeholder" xml:space="preserve">أدخل مسار برنامج gpg المثبّت</x:String>
+  <x:String x:Key="Text.Preferences.GPG.TagEnabled" xml:space="preserve">توقيع الوسوم بـ GPG</x:String>
+  <x:String x:Key="Text.Preferences.GPG.UserKey" xml:space="preserve">مفتاح التوقيع للمستخدم</x:String>
+  <x:String x:Key="Text.Preferences.GPG.UserKey.Placeholder" xml:space="preserve">مفتاح توقيع gpg الخاص بالمستخدم</x:String>
+  <x:String x:Key="Text.Preferences.Integration" xml:space="preserve">التكامل</x:String>
+  <x:String x:Key="Text.Preferences.Shell" xml:space="preserve">الصدفة/الطرفية</x:String>
+  <x:String x:Key="Text.Preferences.Shell.Args" xml:space="preserve">الوسائط</x:String>
+  <x:String x:Key="Text.Preferences.Shell.Args.ToolTip" xml:space="preserve">يمكنك استخدام '.' للإشارة إلى مجلد العمل، و'$FOLDER_NAME' لاسم المجلد وحده.</x:String>
+  <x:String x:Key="Text.Preferences.Shell.Path" xml:space="preserve">المسار</x:String>
+  <x:String x:Key="Text.Preferences.Shell.Type" xml:space="preserve">الصدفة/الطرفية</x:String>
+  <x:String x:Key="Text.PruneRemote" xml:space="preserve">تنظيف البعيد (Prune)</x:String>
+  <x:String x:Key="Text.PruneRemote.Target" xml:space="preserve">الهدف:</x:String>
+  <x:String x:Key="Text.PruneWorktrees" xml:space="preserve">تنظيف Worktrees</x:String>
+  <x:String x:Key="Text.PruneWorktrees.Tip" xml:space="preserve">تنظيف معلومات Worktree في `$GIT_COMMON_DIR/worktrees`</x:String>
+  <x:String x:Key="Text.Pull" xml:space="preserve">سحب</x:String>
+  <x:String x:Key="Text.Pull.Branch" xml:space="preserve">الفرع البعيد:</x:String>
+  <x:String x:Key="Text.Pull.Into" xml:space="preserve">في:</x:String>
+  <x:String x:Key="Text.Pull.LocalChanges" xml:space="preserve">التغييرات المحلية:</x:String>
+  <x:String x:Key="Text.Pull.Remote" xml:space="preserve">البعيد:</x:String>
+  <x:String x:Key="Text.Pull.Title" xml:space="preserve">سحب (جلب ودمج)</x:String>
+  <x:String x:Key="Text.Pull.UseRebase" xml:space="preserve">استخدام إعادة التأسيس بدلًا من الدمج</x:String>
+  <x:String x:Key="Text.Push" xml:space="preserve">دفع</x:String>
+  <x:String x:Key="Text.Push.CheckSubmodules" xml:space="preserve">التأكد من دفع الوحدات الفرعية (Submodules)</x:String>
+  <x:String x:Key="Text.Push.Force" xml:space="preserve">فرض الدفع</x:String>
+  <x:String x:Key="Text.Push.Local" xml:space="preserve">الفرع المحلي:</x:String>
+  <x:String x:Key="Text.Push.New" xml:space="preserve">جديد</x:String>
+  <x:String x:Key="Text.Push.NoVerify" xml:space="preserve">تجاوز خطّاف ما قبل الدفع (Pre-push Hook)</x:String>
+  <x:String x:Key="Text.Push.Remote" xml:space="preserve">البعيد:</x:String>
+  <x:String x:Key="Text.Push.Revision" xml:space="preserve">المراجعة:</x:String>
+  <x:String x:Key="Text.Push.Revision.Title" xml:space="preserve">دفع المراجعة إلى البعيد</x:String>
+  <x:String x:Key="Text.Push.Title" xml:space="preserve">دفع التغييرات إلى البعيد</x:String>
+  <x:String x:Key="Text.Push.To" xml:space="preserve">الفرع البعيد:</x:String>
+  <x:String x:Key="Text.Push.Tracking" xml:space="preserve">تعيينه كفرع تتبّع</x:String>
+  <x:String x:Key="Text.Push.WithAllTags" xml:space="preserve">دفع كل الوسوم</x:String>
+  <x:String x:Key="Text.PushTag" xml:space="preserve">دفع الوسم إلى البعيد</x:String>
+  <x:String x:Key="Text.PushTag.PushAllRemotes" xml:space="preserve">الدفع إلى كل البعيدات</x:String>
+  <x:String x:Key="Text.PushTag.Remote" xml:space="preserve">البعيد:</x:String>
+  <x:String x:Key="Text.PushTag.Tag" xml:space="preserve">الوسم:</x:String>
+  <x:String x:Key="Text.PushToNewBranch" xml:space="preserve">الدفع إلى فرع جديد</x:String>
+  <x:String x:Key="Text.PushToNewBranch.Title" xml:space="preserve">أدخل اسم الفرع البعيد الجديد:</x:String>
+  <x:String x:Key="Text.Quit" xml:space="preserve">إنهاء</x:String>
+  <x:String x:Key="Text.Rebase" xml:space="preserve">إعادة تأسيس الفرع الحالي</x:String>
+  <x:String x:Key="Text.Rebase.AutoStash" xml:space="preserve">حفظ مؤقت للتغييرات المحلية ثم إعادة تطبيقها</x:String>
+  <x:String x:Key="Text.Rebase.NoVerify" xml:space="preserve">تجاوز خطّاف ما قبل إعادة التأسيس (Pre-rebase Hook)</x:String>
+  <x:String x:Key="Text.Rebase.On" xml:space="preserve">فوق:</x:String>
+  <x:String x:Key="Text.Rebase.Test" xml:space="preserve">جارٍ اختبار إعادة التأسيس...</x:String>
+  <x:String x:Key="Text.Rebase.Test.OK" xml:space="preserve">يمكن إتمام إعادة التأسيس بدون تعارضات</x:String>
+  <x:String x:Key="Text.Rebase.Test.UnknownError" xml:space="preserve">حدث خطأ غير معروف أثناء اختبار إعادة التأسيس</x:String>
+  <x:String x:Key="Text.Rebase.Test.WillCauseConflicts" xml:space="preserve">ستؤدي إعادة التأسيس إلى تعارضات</x:String>
+  <x:String x:Key="Text.Remote.AddTitle" xml:space="preserve">إضافة بعيد</x:String>
+  <x:String x:Key="Text.Remote.EditTitle" xml:space="preserve">تعديل البعيد</x:String>
+  <x:String x:Key="Text.Remote.Name" xml:space="preserve">الاسم:</x:String>
+  <x:String x:Key="Text.Remote.Name.Placeholder" xml:space="preserve">اسم البعيد</x:String>
+  <x:String x:Key="Text.Remote.ResetPushURL" xml:space="preserve">إعادة تعيين عنوان الدفع إلى عنوان هذا المستودع</x:String>
+  <x:String x:Key="Text.Remote.URL" xml:space="preserve">عنوان المستودع:</x:String>
+  <x:String x:Key="Text.Remote.URL.Placeholder" xml:space="preserve">عنوان مستودع Git البعيد</x:String>
+  <x:String x:Key="Text.RemoteCM.CopyURL" xml:space="preserve">نسخ العنوان</x:String>
+  <x:String x:Key="Text.RemoteCM.CustomAction" xml:space="preserve">إجراء مخصص</x:String>
+  <x:String x:Key="Text.RemoteCM.Delete" xml:space="preserve">حذف...</x:String>
+  <x:String x:Key="Text.RemoteCM.Edit" xml:space="preserve">تعديل...</x:String>
+  <x:String x:Key="Text.RemoteCM.EnableAutoFetch" xml:space="preserve">تفعيل الجلب التلقائي</x:String>
+  <x:String x:Key="Text.RemoteCM.Fetch" xml:space="preserve">جلب</x:String>
+  <x:String x:Key="Text.RemoteCM.OpenInBrowser" xml:space="preserve">فتح في المتصفح</x:String>
+  <x:String x:Key="Text.RemoteCM.Prune" xml:space="preserve">تنظيف (Prune)</x:String>
+  <x:String x:Key="Text.RemoteCM.SetPushURL" xml:space="preserve">تعيين عنوان الدفع...</x:String>
+  <x:String x:Key="Text.RemoveWorktree" xml:space="preserve">تأكيد حذف Worktree</x:String>
+  <x:String x:Key="Text.RemoveWorktree.Force" xml:space="preserve">تفعيل خيار `--force`</x:String>
+  <x:String x:Key="Text.RemoveWorktree.Target" xml:space="preserve">الهدف:</x:String>
+  <x:String x:Key="Text.RenameBranch" xml:space="preserve">إعادة تسمية الفرع</x:String>
+  <x:String x:Key="Text.RenameBranch.Name" xml:space="preserve">الاسم الجديد:</x:String>
+  <x:String x:Key="Text.RenameBranch.Name.Placeholder" xml:space="preserve">اسم فريد لهذا الفرع</x:String>
+  <x:String x:Key="Text.RenameBranch.Target" xml:space="preserve">الفرع:</x:String>
+  <x:String x:Key="Text.Repository.Abort" xml:space="preserve">إلغاء</x:String>
+  <x:String x:Key="Text.Repository.AutoFetching" xml:space="preserve">جارٍ الجلب التلقائي للتغييرات من البعيدات...</x:String>
+  <x:String x:Key="Text.Repository.BranchSort" xml:space="preserve">فرز</x:String>
+  <x:String x:Key="Text.Repository.BranchSort.ByCommitterDate" xml:space="preserve">حسب تاريخ الإيداع</x:String>
+  <x:String x:Key="Text.Repository.BranchSort.ByName" xml:space="preserve">حسب الاسم</x:String>
+  <x:String x:Key="Text.Repository.Clean" xml:space="preserve">التنظيف (GC وتنظيف Prune)</x:String>
+  <x:String x:Key="Text.Repository.CleanTips" xml:space="preserve">شغّل أمر `git gc` لهذا المستودع.</x:String>
+  <x:String x:Key="Text.Repository.ClearAllCommitsFilter" xml:space="preserve">مسح الكل</x:String>
+  <x:String x:Key="Text.Repository.ClearStashes" xml:space="preserve">مسح</x:String>
+  <x:String x:Key="Text.Repository.Configure" xml:space="preserve">إعدادات هذا المستودع</x:String>
+  <x:String x:Key="Text.Repository.Continue" xml:space="preserve">متابعة</x:String>
+  <x:String x:Key="Text.Repository.CustomActions" xml:space="preserve">الإجراءات المخصصة</x:String>
+  <x:String x:Key="Text.Repository.CustomActions.Empty" xml:space="preserve">لا توجد إجراءات مخصصة</x:String>
+  <x:String x:Key="Text.Repository.DiscardAll" xml:space="preserve">تجاهل كل التغييرات</x:String>
+  <x:String x:Key="Text.Repository.Explore" xml:space="preserve">فتح في مستعرض الملفات</x:String>
+  <x:String x:Key="Text.Repository.Filter" xml:space="preserve">تصفية الفروع/الوسوم/الوحدات الفرعية</x:String>
+  <x:String x:Key="Text.Repository.FilterCommits" xml:space="preserve">الظهور في الرسم البياني</x:String>
+  <x:String x:Key="Text.Repository.FilterCommits.Collapse" xml:space="preserve">طيّ المرشحات</x:String>
+  <x:String x:Key="Text.Repository.FilterCommits.Default" xml:space="preserve">غير محدد</x:String>
+  <x:String x:Key="Text.Repository.FilterCommits.Exclude" xml:space="preserve">إخفاء في الرسم البياني للإيداعات</x:String>
+  <x:String x:Key="Text.Repository.FilterCommits.Expand" xml:space="preserve">توسيع المرشحات</x:String>
+  <x:String x:Key="Text.Repository.FilterCommits.Include" xml:space="preserve">تصفية في الرسم البياني للإيداعات</x:String>
+  <x:String x:Key="Text.Repository.FilterCommits.Summary" xml:space="preserve">مرشح (مرشحات) مفعّل</x:String>
+  <x:String x:Key="Text.Repository.FocusOnCurrentBranch" xml:space="preserve">التركيز على الفرع الحالي
+  
+عند تفعيل هذا الخيار تُمسح كل مرشحات السجل، ولن تُعرض في صفحة `لوحة التحكم` إلا الإيداعات التابعة للفرع الحالي أو لمنبعه (إن وُجد).
+
+إضافة مرشح فرع أو وسم للسجل يدويًا تُعطّل هذه الميزة تلقائيًا.</x:String>
+  <x:String x:Key="Text.Repository.HistoriesLayout" xml:space="preserve">التخطيط</x:String>
+  <x:String x:Key="Text.Repository.HistoriesLayout.Horizontal" xml:space="preserve">أفقي</x:String>
+  <x:String x:Key="Text.Repository.HistoriesLayout.Vertical" xml:space="preserve">عمودي</x:String>
+  <x:String x:Key="Text.Repository.HistoriesOrder" xml:space="preserve">ترتيب الإيداعات</x:String>
+  <x:String x:Key="Text.Repository.HistoriesOrder.ByDate" xml:space="preserve">حسب تاريخ الإيداع</x:String>
+  <x:String x:Key="Text.Repository.HistoriesOrder.Topo" xml:space="preserve">حسب الترتيب الطوبولوجي</x:String>
+  <x:String x:Key="Text.Repository.LocalBranches" xml:space="preserve">الفروع المحلية</x:String>
+  <x:String x:Key="Text.Repository.NavigateToCurrentHead" xml:space="preserve">الانتقال إلى HEAD</x:String>
+  <x:String x:Key="Text.Repository.NewBranch" xml:space="preserve">إنشاء فرع</x:String>
+  <x:String x:Key="Text.Repository.Notifications.Clear" xml:space="preserve">مسح الإشعارات</x:String>
+  <x:String x:Key="Text.Repository.OpenAsFolder" xml:space="preserve">فتح كمجلد</x:String>
+  <x:String x:Key="Text.Repository.OpenIn" xml:space="preserve">فتح في {0}</x:String>
+  <x:String x:Key="Text.Repository.OpenWithExternalTools" xml:space="preserve">فتح بأدوات خارجية</x:String>
+  <x:String x:Key="Text.Repository.PinnedBranches" xml:space="preserve">الفروع المثبّتة</x:String>
+  <x:String x:Key="Text.Repository.Remotes" xml:space="preserve">البعيدات</x:String>
+  <x:String x:Key="Text.Repository.Remotes.Add" xml:space="preserve">إضافة بعيد</x:String>
+  <x:String x:Key="Text.Repository.Resolve" xml:space="preserve">حل التعارض</x:String>
+  <x:String x:Key="Text.Repository.Search" xml:space="preserve">البحث في الإيداعات</x:String>
+  <x:String x:Key="Text.Repository.Search.Back" xml:space="preserve">العودة إلى الفروع</x:String>
+  <x:String x:Key="Text.Repository.Search.ByAuthor" xml:space="preserve">المؤلف</x:String>
+  <x:String x:Key="Text.Repository.Search.ByContent" xml:space="preserve">المحتوى</x:String>
+  <x:String x:Key="Text.Repository.Search.ByMessage" xml:space="preserve">الرسالة</x:String>
+  <x:String x:Key="Text.Repository.Search.ByPath" xml:space="preserve">المسار</x:String>
+  <x:String x:Key="Text.Repository.Search.BySHA" xml:space="preserve">SHA</x:String>
+  <x:String x:Key="Text.Repository.Search.InCurrentBranch" xml:space="preserve">الفرع الحالي</x:String>
+  <x:String x:Key="Text.Repository.Search.Method" xml:space="preserve">البحث حسب</x:String>
+  <x:String x:Key="Text.Repository.Search.ToolTip" xml:space="preserve">البحث في الإيداعات</x:String>
+  <x:String x:Key="Text.Repository.ShowDecoratedCommitsOnly" xml:space="preserve">الإيداعات المعنونة بمراجع فقط</x:String>
+  <x:String x:Key="Text.Repository.ShowFirstParentOnly" xml:space="preserve">الأصل الأول فقط</x:String>
+  <x:String x:Key="Text.Repository.ShowFlags" xml:space="preserve">إظهار العلامات</x:String>
+  <x:String x:Key="Text.Repository.ShowLostCommits" xml:space="preserve">إظهار الإيداعات المفقودة</x:String>
+  <x:String x:Key="Text.Repository.ShowSubmodulesAsTree" xml:space="preserve">عرض الوحدات الفرعية (Submodules) كشجرة</x:String>
+  <x:String x:Key="Text.Repository.ShowTagsAsTree" xml:space="preserve">عرض الوسوم كشجرة</x:String>
+  <x:String x:Key="Text.Repository.Skip" xml:space="preserve">تخطٍّ</x:String>
+  <x:String x:Key="Text.Repository.Statistics" xml:space="preserve">الإحصائيات</x:String>
+  <x:String x:Key="Text.Repository.Submodules" xml:space="preserve">الوحدات الفرعية (Submodules)</x:String>
+  <x:String x:Key="Text.Repository.Submodules.Add" xml:space="preserve">إضافة وحدة فرعية</x:String>
+  <x:String x:Key="Text.Repository.Submodules.Update" xml:space="preserve">تحديث الوحدة الفرعية</x:String>
+  <x:String x:Key="Text.Repository.Tags" xml:space="preserve">الوسوم</x:String>
+  <x:String x:Key="Text.Repository.Tags.Add" xml:space="preserve">إنشاء وسم</x:String>
+  <x:String x:Key="Text.Repository.Tags.OrderByCreatorDate" xml:space="preserve">حسب تاريخ الإنشاء</x:String>
+  <x:String x:Key="Text.Repository.Tags.OrderByName" xml:space="preserve">حسب الاسم</x:String>
+  <x:String x:Key="Text.Repository.Tags.Sort" xml:space="preserve">فرز</x:String>
+  <x:String x:Key="Text.Repository.Terminal" xml:space="preserve">فتح في الطرفية</x:String>
+  <x:String x:Key="Text.Repository.ViewLogs" xml:space="preserve">عرض السجلات</x:String>
+  <x:String x:Key="Text.Repository.Visit" xml:space="preserve">زيارة '{0}' في المتصفح</x:String>
+  <x:String x:Key="Text.Repository.Worktrees" xml:space="preserve">Worktrees</x:String>
+  <x:String x:Key="Text.Repository.Worktrees.Add" xml:space="preserve">إضافة Worktree</x:String>
+  <x:String x:Key="Text.Repository.Worktrees.Prune" xml:space="preserve">تنظيف</x:String>
+  <x:String x:Key="Text.RepositoryURL" xml:space="preserve">عنوان مستودع Git</x:String>
+  <x:String x:Key="Text.Reset" xml:space="preserve">إعادة تعيين الفرع الحالي إلى مراجعة</x:String>
+  <x:String x:Key="Text.Reset.Mode" xml:space="preserve">وضع إعادة التعيين:</x:String>
+  <x:String x:Key="Text.Reset.MoveTo" xml:space="preserve">النقل إلى:</x:String>
+  <x:String x:Key="Text.Reset.Target" xml:space="preserve">الفرع الحالي:</x:String>
+  <x:String x:Key="Text.ResetWithoutCheckout" xml:space="preserve">إعادة تعيين الفرع (بدون تبديل)</x:String>
+  <x:String x:Key="Text.ResetWithoutCheckout.MoveTo" xml:space="preserve">النقل إلى:</x:String>
+  <x:String x:Key="Text.ResetWithoutCheckout.Target" xml:space="preserve">الفرع:</x:String>
+  <x:String x:Key="Text.RevealFile" xml:space="preserve">إظهار في مستكشف الملفات</x:String>
+  <x:String x:Key="Text.Revert" xml:space="preserve">التراجع عن الإيداع</x:String>
+  <x:String x:Key="Text.Revert.Commit" xml:space="preserve">الإيداع:</x:String>
+  <x:String x:Key="Text.Revert.CommitChanges" xml:space="preserve">إيداع تغييرات التراجع</x:String>
+  <x:String x:Key="Text.Running" xml:space="preserve">جارٍ التنفيذ. يرجى الانتظار...</x:String>
+  <x:String x:Key="Text.Save" xml:space="preserve">حفظ</x:String>
+  <x:String x:Key="Text.SaveAs" xml:space="preserve">حفظ باسم...</x:String>
+  <x:String x:Key="Text.SaveAsPatchSuccess" xml:space="preserve">تم حفظ ملف التصحيح (Patch) بنجاح!</x:String>
+  <x:String x:Key="Text.ScanRepositories" xml:space="preserve">فحص المستودعات</x:String>
+  <x:String x:Key="Text.ScanRepositories.RootDir" xml:space="preserve">المجلد الجذر:</x:String>
+  <x:String x:Key="Text.ScanRepositories.UseCustomDir" xml:space="preserve">فحص مجلد مخصص آخر</x:String>
+  <x:String x:Key="Text.SelfUpdate" xml:space="preserve">التحقق من التحديثات...</x:String>
+  <x:String x:Key="Text.SelfUpdate.Available" xml:space="preserve">يتوفر إصدار جديد من هذا البرنامج: </x:String>
+  <x:String x:Key="Text.SelfUpdate.CurrentVersion" xml:space="preserve">الإصدار الحالي: </x:String>
+  <x:String x:Key="Text.SelfUpdate.Error" xml:space="preserve">تعذّر التحقق من التحديثات!</x:String>
+  <x:String x:Key="Text.SelfUpdate.GotoDownload" xml:space="preserve">تنزيل</x:String>
+  <x:String x:Key="Text.SelfUpdate.IgnoreThisVersion" xml:space="preserve">تخطي هذا الإصدار</x:String>
+  <x:String x:Key="Text.SelfUpdate.ReleaseDate" xml:space="preserve">تاريخ الإصدار الجديد: </x:String>
+  <x:String x:Key="Text.SelfUpdate.Title" xml:space="preserve">تحديث البرنامج</x:String>
+  <x:String x:Key="Text.SelfUpdate.UpToDate" xml:space="preserve">لا توجد تحديثات متاحة حاليًا.</x:String>
+  <x:String x:Key="Text.SetPushUrl" xml:space="preserve">تعيين عنوان الدفع للبعيد</x:String>
+  <x:String x:Key="Text.SetPushUrl.PushURL" xml:space="preserve">عنوان الدفع:</x:String>
+  <x:String x:Key="Text.SetPushUrl.Remote" xml:space="preserve">البعيد:</x:String>
+  <x:String x:Key="Text.SetPushUrl.URL" xml:space="preserve">العنوان:</x:String>
+  <x:String x:Key="Text.SetSubmoduleBranch" xml:space="preserve">تعيين فرع الوحدة الفرعية (Submodule)</x:String>
+  <x:String x:Key="Text.SetSubmoduleBranch.Submodule" xml:space="preserve">الوحدة الفرعية:</x:String>
+  <x:String x:Key="Text.SetSubmoduleBranch.Current" xml:space="preserve">الحالي:</x:String>
+  <x:String x:Key="Text.SetSubmoduleBranch.New" xml:space="preserve">التغيير إلى:</x:String>
+  <x:String x:Key="Text.SetSubmoduleBranch.New.Tip" xml:space="preserve">اختياري. يُعيَّن إلى الافتراضي عند تركه فارغًا.</x:String>
+  <x:String x:Key="Text.SetUpstream" xml:space="preserve">تعيين فرع التتبع</x:String>
+  <x:String x:Key="Text.SetUpstream.Local" xml:space="preserve">الفرع:</x:String>
+  <x:String x:Key="Text.SetUpstream.Unset" xml:space="preserve">إلغاء تعيين المنبع</x:String>
+  <x:String x:Key="Text.SetUpstream.Upstream" xml:space="preserve">المنبع:</x:String>
+  <x:String x:Key="Text.SHALinkCM.CopySHA" xml:space="preserve">نسخ SHA</x:String>
+  <x:String x:Key="Text.SHALinkCM.NavigateTo" xml:space="preserve">الانتقال إلى</x:String>
+  <x:String x:Key="Text.SSHKey" xml:space="preserve">مفتاح SSH الخاص:</x:String>
+  <x:String x:Key="Text.SSHKey.Placeholder" xml:space="preserve">مسار تخزين مفتاح SSH الخاص</x:String>
+  <x:String x:Key="Text.SSHKeyHelper" xml:space="preserve">فتح مساعد مفاتيح SSH</x:String>
+  <x:String x:Key="Text.SSHKeyHelper.ConfirmDeletion" xml:space="preserve">هل تريد حقًا حذف المفاتيح التالية؟</x:String>
+  <x:String x:Key="Text.SSHKeyHelper.Fingerprint" xml:space="preserve">بصمة المفتاح</x:String>
+  <x:String x:Key="Text.SSHKeyHelper.Generator" xml:space="preserve">توليد مفتاح SSH</x:String>
+  <x:String x:Key="Text.SSHKeyHelper.Generator.ConfirmPassphrase" xml:space="preserve">تأكيد عبارة المرور:</x:String>
+  <x:String x:Key="Text.SSHKeyHelper.Generator.Email" xml:space="preserve">البريد الإلكتروني:</x:String>
+  <x:String x:Key="Text.SSHKeyHelper.Generator.Email.Placeholder" xml:space="preserve">مطلوب.</x:String>
+  <x:String x:Key="Text.SSHKeyHelper.Generator.Name" xml:space="preserve">اسم المفتاح:</x:String>
+  <x:String x:Key="Text.SSHKeyHelper.Generator.Name.Placeholder" xml:space="preserve">مطلوب. مثال: id_github</x:String>
+  <x:String x:Key="Text.SSHKeyHelper.Generator.Passphrase" xml:space="preserve">عبارة المرور:</x:String>
+  <x:String x:Key="Text.SSHKeyHelper.Generator.Start" xml:space="preserve">توليد</x:String>
+  <x:String x:Key="Text.SSHKeyHelper.Generator.Type" xml:space="preserve">النوع:</x:String>
+  <x:String x:Key="Text.SSHKeyHelper.Generator.UsePassphrase" xml:space="preserve">استخدام عبارة مرور للمفتاح الخاص</x:String>
+  <x:String x:Key="Text.SSHKeyHelper.Path" xml:space="preserve">المسار</x:String>
+  <x:String x:Key="Text.SSHKeyHelper.PublicKey" xml:space="preserve">المفتاح العام</x:String>
+  <x:String x:Key="Text.SSHKeyHelper.Title" xml:space="preserve">مساعد مفاتيح SSH</x:String>
+  <x:String x:Key="Text.Start" xml:space="preserve">بدء</x:String>
+  <x:String x:Key="Text.Stash" xml:space="preserve">حفظ مؤقت</x:String>
+  <x:String x:Key="Text.Stash.IncludeUntracked" xml:space="preserve">تضمين الملفات غير المتتبَّعة</x:String>
+  <x:String x:Key="Text.Stash.Message" xml:space="preserve">الرسالة:</x:String>
+  <x:String x:Key="Text.Stash.Message.Placeholder" xml:space="preserve">اختياري. رسالة هذا الحفظ المؤقت</x:String>
+  <x:String x:Key="Text.Stash.Mode" xml:space="preserve">الوضع:</x:String>
+  <x:String x:Key="Text.Stash.OnlyStagedChanges" xml:space="preserve">الملفات المجهّزة فقط</x:String>
+  <x:String x:Key="Text.Stash.TipForSelectedFiles" xml:space="preserve">سيتم حفظ التغييرات المجهّزة وغير المجهّزة للملف (الملفات) المحددة مؤقتًا!!!</x:String>
+  <x:String x:Key="Text.Stash.Title" xml:space="preserve">حفظ التغييرات المحلية مؤقتًا</x:String>
+  <x:String x:Key="Text.StashCM.Apply" xml:space="preserve">تطبيق</x:String>
+  <x:String x:Key="Text.StashCM.ApplyFileChanges" xml:space="preserve">تطبيق التغييرات</x:String>
+  <x:String x:Key="Text.StashCM.Branch" xml:space="preserve">التبديل إلى فرع جديد</x:String>
+  <x:String x:Key="Text.StashCM.CopyMessage" xml:space="preserve">نسخ الرسالة</x:String>
+  <x:String x:Key="Text.StashCM.Drop" xml:space="preserve">حذف</x:String>
+  <x:String x:Key="Text.StashCM.SaveAsPatch" xml:space="preserve">حفظ كملف تصحيح (Patch)...</x:String>
+  <x:String x:Key="Text.StashDropConfirm" xml:space="preserve">حذف الحفظ المؤقت</x:String>
+  <x:String x:Key="Text.StashDropConfirm.Label" xml:space="preserve">حذف:</x:String>
+  <x:String x:Key="Text.Stashes" xml:space="preserve">الحفظ المؤقت</x:String>
+  <x:String x:Key="Text.Stashes.Changes" xml:space="preserve">التغييرات</x:String>
+  <x:String x:Key="Text.Stashes.Stashes" xml:space="preserve">الحفظ المؤقت</x:String>
+  <x:String x:Key="Text.Statistics" xml:space="preserve">الإحصائيات</x:String>
+  <x:String x:Key="Text.Statistics.Commits" xml:space="preserve">الإيداعات</x:String>
+  <x:String x:Key="Text.Statistics.Overview" xml:space="preserve">نظرة عامة</x:String>
+  <x:String x:Key="Text.Statistics.ThisMonth" xml:space="preserve">الشهر</x:String>
+  <x:String x:Key="Text.Statistics.ThisWeek" xml:space="preserve">الأسبوع</x:String>
+  <x:String x:Key="Text.Statistics.Tips" xml:space="preserve">سيجلب SourceGit 200,000 إيداع كحد أقصى من الفرع الهدف للتحليل.</x:String>
+  <x:String x:Key="Text.Statistics.TopAuthors" xml:space="preserve">أكثر المؤلفين نشاطًا</x:String>
+  <x:String x:Key="Text.Statistics.TopAuthors.Count" xml:space="preserve">الإيداعات</x:String>
+  <x:String x:Key="Text.Statistics.TopAuthors.Percentage" xml:space="preserve">النسبة المئوية</x:String>
+  <x:String x:Key="Text.Statistics.TopAuthors.Tip" xml:space="preserve">المؤلفون الذين لديهم أقل من 1% من الإيداعات سيجمعهم البند "أخرى".</x:String>
+  <x:String x:Key="Text.Statistics.TotalAuthors" xml:space="preserve">المؤلفون: </x:String>
+  <x:String x:Key="Text.Statistics.TotalCommits" xml:space="preserve">الإيداعات: </x:String>
+  <x:String x:Key="Text.Submodule" xml:space="preserve">الوحدات الفرعية (Submodules)</x:String>
+  <x:String x:Key="Text.Submodule.Add" xml:space="preserve">إضافة وحدة فرعية</x:String>
+  <x:String x:Key="Text.Submodule.Branch" xml:space="preserve">الفرع</x:String>
+  <x:String x:Key="Text.Submodule.CopyBranch" xml:space="preserve">الفرع</x:String>
+  <x:String x:Key="Text.Submodule.CopyPath" xml:space="preserve">المسار النسبي</x:String>
+  <x:String x:Key="Text.Submodule.Deinit" xml:space="preserve">إلغاء التهيئة</x:String>
+  <x:String x:Key="Text.Submodule.FetchNested" xml:space="preserve">جلب الوحدات الفرعية المتداخلة</x:String>
+  <x:String x:Key="Text.Submodule.Histories" xml:space="preserve">السجل</x:String>
+  <x:String x:Key="Text.Submodule.Move" xml:space="preserve">نقل إلى</x:String>
+  <x:String x:Key="Text.Submodule.Open" xml:space="preserve">فتح المستودع</x:String>
+  <x:String x:Key="Text.Submodule.RelativePath" xml:space="preserve">المسار النسبي:</x:String>
+  <x:String x:Key="Text.Submodule.RelativePath.Placeholder" xml:space="preserve">المجلد النسبي لتخزين هذه الوحدة.</x:String>
+  <x:String x:Key="Text.Submodule.Remove" xml:space="preserve">حذف</x:String>
+  <x:String x:Key="Text.Submodule.SetBranch" xml:space="preserve">تعيين الفرع</x:String>
+  <x:String x:Key="Text.Submodule.SetURL" xml:space="preserve">تغيير العنوان</x:String>
+  <x:String x:Key="Text.Submodule.Status" xml:space="preserve">الحالة</x:String>
+  <x:String x:Key="Text.Submodule.Status.Modified" xml:space="preserve">معدّل</x:String>
+  <x:String x:Key="Text.Submodule.Status.NotInited" xml:space="preserve">غير مُهيّأ</x:String>
+  <x:String x:Key="Text.Submodule.Status.RevisionChanged" xml:space="preserve">تغيّرت المراجعة</x:String>
+  <x:String x:Key="Text.Submodule.Status.Unmerged" xml:space="preserve">غير مدمج</x:String>
+  <x:String x:Key="Text.Submodule.Update" xml:space="preserve">تحديث</x:String>
+  <x:String x:Key="Text.Submodule.URL" xml:space="preserve">العنوان</x:String>
+  <x:String x:Key="Text.SubmoduleRevisionCompare" xml:space="preserve">تفاصيل تغيير الوحدة الفرعية</x:String>
+  <x:String x:Key="Text.SubmoduleRevisionCompare.OpenDetails" xml:space="preserve">فتح التفاصيل</x:String>
+  <x:String x:Key="Text.Sure" xml:space="preserve">موافق</x:String>
+  <x:String x:Key="Text.Tag.Tagger" xml:space="preserve">المُنشئ</x:String>
+  <x:String x:Key="Text.Tag.Time" xml:space="preserve">الوقت</x:String>
+  <x:String x:Key="Text.TagCM.Checkout" xml:space="preserve">التبديل إلى الوسم...</x:String>
+  <x:String x:Key="Text.TagCM.CompareTwo" xml:space="preserve">مقارنة وسمين</x:String>
+  <x:String x:Key="Text.TagCM.CompareWith" xml:space="preserve">المقارنة مع...</x:String>
+  <x:String x:Key="Text.TagCM.CompareWithHead" xml:space="preserve">المقارنة مع HEAD</x:String>
+  <x:String x:Key="Text.TagCM.Copy.Message" xml:space="preserve">الرسالة</x:String>
+  <x:String x:Key="Text.TagCM.Copy.Name" xml:space="preserve">الاسم</x:String>
+  <x:String x:Key="Text.TagCM.Copy.Tagger" xml:space="preserve">المُنشئ</x:String>
+  <x:String x:Key="Text.TagCM.CopyName" xml:space="preserve">نسخ اسم الوسم</x:String>
+  <x:String x:Key="Text.TagCM.CustomAction" xml:space="preserve">إجراء مخصص</x:String>
+  <x:String x:Key="Text.TagCM.Delete" xml:space="preserve">حذف ${0}$...</x:String>
+  <x:String x:Key="Text.TagCM.DeleteMultiple" xml:space="preserve">حذف الوسوم المحددة ({0})...</x:String>
+  <x:String x:Key="Text.TagCM.Merge" xml:space="preserve">دمج ${0}$ في ${1}$...</x:String>
+  <x:String x:Key="Text.TagCM.Push" xml:space="preserve">دفع ${0}$...</x:String>
+  <x:String x:Key="Text.Terminate" xml:space="preserve">إنهاء</x:String>
+  <x:String x:Key="Text.TrustRepository" xml:space="preserve">مستودع غير موثوق</x:String>
+  <x:String x:Key="Text.TrustRepository.CommandTip" xml:space="preserve">هل تريد تشغيل الأمر `git config --global --add safe.directory {0}` لتوثيق هذا المسار؟</x:String>
+  <x:String x:Key="Text.TrustRepository.Description" xml:space="preserve">رفض Git الوصول إلى هذا المستودع:  </x:String>
+  <x:String x:Key="Text.TrustRepository.Path" xml:space="preserve">المسار:</x:String>
+  <x:String x:Key="Text.TrustRepository.ScanSkipped" xml:space="preserve">تم تخطي {0} مستودع (مستودعات) لأن Git لا يثق بها. يرجى فتحها يدويًا وتأكيد الوثوق بها.</x:String>
+  <x:String x:Key="Text.UpdateSubmodules" xml:space="preserve">تحديث الوحدات الفرعية (Submodules)</x:String>
+  <x:String x:Key="Text.UpdateSubmodules.All" xml:space="preserve">كل الوحدات الفرعية</x:String>
+  <x:String x:Key="Text.UpdateSubmodules.Init" xml:space="preserve">التهيئة عند الحاجة</x:String>
+  <x:String x:Key="Text.UpdateSubmodules.Target" xml:space="preserve">الوحدة الفرعية:</x:String>
+  <x:String x:Key="Text.UpdateSubmodules.Recursive" xml:space="preserve">تحديث الوحدات الفرعية المتداخلة</x:String>
+  <x:String x:Key="Text.UpdateSubmodules.UpdateToRemoteTrackingBranch" xml:space="preserve">التحديث إلى فرع التتبع البعيد للوحدة الفرعية</x:String>
+  <x:String x:Key="Text.URL" xml:space="preserve">العنوان:</x:String>
+  <x:String x:Key="Text.ViewLogs" xml:space="preserve">السجلات</x:String>
+  <x:String x:Key="Text.ViewLogs.Clear" xml:space="preserve">مسح الكل</x:String>
+  <x:String x:Key="Text.ViewLogs.CopyLog" xml:space="preserve">نسخ</x:String>
+  <x:String x:Key="Text.ViewLogs.Delete" xml:space="preserve">حذف</x:String>
+  <x:String x:Key="Text.Warn" xml:space="preserve">تحذير</x:String>
+  <x:String x:Key="Text.Welcome" xml:space="preserve">صفحة الترحيب</x:String>
+  <x:String x:Key="Text.Welcome.AddRootFolder" xml:space="preserve">إنشاء مجموعة</x:String>
+  <x:String x:Key="Text.Welcome.AddSubFolder" xml:space="preserve">إنشاء مجموعة فرعية</x:String>
+  <x:String x:Key="Text.Welcome.Clone" xml:space="preserve">استنساخ مستودع</x:String>
+  <x:String x:Key="Text.Welcome.Delete" xml:space="preserve">حذف</x:String>
+  <x:String x:Key="Text.Welcome.DragDropTip" xml:space="preserve">يمكنك سحب المجلدات وإفلاتها، والتجميع حسب تفضيلك مدعوم.</x:String>
+  <x:String x:Key="Text.Welcome.Edit" xml:space="preserve">تعديل</x:String>
+  <x:String x:Key="Text.Welcome.Move" xml:space="preserve">نقل إلى مجموعة أخرى</x:String>
+  <x:String x:Key="Text.Welcome.OpenAllInNode" xml:space="preserve">فتح كل المستودعات</x:String>
+  <x:String x:Key="Text.Welcome.OpenOrInit" xml:space="preserve">فتح مستودع</x:String>
+  <x:String x:Key="Text.Welcome.OpenTerminal" xml:space="preserve">فتح الطرفية</x:String>
+  <x:String x:Key="Text.Welcome.RefreshStatus" xml:space="preserve">تحديث الحالة</x:String>
+  <x:String x:Key="Text.Welcome.ScanDefaultCloneDir" xml:space="preserve">إعادة فحص المستودعات في مجلد الاستنساخ الافتراضي</x:String>
+  <x:String x:Key="Text.Welcome.Search" xml:space="preserve">البحث في المستودعات...</x:String>
+  <x:String x:Key="Text.Welcome.ToggleStatusCheck" xml:space="preserve">التحقق من حالة المستودعات عند فتح صفحة الترحيب</x:String>
+  <x:String x:Key="Text.WorkingCopy" xml:space="preserve">التغييرات المحلية</x:String>
+  <x:String x:Key="Text.WorkingCopy.AddToGitIgnore" xml:space="preserve">تجاهل في Git</x:String>
+  <x:String x:Key="Text.WorkingCopy.AddToGitIgnore.Extension" xml:space="preserve">تجاهل كل ملفات *{0}</x:String>
+  <x:String x:Key="Text.WorkingCopy.AddToGitIgnore.ExtensionInSameFolder" xml:space="preserve">تجاهل ملفات *{0} الموجودة في المجلد نفسه</x:String>
+  <x:String x:Key="Text.WorkingCopy.AddToGitIgnore.InFolder" xml:space="preserve">تجاهل الملفات غير المتتبَّعة في هذا المجلد</x:String>
+  <x:String x:Key="Text.WorkingCopy.AddToGitIgnore.SingleFile" xml:space="preserve">تجاهل هذا الملف فقط</x:String>
+  <x:String x:Key="Text.WorkingCopy.AddToGitIgnore.UntrackedInSameFolder" xml:space="preserve">تجاهل كل الملفات غير المتتبَّعة في المجلد نفسه</x:String>
+  <x:String x:Key="Text.WorkingCopy.Amend" xml:space="preserve">تعديل الإيداع الأخير</x:String>
+  <x:String x:Key="Text.WorkingCopy.CanStageTip" xml:space="preserve">يمكنك تجهيز هذا الملف الآن.</x:String>
+  <x:String x:Key="Text.WorkingCopy.ClearCommitHistories" xml:space="preserve">مسح السجل</x:String>
+  <x:String x:Key="Text.WorkingCopy.ClearCommitHistories.Confirm" xml:space="preserve">هل أنت متأكد من مسح كل سجل رسائل الإيداع؟ لا يمكن التراجع عن هذا الإجراء.</x:String>
+  <x:String x:Key="Text.WorkingCopy.CollapseSidebar" xml:space="preserve">إخفاء الشريط الجانبي</x:String>
+  <x:String x:Key="Text.WorkingCopy.Commit" xml:space="preserve">إيداع</x:String>
+  <x:String x:Key="Text.WorkingCopy.CommitAndPush" xml:space="preserve">إيداع ودفع</x:String>
+  <x:String x:Key="Text.WorkingCopy.CommitMessageHelper" xml:space="preserve">القالب/السجل</x:String>
+  <x:String x:Key="Text.WorkingCopy.CommitTip" xml:space="preserve">تشغيل حدث النقر</x:String>
+  <x:String x:Key="Text.WorkingCopy.CommitToEdit" xml:space="preserve">إيداع (تعديل)</x:String>
+  <x:String x:Key="Text.WorkingCopy.CommitWithAutoStage" xml:space="preserve">تجهيز كل التغييرات ثم الإيداع</x:String>
+  <x:String x:Key="Text.WorkingCopy.ConfirmCommitWithDetachedHead" xml:space="preserve">أنت على وشك إنشاء إيداع على HEAD منفصل. هل تريد المتابعة؟</x:String>
+  <x:String x:Key="Text.WorkingCopy.ConfirmCommitWithFilter" xml:space="preserve">لقد جهّزت {0} ملف (ملفات) ولكن لا يُعرض سوى {1} ملف (ملفات) ({2} ملف مُصفّى). هل تريد المتابعة؟</x:String>
+  <x:String x:Key="Text.WorkingCopy.Conflicts" xml:space="preserve">تم رصد تعارضات</x:String>
+  <x:String x:Key="Text.WorkingCopy.Conflicts.Merge" xml:space="preserve">دمج</x:String>
+  <x:String x:Key="Text.WorkingCopy.Conflicts.MergeExternal" xml:space="preserve">الدمج بأداة خارجية</x:String>
+  <x:String x:Key="Text.WorkingCopy.Conflicts.OpenExternalMergeToolAllConflicts" xml:space="preserve">فتح كل التعارضات في أداة الدمج الخارجية</x:String>
+  <x:String x:Key="Text.WorkingCopy.Conflicts.Resolved" xml:space="preserve">تم حل تعارضات الملفات</x:String>
+  <x:String x:Key="Text.WorkingCopy.Conflicts.UseMine" xml:space="preserve">استخدام نسختي</x:String>
+  <x:String x:Key="Text.WorkingCopy.Conflicts.UseTheirs" xml:space="preserve">استخدام نسختهم</x:String>
+  <x:String x:Key="Text.WorkingCopy.DiscardAll" xml:space="preserve">تجاهل الكل</x:String>
+  <x:String x:Key="Text.WorkingCopy.ExpandSidebar" xml:space="preserve">إظهار الشريط الجانبي</x:String>
+  <x:String x:Key="Text.WorkingCopy.FilterChanges" xml:space="preserve">تصفية التغييرات...</x:String>
+  <x:String x:Key="Text.WorkingCopy.IncludeUntracked" xml:space="preserve">تضمين الملفات غير المتتبَّعة</x:String>
+  <x:String x:Key="Text.WorkingCopy.IssueLinks" xml:space="preserve">روابط المشكلات</x:String>
+  <x:String x:Key="Text.WorkingCopy.NoCommitHistories" xml:space="preserve">لا توجد رسائل إدخال حديثة</x:String>
+  <x:String x:Key="Text.WorkingCopy.NoCommitTemplates" xml:space="preserve">لا توجد قوالب إيداع</x:String>
+  <x:String x:Key="Text.WorkingCopy.NoIssueLinksFound" xml:space="preserve">لم يتم العثور على روابط مشكلات في رسالة الإيداع</x:String>
+  <x:String x:Key="Text.WorkingCopy.NoVerify" xml:space="preserve">بدون تحقق (No-Verify)</x:String>
+  <x:String x:Key="Text.WorkingCopy.ResetAuthor" xml:space="preserve">إعادة تعيين المؤلف</x:String>
+  <x:String x:Key="Text.WorkingCopy.SignOff" xml:space="preserve">توقيع الإيداع (Sign-off)</x:String>
+  <x:String x:Key="Text.WorkingCopy.Staged" xml:space="preserve">المجهّزة</x:String>
+  <x:String x:Key="Text.WorkingCopy.Staged.Unstage" xml:space="preserve">إلغاء التجهيز</x:String>
+  <x:String x:Key="Text.WorkingCopy.Staged.UnstageAll" xml:space="preserve">إلغاء تجهيز الكل</x:String>
+  <x:String x:Key="Text.WorkingCopy.Unstaged" xml:space="preserve">غير المجهّزة</x:String>
+  <x:String x:Key="Text.WorkingCopy.Unstaged.Stage" xml:space="preserve">تجهيز</x:String>
+  <x:String x:Key="Text.WorkingCopy.Unstaged.StageAll" xml:space="preserve">تجهيز الكل</x:String>
+  <x:String x:Key="Text.WorkingCopy.Unstaged.ViewAssumeUnchanged" xml:space="preserve">عرض الملفات المفترضة كغير متغيرة</x:String>
+  <x:String x:Key="Text.WorkingCopy.UseCommitTemplate" xml:space="preserve">القالب: ${0}$</x:String>
+  <x:String x:Key="Text.Workspace" xml:space="preserve">مساحة العمل: </x:String>
+  <x:String x:Key="Text.Workspace.Configure" xml:space="preserve">إعداد مساحات العمل...</x:String>
+  <x:String x:Key="Text.Worktree" xml:space="preserve">WORKTREE</x:String>
+  <x:String x:Key="Text.Worktree.Branch" xml:space="preserve">الفرع</x:String>
+  <x:String x:Key="Text.Worktree.CopyPath" xml:space="preserve">نسخ المسار</x:String>
+  <x:String x:Key="Text.Worktree.Head" xml:space="preserve">HEAD</x:String>
+  <x:String x:Key="Text.Worktree.Lock" xml:space="preserve">قفل</x:String>
+  <x:String x:Key="Text.Worktree.Open" xml:space="preserve">فتح</x:String>
+  <x:String x:Key="Text.Worktree.Path" xml:space="preserve">المسار</x:String>
+  <x:String x:Key="Text.Worktree.Remove" xml:space="preserve">حذف</x:String>
+  <x:String x:Key="Text.Worktree.Unlock" xml:space="preserve">فتح القفل</x:String>
+  <x:String x:Key="Text.Yes" xml:space="preserve">نعم</x:String>
+</ResourceDictionary>

@@ -166,14 +166,13 @@
                 HorizontalAlignment="Stretch" VerticalAlignment="Center"
                 HorizontalContentAlignment="Left"
                 BorderBrush="{DynamicResource Brush.Border2}"
+                ItemsSource="{ReflectionBinding CommitSearchMethodLabels, Source={x:Static vm:Preferences.Instance}}"
                 SelectedIndex="{Binding Method, Mode=TwoWay}">
-        <ComboBox.Items>
-          <TextBlock Text="{DynamicResource Text.Repository.Search.BySHA}"/>
-          <TextBlock Text="{DynamicResource Text.Repository.Search.ByAuthor}"/>
-          <TextBlock Text="{DynamicResource Text.Repository.Search.ByMessage}"/>
-          <TextBlock Text="{DynamicResource Text.Repository.Search.ByPath}"/>
-          <TextBlock Text="{DynamicResource Text.Repository.Search.ByContent}"/>
-        </ComboBox.Items>
+        <ComboBox.ItemTemplate>
+          <DataTemplate x:DataType="vm:LocalizedText">
+            <TextBlock Text="{Binding Text}"/>
+          </DataTemplate>
+        </ComboBox.ItemTemplate>
       </ComboBox>
 
       <CheckBox Grid.Row="1" Grid.Column="1"

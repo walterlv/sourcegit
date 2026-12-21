@@ -102,7 +102,31 @@ namespace SourceGit.AI
         public OpenAIClient GetOpenAIClient()
         {
             if (string.IsNullOrEmpty(CachedApiKey))
-                CachedApiKey = ApiKeyManager.Get(Server)?.GetRawApiKey() ?? string.Empty;
+            {
+                var apiKey = ApiKeyManager.Get(Server);
+                if (apiKey == null)
+                {
+                    throw new InvalidOperationException(
+                        $"No API key configured for '{Server}'. " +
+                        "Please set it in Preferences → AI. " +
+                        "If you upgraded from an older version, your previous key was not migrated and must be re-configured.");
+                }
+
+                // `GetRawApiKey` may return null when the environment variable is missing.
+                CachedApiKey = apiKey.GetRawApiKey() ?? string.Empty;
+                if (string.IsNullOrEmpty(CachedApiKey))
+                {
+                    throw new InvalidOperationException(apiKey.Storage switch
+                    {
+                        ApiKeyStorage.EnvironmentVariable =>
+                            $"Environment variable '{apiKey.KeyToAccess}' is not set or is empty.",
+                        ApiKeyStorage.SystemKeychain =>
+                            $"Failed to read the API key for '{Server}' from the system keychain.",
+                        _ =>
+                            $"The API key for '{Server}' is empty. Please re-configure it in Preferences → AI.",
+                    });
+                }
+            }
 
             var credential = new ApiKeyCredential(CachedApiKey);
             if (Server.Contains("openai.azure.com/", StringComparison.Ordinal))

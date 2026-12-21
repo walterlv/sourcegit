@@ -392,6 +392,8 @@ namespace SourceGit.Views
                     var item = new MenuItem();
                     item.Header = workspace.Name;
                     item.Icon = icon;
+                    if (i < 9)
+                        item.InputGesture = new KeyGesture(Key.D1 + i);
                     item.Click += (_, ev) =>
                     {
                         if (!workspace.IsActive)
@@ -407,12 +409,43 @@ namespace SourceGit.Views
 
                 var configure = new MenuItem();
                 configure.Header = App.Text("Workspace.Configure");
+                configure.InputGesture = new KeyGesture(Key.D0);
                 configure.Click += async (_, ev) =>
                 {
                     await this.ShowDialogAsync(new ViewModels.ConfigureWorkspace());
                     ev.Handled = true;
                 };
                 menu.Items.Add(configure);
+
+                menu.KeyDown += async (_, ev) =>
+                {
+                    if (ev.KeyModifiers != KeyModifiers.None)
+                        return;
+
+                    var index = ev.Key switch
+                    {
+                        >= Key.D1 and <= Key.D9 => ev.Key - Key.D1,
+                        >= Key.NumPad1 and <= Key.NumPad9 => ev.Key - Key.NumPad1,
+                        _ => -1,
+                    };
+
+                    if (index >= 0 && index < pref.Workspaces.Count)
+                    {
+                        var target = pref.Workspaces[index];
+                        if (!target.IsActive)
+                            launcher.SwitchWorkspace(target);
+
+                        menu.Close();
+                        ev.Handled = true;
+                    }
+                    else if (ev.Key is Key.D0 or Key.NumPad0)
+                    {
+                        menu.Close();
+                        await this.ShowDialogAsync(new ViewModels.ConfigureWorkspace());
+                        ev.Handled = true;
+                    }
+                };
+
                 menu.Open(btn);
             }
 

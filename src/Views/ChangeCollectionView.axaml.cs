@@ -221,6 +221,7 @@ namespace SourceGit.Views
             if (Content is ViewModels.ChangeCollectionAsTree tree)
             {
                 var lastUnselected = -1;
+                var selectionAtEnd = false;
                 for (int i = tree.Rows.Count - 1; i >= 0; i--)
                 {
                     var row = tree.Rows[i];
@@ -229,12 +230,19 @@ namespace SourceGit.Views
                         if (set.Contains(row.FullPath))
                         {
                             if (lastUnselected == -1)
+                            {
+                                selectionAtEnd = true;
                                 continue;
+                            }
 
                             break;
                         }
 
                         lastUnselected = i;
+
+                        // Nothing unselected after the selection: use the previous item.
+                        if (selectionAtEnd)
+                            break;
                     }
                 }
 
@@ -244,17 +252,25 @@ namespace SourceGit.Views
             else
             {
                 var lastUnselected = -1;
+                var selectionAtEnd = false;
                 for (int i = changes.Count - 1; i >= 0; i--)
                 {
                     if (set.Contains(changes[i].Path))
                     {
                         if (lastUnselected == -1)
+                        {
+                            selectionAtEnd = true;
                             continue;
+                        }
 
                         break;
                     }
 
                     lastUnselected = i;
+
+                    // Nothing unselected after the selection: use the previous item.
+                    if (selectionAtEnd)
+                        break;
                 }
 
                 if (lastUnselected != -1)

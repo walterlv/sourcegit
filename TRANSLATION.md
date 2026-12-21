@@ -6,37 +6,11 @@ This document shows the translation status of each locale file in the repository
 
 ### ![en_US](https://img.shields.io/badge/en__US-%E2%88%9A-brightgreen)
 
-### ![ca__ES](https://img.shields.io/badge/ca__ES-97.99%25-yellow)
+### ![ar__SA](https://img.shields.io/badge/ar__SA-%E2%88%9A-brightgreen)
 
-<details>
-<summary>Missing keys in ca_ES.axaml</summary>
+### ![ca__ES](https://img.shields.io/badge/ca__ES-%E2%88%9A-brightgreen)
 
-- Text.Apply.CommitChanges
-- Text.Apply.CommitChanges.Tip
-- Text.BranchCM.Pin
-- Text.BranchCM.Unpin
-- Text.DeleteBranch.DeleteAttachedWorktree
-- Text.EditApiKey
-- Text.EditApiKey.ApiKey
-- Text.EditApiKey.EnvironmentVariable
-- Text.EditApiKey.InvalidStorage
-- Text.EditApiKey.Server
-- Text.EditApiKey.Storage
-- Text.GotoLine
-- Text.GotoLine.Range
-- Text.InProgress.Am
-- Text.Preferences.General.CheckRepositoryStatusOnWelcome
-- Text.Repository.FocusOnCurrentBranch
-- Text.Repository.PinnedBranches
-- Text.Repository.Search.Back
-- Text.Welcome.RefreshStatus
-- Text.Welcome.ToggleStatusCheck
-- Text.WorkingCopy.IssueLinks
-- Text.WorkingCopy.NoIssueLinksFound
-
-</details>
-
-### ![de__DE](https://img.shields.io/badge/de__DE-91.96%25-yellow)
+### ![de__DE](https://img.shields.io/badge/de__DE-91.87%25-yellow)
 
 <details>
 <summary>Missing keys in de_DE.axaml</summary>
@@ -47,6 +21,7 @@ This document shows the translation status of each locale file in the repository
 - Text.BranchCM.CheckoutAsWorktree
 - Text.BranchCM.Pin
 - Text.BranchCM.Unpin
+- Text.BranchCM.UnsetUpstream
 - Text.BranchTree.PushURL
 - Text.CheckoutAsWorktree
 - Text.CheckoutAsWorktree.LocalBranch
@@ -132,7 +107,7 @@ This document shows the translation status of each locale file in the repository
 
 </details>
 
-### ![el__GR](https://img.shields.io/badge/el__GR-91.50%25-yellow)
+### ![el__GR](https://img.shields.io/badge/el__GR-91.42%25-yellow)
 
 <details>
 <summary>Missing keys in el_GR.axaml</summary>
@@ -143,6 +118,7 @@ This document shows the translation status of each locale file in the repository
 - Text.BranchCM.CheckoutAsWorktree
 - Text.BranchCM.Pin
 - Text.BranchCM.Unpin
+- Text.BranchCM.UnsetUpstream
 - Text.BranchTree.PushURL
 - Text.CheckoutAsWorktree
 - Text.CheckoutAsWorktree.LocalBranch
@@ -233,167 +209,11 @@ This document shows the translation status of each locale file in the repository
 
 </details>
 
-### ![es__ES](https://img.shields.io/badge/es__ES-98.99%25-yellow)
+### ![es__ES](https://img.shields.io/badge/es__ES-%E2%88%9A-brightgreen)
 
-<details>
-<summary>Missing keys in es_ES.axaml</summary>
+### ![fr__FR](https://img.shields.io/badge/fr__FR-%E2%88%9A-brightgreen)
 
-- Text.BranchCM.Pin
-- Text.BranchCM.Unpin
-- Text.GotoLine
-- Text.GotoLine.Range
-- Text.Preferences.General.CheckRepositoryStatusOnWelcome
-- Text.Repository.PinnedBranches
-- Text.Repository.Search.Back
-- Text.Welcome.RefreshStatus
-- Text.Welcome.ToggleStatusCheck
-- Text.WorkingCopy.IssueLinks
-- Text.WorkingCopy.NoIssueLinksFound
-
-</details>
-
-### ![fr__FR](https://img.shields.io/badge/fr__FR-87.84%25-yellow)
-
-<details>
-<summary>Missing keys in fr_FR.axaml</summary>
-
-- Text.Apply.CommitChanges
-- Text.Apply.CommitChanges.Tip
-- Text.Apply.Source
-- Text.Apply.Source.File
-- Text.Apply.Source.Clipboard
-- Text.Bisect.WaitingForCheckoutAnother
-- Text.Bisect.WaitingForFirstBad
-- Text.Blame.Tips
-- Text.BranchCM.CheckoutAsWorktree
-- Text.BranchCM.Pin
-- Text.BranchCM.Unpin
-- Text.BranchTree.PushURL
-- Text.CheckoutAsWorktree
-- Text.CheckoutAsWorktree.LocalBranch
-- Text.CheckoutAsWorktree.NewBranchName
-- Text.CheckoutAsWorktree.NewBranchName.Placeholder
-- Text.CheckoutAsWorktree.RemoteBranch
-- Text.CheckoutAsWorktree.Tracking
-- Text.CheckoutAsWorktree.WorktreePath
-- Text.CheckoutAsWorktree.WorktreePath.Placeholder
-- Text.CheckoutDetached
-- Text.CheckoutDetached.Target
-- Text.CheckoutDetached.Warning
-- Text.CommitCM.CopyAuthorTime
-- Text.CommitCM.CopyCommitterTime
-- Text.CommitDetail.Files.Tips
-- Text.Configure.Git.EnableRecursiveWhenAutoUpdatingSubmodules
-- Text.CopyAsPatch
-- Text.Dashboard
-- Text.DeleteBranch.DeleteAttachedWorktree
-- Text.DeleteBranch.Force
-- Text.Diff.Binary.ViewContentOfNew
-- Text.Diff.EmptyFile
-- Text.EditApiKey
-- Text.EditApiKey.ApiKey
-- Text.EditApiKey.EnvironmentVariable
-- Text.EditApiKey.InvalidStorage
-- Text.EditApiKey.Server
-- Text.EditApiKey.Storage
-- Text.File.Binary
-- Text.File.HexViewer
-- Text.File.HexViewer.GotoAddress
-- Text.FileModeChange
-- Text.FileModeChange.Deleted
-- Text.FileModeChange.Directory
-- Text.FileModeChange.Executable
-- Text.FileModeChange.New
-- Text.FileModeChange.Normal
-- Text.FileModeChange.Submodule
-- Text.FileModeChange.Symlink
-- Text.FileModeChange.Unknown
-- Text.GitFlow.Finish
-- Text.GitFlow.FinishWithRebase
-- Text.GitFlow.StartAt
-- Text.GitFlow.StartName
-- Text.GotoLine
-- Text.GotoLine.Range
-- Text.Histories.AdvancedOptions
-- Text.Histories.HighlightsInGraph.SelectedCommitsOnlyFirstParent
-- Text.Hotkeys.Repo.ToggleCommitDetailPanel
-- Text.Hotkeys.Repo.ToggleSearchCommits
-- Text.Hotkeys.Repo.ViewDashboard
-- Text.InProgress.Am
-- Text.Launcher.NewVersion
-- Text.Merge.Test
-- Text.Merge.Test.NoConflicts
-- Text.Merge.Test.UnknownError
-- Text.Merge.Test.WillCauseConflicts
-- Text.OpenAppDataDir.Cache
-- Text.OpenAppDataDir.Config
-- Text.Preferences.AI.ExtraHeaders
-- Text.Preferences.AI.ReasoningEffortLevel
-- Text.Preferences.General.CheckRepositoryStatusOnWelcome
-- Text.Preferences.General.UseCompactBranchNames
-- Text.Preferences.Shell.Args.ToolTip
-- Text.Rebase.Test
-- Text.Rebase.Test.OK
-- Text.Rebase.Test.UnknownError
-- Text.Rebase.Test.WillCauseConflicts
-- Text.Remote.ResetPushURL
-- Text.RemoteCM.SetPushURL
-- Text.Repository.FilterCommits.Collapse
-- Text.Repository.FilterCommits.Expand
-- Text.Repository.FilterCommits.Summary
-- Text.Repository.FocusOnCurrentBranch
-- Text.Repository.PinnedBranches
-- Text.Repository.Search.Back
-- Text.Repository.Search.Method
-- Text.Repository.Search.ToolTip
-- Text.SetPushUrl
-- Text.SetPushUrl.PushURL
-- Text.SetPushUrl.Remote
-- Text.SetPushUrl.URL
-- Text.SSHKeyHelper
-- Text.SSHKeyHelper.ConfirmDeletion
-- Text.SSHKeyHelper.Fingerprint
-- Text.SSHKeyHelper.Generator
-- Text.SSHKeyHelper.Generator.ConfirmPassphrase
-- Text.SSHKeyHelper.Generator.Email
-- Text.SSHKeyHelper.Generator.Email.Placeholder
-- Text.SSHKeyHelper.Generator.Name
-- Text.SSHKeyHelper.Generator.Name.Placeholder
-- Text.SSHKeyHelper.Generator.Passphrase
-- Text.SSHKeyHelper.Generator.Start
-- Text.SSHKeyHelper.Generator.Type
-- Text.SSHKeyHelper.Generator.UsePassphrase
-- Text.SSHKeyHelper.Path
-- Text.SSHKeyHelper.PublicKey
-- Text.SSHKeyHelper.Title
-- Text.Statistics.Commits
-- Text.Statistics.Tips
-- Text.Statistics.TopAuthors
-- Text.Statistics.TopAuthors.Count
-- Text.Statistics.TopAuthors.Percentage
-- Text.Statistics.TopAuthors.Tip
-- Text.TagCM.Checkout
-- Text.TagCM.Merge
-- Text.Terminate
-- Text.TrustRepository
-- Text.TrustRepository.CommandTip
-- Text.TrustRepository.Description
-- Text.TrustRepository.Path
-- Text.TrustRepository.ScanSkipped
-- Text.UpdateSubmodules.Recursive
-- Text.Welcome.RefreshStatus
-- Text.Welcome.ToggleStatusCheck
-- Text.WorkingCopy.AddToGitIgnore.UntrackedInSameFolder
-- Text.WorkingCopy.CollapseSidebar
-- Text.WorkingCopy.DiscardAll
-- Text.WorkingCopy.ExpandSidebar
-- Text.WorkingCopy.FilterChanges
-- Text.WorkingCopy.IssueLinks
-- Text.WorkingCopy.NoIssueLinksFound
-
-</details>
-
-### ![he__IL](https://img.shields.io/badge/he__IL-87.84%25-yellow)
+### ![he__IL](https://img.shields.io/badge/he__IL-87.76%25-yellow)
 
 <details>
 <summary>Missing keys in he_IL.axaml</summary>
@@ -409,6 +229,7 @@ This document shows the translation status of each locale file in the repository
 - Text.BranchCM.CheckoutAsWorktree
 - Text.BranchCM.Pin
 - Text.BranchCM.Unpin
+- Text.BranchCM.UnsetUpstream
 - Text.BranchTree.PushURL
 - Text.CheckoutAsWorktree
 - Text.CheckoutAsWorktree.LocalBranch
@@ -534,7 +355,7 @@ This document shows the translation status of each locale file in the repository
 
 </details>
 
-### ![id__ID](https://img.shields.io/badge/id__ID-91.96%25-yellow)
+### ![id__ID](https://img.shields.io/badge/id__ID-91.87%25-yellow)
 
 <details>
 <summary>Missing keys in id_ID.axaml</summary>
@@ -545,6 +366,7 @@ This document shows the translation status of each locale file in the repository
 - Text.BranchCM.CheckoutAsWorktree
 - Text.BranchCM.Pin
 - Text.BranchCM.Unpin
+- Text.BranchCM.UnsetUpstream
 - Text.BranchTree.PushURL
 - Text.CheckoutAsWorktree
 - Text.CheckoutAsWorktree.LocalBranch
@@ -630,214 +452,18 @@ This document shows the translation status of each locale file in the repository
 
 </details>
 
-### ![it__IT](https://img.shields.io/badge/it__IT-81.99%25-yellow)
+### ![it__IT](https://img.shields.io/badge/it__IT-%E2%88%9A-brightgreen)
+
+### ![ja__JP](https://img.shields.io/badge/ja__JP-99.91%25-yellow)
 
 <details>
-<summary>Missing keys in it_IT.axaml</summary>
+<summary>Missing keys in ja_JP.axaml</summary>
 
-- Text.AIAssistant.Use
-- Text.App.HideOthers
-- Text.Apply.3Way
-- Text.Apply.CommitChanges
-- Text.Apply.CommitChanges.Tip
-- Text.Apply.Source
-- Text.Apply.Source.File
-- Text.Apply.Source.Clipboard
-- Text.Bisect.WaitingForCheckoutAnother
-- Text.Bisect.WaitingForFirstBad
-- Text.Blame.Tips
-- Text.BranchCM.CheckoutAsWorktree
-- Text.BranchCM.CompareWithSpecial
-- Text.BranchCM.Pin
-- Text.BranchCM.Unpin
-- Text.BranchTree.PushURL
-- Text.ChangeCM.ResetFileTo
-- Text.CheckoutAsWorktree
-- Text.CheckoutAsWorktree.LocalBranch
-- Text.CheckoutAsWorktree.NewBranchName
-- Text.CheckoutAsWorktree.NewBranchName.Placeholder
-- Text.CheckoutAsWorktree.RemoteBranch
-- Text.CheckoutAsWorktree.Tracking
-- Text.CheckoutAsWorktree.WorktreePath
-- Text.CheckoutAsWorktree.WorktreePath.Placeholder
-- Text.CheckoutBranchFromStash
-- Text.CheckoutBranchFromStash.Branch
-- Text.CheckoutBranchFromStash.Stash
-- Text.CheckoutDetached
-- Text.CheckoutDetached.Target
-- Text.CheckoutDetached.Warning
-- Text.Clone.Bookmark
-- Text.Clone.Group
-- Text.CommandPalette.Branches
-- Text.CommandPalette.BranchesAndTags
-- Text.CommandPalette.RepositoryActions
-- Text.CommandPalette.RevisionFiles
-- Text.CommitCM.CopyAuthorTime
-- Text.CommitCM.CopyCommitterTime
-- Text.CommitDetail.CollapseToBottom
-- Text.CommitDetail.Files.Tips
-- Text.Compare.Changes
-- Text.Compare.Commits
-- Text.Compare.Commits.LeftOnly
-- Text.Compare.Commits.RightOnly
-- Text.Compare.Commits.Tips
-- Text.Configure.Git.EnableRecursiveWhenAutoUpdatingSubmodules
-- Text.ConfigureCustomActionControls.StringFormatter
-- Text.ConfigureCustomActionControls.StringFormatter.Tip
-- Text.ConfigureCustomActionControls.UseFriendlyName
-- Text.ConfirmEmptyCommit.StageSelectedThenCommit
-- Text.CopyAsPatch
-- Text.Dashboard
-- Text.DeleteBranch.DeleteAttachedWorktree
-- Text.DeleteBranch.Force
-- Text.Diff.Binary.ViewContentOfNew
-- Text.Diff.EmptyFile
-- Text.Diff.Submodule.UncommittedChanges
-- Text.Discard.IncludeModified
-- Text.EditApiKey
-- Text.EditApiKey.ApiKey
-- Text.EditApiKey.EnvironmentVariable
-- Text.EditApiKey.InvalidStorage
-- Text.EditApiKey.Server
-- Text.EditApiKey.Storage
-- Text.File.Binary
-- Text.File.HexViewer
-- Text.File.HexViewer.GotoAddress
-- Text.FileModeChange
-- Text.FileModeChange.Deleted
-- Text.FileModeChange.Directory
-- Text.FileModeChange.Executable
-- Text.FileModeChange.New
-- Text.FileModeChange.Normal
-- Text.FileModeChange.Submodule
-- Text.FileModeChange.Symlink
-- Text.FileModeChange.Unknown
-- Text.GitFlow.Finish
-- Text.GitFlow.FinishWithRebase
-- Text.GitFlow.StartAt
-- Text.GitFlow.StartName
-- Text.GotoLine
-- Text.GotoLine.Range
-- Text.GotoRevisionSelector
-- Text.Histories.AdvancedOptions
-- Text.Histories.HighlightsInGraph
-- Text.Histories.HighlightsInGraph.All
-- Text.Histories.HighlightsInGraph.CurrentBranchOnly
-- Text.Histories.HighlightsInGraph.CurrentBranchAndSelectedCommits
-- Text.Histories.HighlightsInGraph.SelectedCommitsOnly
-- Text.Histories.HighlightsInGraph.SelectedCommitsOnlyFirstParent
-- Text.Histories.ShowColumns
-- Text.HistoriesDetailsStandalone
-- Text.HistoriesDetailsStandalone.CommitDetail
-- Text.HistoriesDetailsStandalone.RevisionCompare
-- Text.Hotkeys.Global.OpenLocalRepository
-- Text.Hotkeys.Repo.CreateBranch
-- Text.Hotkeys.Repo.GoToChild
-- Text.Hotkeys.Repo.GoToParent
-- Text.Hotkeys.Repo.ToggleCommitDetailPanel
-- Text.Hotkeys.Repo.ToggleSearchCommits
-- Text.Hotkeys.Repo.ViewDashboard
-- Text.Init.CommandTip
-- Text.Init.ErrorMessageTip
-- Text.InProgress.Am
-- Text.InteractiveRebase.NoVerify
-- Text.Launcher.NewVersion
-- Text.Merge.Test
-- Text.Merge.Test.NoConflicts
-- Text.Merge.Test.UnknownError
-- Text.Merge.Test.WillCauseConflicts
-- Text.OpenAppDataDir.Cache
-- Text.OpenAppDataDir.Config
-- Text.OpenLocalRepository
-- Text.OpenLocalRepository.Bookmark
-- Text.OpenLocalRepository.Group
-- Text.OpenLocalRepository.Path
-- Text.Preferences.AI.AdditionalPrompt
-- Text.Preferences.AI.ExtraHeaders
-- Text.Preferences.AI.Model
-- Text.Preferences.AI.Model.AutoFetchAvailableModels
-- Text.Preferences.AI.ReasoningEffortLevel
-- Text.Preferences.General.CheckRepositoryStatusOnWelcome
-- Text.Preferences.General.ShowRelativeTimeInGraph
-- Text.Preferences.General.Use24Hours
-- Text.Preferences.General.UseCompactBranchNames
-- Text.Preferences.Git.UseStashAndReapplyByDefault
-- Text.Preferences.Shell.Args.ToolTip
-- Text.Rebase.NoVerify
-- Text.Rebase.Test
-- Text.Rebase.Test.OK
-- Text.Rebase.Test.UnknownError
-- Text.Rebase.Test.WillCauseConflicts
-- Text.Remote.ResetPushURL
-- Text.RemoteCM.EnableAutoFetch
-- Text.RemoteCM.SetPushURL
-- Text.Repository.FilterCommits.Collapse
-- Text.Repository.FilterCommits.Expand
-- Text.Repository.FilterCommits.Summary
-- Text.Repository.FocusOnCurrentBranch
-- Text.Repository.PinnedBranches
-- Text.Repository.Search.Back
-- Text.Repository.Search.Method
-- Text.Repository.Search.ToolTip
-- Text.SelfUpdate.CurrentVersion
-- Text.SelfUpdate.ReleaseDate
-- Text.SetPushUrl
-- Text.SetPushUrl.PushURL
-- Text.SetPushUrl.Remote
-- Text.SetPushUrl.URL
-- Text.SSHKeyHelper
-- Text.SSHKeyHelper.ConfirmDeletion
-- Text.SSHKeyHelper.Fingerprint
-- Text.SSHKeyHelper.Generator
-- Text.SSHKeyHelper.Generator.ConfirmPassphrase
-- Text.SSHKeyHelper.Generator.Email
-- Text.SSHKeyHelper.Generator.Email.Placeholder
-- Text.SSHKeyHelper.Generator.Name
-- Text.SSHKeyHelper.Generator.Name.Placeholder
-- Text.SSHKeyHelper.Generator.Passphrase
-- Text.SSHKeyHelper.Generator.Start
-- Text.SSHKeyHelper.Generator.Type
-- Text.SSHKeyHelper.Generator.UsePassphrase
-- Text.SSHKeyHelper.Path
-- Text.SSHKeyHelper.PublicKey
-- Text.SSHKeyHelper.Title
-- Text.StashCM.ApplyFileChanges
-- Text.StashCM.Branch
-- Text.Statistics.Commits
-- Text.Statistics.Tips
-- Text.Statistics.TopAuthors
-- Text.Statistics.TopAuthors.Count
-- Text.Statistics.TopAuthors.Percentage
-- Text.Statistics.TopAuthors.Tip
-- Text.SubmoduleRevisionCompare
-- Text.SubmoduleRevisionCompare.OpenDetails
-- Text.TagCM.Checkout
-- Text.TagCM.Merge
-- Text.Terminate
-- Text.TrustRepository
-- Text.TrustRepository.CommandTip
-- Text.TrustRepository.Description
-- Text.TrustRepository.Path
-- Text.TrustRepository.ScanSkipped
-- Text.UpdateSubmodules.Recursive
-- Text.Welcome.RefreshStatus
-- Text.Welcome.ToggleStatusCheck
-- Text.WorkingCopy.AddToGitIgnore.UntrackedInSameFolder
-- Text.WorkingCopy.CollapseSidebar
-- Text.WorkingCopy.DiscardAll
-- Text.WorkingCopy.ExpandSidebar
-- Text.WorkingCopy.FilterChanges
-- Text.WorkingCopy.IssueLinks
-- Text.WorkingCopy.NoIssueLinksFound
-- Text.Worktree.Branch
-- Text.Worktree.Head
-- Text.Worktree.Path
+- Text.BranchCM.UnsetUpstream
 
 </details>
 
-### ![ja__JP](https://img.shields.io/badge/ja__JP-%E2%88%9A-brightgreen)
-
-### ![ko__KR](https://img.shields.io/badge/ko__KR-89.21%25-yellow)
+### ![ko__KR](https://img.shields.io/badge/ko__KR-89.13%25-yellow)
 
 <details>
 <summary>Missing keys in ko_KR.axaml</summary>
@@ -850,6 +476,7 @@ This document shows the translation status of each locale file in the repository
 - Text.BranchCM.CheckoutAsWorktree
 - Text.BranchCM.Pin
 - Text.BranchCM.Unpin
+- Text.BranchCM.UnsetUpstream
 - Text.BranchTree.PushURL
 - Text.CheckoutAsWorktree
 - Text.CheckoutAsWorktree.LocalBranch
@@ -963,7 +590,7 @@ This document shows the translation status of each locale file in the repository
 
 </details>
 
-### ![pt__BR](https://img.shields.io/badge/pt__BR-57.86%25-red)
+### ![pt__BR](https://img.shields.io/badge/pt__BR-57.81%25-red)
 
 <details>
 <summary>Missing keys in pt_BR.axaml</summary>
@@ -985,6 +612,7 @@ This document shows the translation status of each locale file in the repository
 - Text.BranchCM.InteractiveRebase.Manually
 - Text.BranchCM.Pin
 - Text.BranchCM.Unpin
+- Text.BranchCM.UnsetUpstream
 - Text.BranchTree.AheadBehind
 - Text.BranchTree.Behind
 - Text.BranchTree.PushURL
@@ -1432,23 +1060,9 @@ This document shows the translation status of each locale file in the repository
 
 </details>
 
-### ![ru__RU](https://img.shields.io/badge/ru__RU-99.27%25-yellow)
+### ![ru__RU](https://img.shields.io/badge/ru__RU-%E2%88%9A-brightgreen)
 
-<details>
-<summary>Missing keys in ru_RU.axaml</summary>
-
-- Text.BranchCM.Pin
-- Text.BranchCM.Unpin
-- Text.GotoLine
-- Text.GotoLine.Range
-- Text.Repository.PinnedBranches
-- Text.Repository.Search.Back
-- Text.WorkingCopy.IssueLinks
-- Text.WorkingCopy.NoIssueLinksFound
-
-</details>
-
-### ![ta__IN](https://img.shields.io/badge/ta__IN-59.41%25-red)
+### ![ta__IN](https://img.shields.io/badge/ta__IN-59.36%25-red)
 
 <details>
 <summary>Missing keys in ta_IN.axaml</summary>
@@ -1495,6 +1109,7 @@ This document shows the translation status of each locale file in the repository
 - Text.BranchCM.ResetToSelectedCommit
 - Text.BranchCM.SwitchToWorktree
 - Text.BranchCM.Unpin
+- Text.BranchCM.UnsetUpstream
 - Text.BranchTree.Ahead
 - Text.BranchTree.AheadBehind
 - Text.BranchTree.Behind
@@ -1900,7 +1515,7 @@ This document shows the translation status of each locale file in the repository
 
 </details>
 
-### ![uk__UA](https://img.shields.io/badge/uk__UA-60.15%25-red)
+### ![uk__UA](https://img.shields.io/badge/uk__UA-60.09%25-red)
 
 <details>
 <summary>Missing keys in uk_UA.axaml</summary>
@@ -1947,6 +1562,7 @@ This document shows the translation status of each locale file in the repository
 - Text.BranchCM.ResetToSelectedCommit
 - Text.BranchCM.SwitchToWorktree
 - Text.BranchCM.Unpin
+- Text.BranchCM.UnsetUpstream
 - Text.BranchTree.Ahead
 - Text.BranchTree.AheadBehind
 - Text.BranchTree.Behind

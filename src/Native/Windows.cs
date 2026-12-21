@@ -232,26 +232,34 @@ namespace SourceGit.Native
 
         public void TerminateProcess(Process proc)
         {
-            var pid = proc.Id;
-            if (AttachConsole(pid))
+            try
             {
-                SetConsoleCtrlHandler(IntPtr.Zero, true);
-                try
+                var pid = proc.Id;
+                if (AttachConsole(pid))
                 {
-                    if (!GenerateConsoleCtrlEvent(0, 0))
-                        proc.Kill(true);
+                    SetConsoleCtrlHandler(IntPtr.Zero, true);
+                    try
+                    {
+                        if (!GenerateConsoleCtrlEvent(0, 0))
+                            proc.Kill(true);
 
-                    proc.WaitForExit(2000);
+                        proc.WaitForExit(2000);
+                    }
+                    finally
+                    {
+                        FreeConsole();
+                        SetConsoleCtrlHandler(IntPtr.Zero, false);
+                    }
                 }
-                finally
+                else
                 {
-                    FreeConsole();
-                    SetConsoleCtrlHandler(IntPtr.Zero, false);
+                    proc.Kill(true);
                 }
             }
-            else
+            catch
             {
-                proc.Kill(true);
+                // Ignore errors when the process already exited (e.g. InvalidOperationException
+                // "No process is associated with this object" or Win32Exception on handle access).
             }
         }
 

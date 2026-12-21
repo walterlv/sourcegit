@@ -33,7 +33,7 @@ namespace SourceGit.ViewModels
 
             var succ = await new Commands.Submodule(_repo.FullPath)
                 .Use(log)
-                .DeinitAsync(Submodule, false);
+                .DeinitAsync(Submodule, Force);
 
             log.Complete();
             _repo.MarkSubmodulesDirtyManually();

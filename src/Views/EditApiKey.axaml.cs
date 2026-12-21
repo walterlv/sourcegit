@@ -36,5 +36,10 @@ namespace SourceGit.Views
         {
             Close(false);
         }
+
+        private void OnApiKeyLostFocus(object sender, RoutedEventArgs e)
+        {
+            ToggleShowPassword.IsChecked = false;
+        }
     }
 }

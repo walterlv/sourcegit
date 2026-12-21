@@ -101,9 +101,13 @@ namespace SourceGit.Converters
                     return "SourceGit";
 
                 var page = values[0] as string;
-                var workspace = values[1] as string;
                 if (string.IsNullOrEmpty(page))
                     page = "Repositories";
+
+                if (ViewModels.Preferences.Instance.Workspaces.Count <= 1)
+                    return page;
+
+                var workspace = values[1] as string;
                 if (string.IsNullOrEmpty(workspace))
                     workspace = "Unnamed";
 
