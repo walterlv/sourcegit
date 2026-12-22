@@ -443,6 +443,7 @@
   <x:String x:Key="Text.Fetch.NoTags" xml:space="preserve">不提取遠端標籤</x:String>
   <x:String x:Key="Text.Fetch.Remote" xml:space="preserve">遠端存放庫:</x:String>
   <x:String x:Key="Text.Fetch.Title" xml:space="preserve">提取遠端存放庫內容</x:String>
+  <x:String x:Key="Text.Fetch.Unshallow" xml:space="preserve">提取完整歷史 (unshallow)</x:String>
   <x:String x:Key="Text.File.Binary" xml:space="preserve">二進位檔案</x:String>
   <x:String x:Key="Text.File.HexViewer" xml:space="preserve">檢視內容</x:String>
   <x:String x:Key="Text.File.HexViewer.GotoAddress" xml:space="preserve">前往地址...</x:String>

@@ -19,6 +19,12 @@ namespace SourceGit.ViewModels
             get;
         }
 
+        public bool IsShallow
+        {
+            get => _isShallow;
+            private set => SetProperty(ref _isShallow, value);
+        }
+
         public string FullPath
         {
             get;
@@ -741,6 +747,10 @@ namespace SourceGit.ViewModels
 
             Task.Run(async () =>
             {
+                var isShallow = IsShallowRepository();
+                if (isShallow != _isShallow)
+                    Dispatcher.UIThread.Post(() => IsShallow = isShallow);
+
                 var issuetrackers = new List<Models.IssueTracker>();
                 await new Commands.IssueTracker(FullPath, true).ReadAllAsync(issuetrackers, true).ConfigureAwait(false);
                 await new Commands.IssueTracker(FullPath, false).ReadAllAsync(issuetrackers, false).ConfigureAwait(false);
@@ -1033,6 +1043,18 @@ namespace SourceGit.ViewModels
         public void MarkFetched()
         {
             _lastFetchTime = DateTime.Now;
+
+            Task.Run(() =>
+            {
+                var isShallow = IsShallowRepository();
+                if (isShallow != _isShallow)
+                    Dispatcher.UIThread.Post(() => IsShallow = isShallow);
+            });
+        }
+
+        public bool IsShallowRepository()
+        {
+            return File.Exists(Path.Combine(_gitCommonDir, "shallow"));
         }
 
         public void NavigateToCommit(string sha, bool isDelayMode = false)
@@ -2111,6 +2133,7 @@ namespace SourceGit.ViewModels
         private Models.RepositoryUIStates _uiStates = null;
         private Models.FilterMode _historyFilterMode = Models.FilterMode.None;
         private bool _hasAllowedSignersFile = false;
+        private bool _isShallow = false;
         private ulong _queryLocalChangesTimes = 0;
 
         private Models.Watcher _watcher = null;

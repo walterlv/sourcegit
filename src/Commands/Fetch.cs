@@ -4,7 +4,7 @@ namespace SourceGit.Commands
 {
     public class Fetch : Command
     {
-        public Fetch(string repo, Models.Remote remote, bool noTags, bool force)
+        public Fetch(string repo, Models.Remote remote, bool noTags, bool force, bool unshallow = false)
         {
             WorkingDirectory = repo;
             Context = repo;
@@ -15,6 +15,8 @@ namespace SourceGit.Commands
             builder.Append(noTags ? "--no-tags " : "--tags ");
             if (force)
                 builder.Append("--force ");
+            if (unshallow)
+                builder.Append("--unshallow ");
             builder.Append(remote.Name);
 
             Args = builder.ToString();

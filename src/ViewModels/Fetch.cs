@@ -44,6 +44,17 @@ namespace SourceGit.ViewModels
             set => _repo.UIStates.EnableForceOnFetch = value;
         }
 
+        public bool IsShallow
+        {
+            get => _repo.IsShallow;
+        }
+
+        public bool Unshallow
+        {
+            get => _unshallow;
+            set => SetProperty(ref _unshallow, value);
+        }
+
         public Fetch(Repository repo, Models.Remote preferredRemote = null)
         {
             _repo = repo;
@@ -86,7 +97,7 @@ namespace SourceGit.ViewModels
             {
                 foreach (var remote in _repo.Remotes)
                 {
-                    await new Commands.Fetch(_repo.FullPath, remote, notags, force)
+                    await new Commands.Fetch(_repo.FullPath, remote, notags, force, Unshallow && _repo.IsShallowRepository())
                         .WithCancellation(token)
                         .Use(log)
                         .ExecAsync();
@@ -97,7 +108,7 @@ namespace SourceGit.ViewModels
             }
             else
             {
-                await new Commands.Fetch(_repo.FullPath, SelectedRemote, notags, force)
+                await new Commands.Fetch(_repo.FullPath, SelectedRemote, notags, force, Unshallow && _repo.IsShallowRepository())
                     .WithCancellation(token)
                     .Use(log)
                     .ExecAsync();
@@ -130,6 +141,7 @@ namespace SourceGit.ViewModels
 
         private readonly Repository _repo = null;
         private bool _fetchAllRemotes = false;
+        private bool _unshallow = false;
         private CancellationTokenSource _cancellation = null;
     }
 }
