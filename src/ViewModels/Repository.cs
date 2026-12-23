@@ -35,6 +35,11 @@ namespace SourceGit.ViewModels
             get;
         }
 
+        public string GitCommonDir
+        {
+            get => _gitCommonDir;
+        }
+
         public Models.RepositorySettings Settings
         {
             get => _settings;
